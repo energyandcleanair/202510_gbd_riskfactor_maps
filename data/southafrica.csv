@@ -1,0 +1,181 @@
+measure_id,measure_name,location_id,location_name,sex_id,sex_name,age_id,age_name,cause_id,cause_name,rei_id,rei_name,metric_id,metric_name,year,val,upper,lower
+2,DALYs (Disability-Adjusted Life Years),486,Limpopo,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,7981.175777551811,10505.99388116401,5553.06470720529
+2,DALYs (Disability-Adjusted Life Years),484,Gauteng,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,2360.5868135497003,3306.9692259716003,1377.95400802433
+2,DALYs (Disability-Adjusted Life Years),483,Free State,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,798.91361402057,1220.02162301195,490.45484537753003
+2,DALYs (Disability-Adjusted Life Years),487,Mpumalanga,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,1891.3618025871,2590.59957414198,1115.85457324122
+2,DALYs (Disability-Adjusted Life Years),487,Mpumalanga,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,416.68294577074,677.85033418838,248.06381703835999
+2,DALYs (Disability-Adjusted Life Years),482,Eastern Cape,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,550.2348489342099,865.89682660775,332.11123245265003
+2,DALYs (Disability-Adjusted Life Years),484,Gauteng,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,1857.65680408527,2230.11263669518,1475.18945945363
+2,DALYs (Disability-Adjusted Life Years),487,Mpumalanga,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,3602.9984689478197,4169.41125204791,3118.84795202334
+2,DALYs (Disability-Adjusted Life Years),482,Eastern Cape,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,3860.08281188126,4379.31860812349,3406.37710715061
+2,DALYs (Disability-Adjusted Life Years),488,North-West,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,1477.54508412142,3598.65903888969,221.83082188323
+2,DALYs (Disability-Adjusted Life Years),482,Eastern Cape,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,2831.02419411883,3571.45915267688,2182.99318851355
+2,DALYs (Disability-Adjusted Life Years),484,Gauteng,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,231.26731761276,356.45469072671,98.02108409072
+2,DALYs (Disability-Adjusted Life Years),482,Eastern Cape,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,1427.5225932002302,1879.7637105300998,1042.12502975378
+2,DALYs (Disability-Adjusted Life Years),487,Mpumalanga,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,2414.22617650435,3469.9549432325102,1316.67682423747
+2,DALYs (Disability-Adjusted Life Years),487,Mpumalanga,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,1741.6440471058802,2258.1641463194,1312.13884455577
+2,DALYs (Disability-Adjusted Life Years),487,Mpumalanga,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,1663.77172348118,2158.27472610277,1276.36725714252
+2,DALYs (Disability-Adjusted Life Years),486,Limpopo,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,397.18002898559996,532.02539340411,302.37340248539
+2,DALYs (Disability-Adjusted Life Years),487,Mpumalanga,3,Both,22,All ages,294,All causes,102,Alcohol use,3,Rate,2023,1304.04985262382,1915.58403373999,848.5978160362199
+2,DALYs (Disability-Adjusted Life Years),482,Eastern Cape,3,Both,22,All ages,294,All causes,102,Alcohol use,3,Rate,2023,2046.8090134820898,2875.35074523987,1352.73923057512
+2,DALYs (Disability-Adjusted Life Years),487,Mpumalanga,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,589.59580303698,727.15071740692,473.82523834838
+2,DALYs (Disability-Adjusted Life Years),486,Limpopo,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,443.71564994068,654.1414530821299,258.2515385537
+2,DALYs (Disability-Adjusted Life Years),484,Gauteng,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,1687.2816876248,2259.09911590519,769.23286051502
+2,DALYs (Disability-Adjusted Life Years),482,Eastern Cape,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,3423.22004501768,4847.33648697945,1967.4177483576398
+2,DALYs (Disability-Adjusted Life Years),485,KwaZulu-Natal,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,1334.9820452655001,1916.4558708349498,810.67890867091
+2,DALYs (Disability-Adjusted Life Years),483,Free State,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,1602.00106890814,4052.78463067608,149.77077033525998
+2,DALYs (Disability-Adjusted Life Years),484,Gauteng,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,551.74627519409,774.7897498281501,373.16554299473
+2,DALYs (Disability-Adjusted Life Years),482,Eastern Cape,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,564.55435094587,703.59274808655,452.05653564701
+2,DALYs (Disability-Adjusted Life Years),486,Limpopo,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1186.5321224686002,1419.69797199989,975.96189691393
+2,DALYs (Disability-Adjusted Life Years),487,Mpumalanga,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,2354.98824621568,2819.14883389328,1910.8957304241899
+2,DALYs (Disability-Adjusted Life Years),486,Limpopo,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,2344.51291448342,3414.555721078,1380.19404924353
+2,DALYs (Disability-Adjusted Life Years),482,Eastern Cape,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,3275.46970969509,3836.6705145173796,2739.14124175696
+2,DALYs (Disability-Adjusted Life Years),483,Free State,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,753.98315339929,1094.32249333395,459.98745716897
+2,DALYs (Disability-Adjusted Life Years),482,Eastern Cape,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,505.56172312227994,769.7798089379299,229.49088118951002
+2,DALYs (Disability-Adjusted Life Years),485,KwaZulu-Natal,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,320.00581067707,453.05626754622,199.68731637049
+2,DALYs (Disability-Adjusted Life Years),485,KwaZulu-Natal,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,2904.34825745932,4125.5813396198,1661.61170796194
+2,DALYs (Disability-Adjusted Life Years),487,Mpumalanga,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,1729.3969552077199,2147.5969225642802,1324.3538873693699
+2,DALYs (Disability-Adjusted Life Years),487,Mpumalanga,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,1720.3438026940298,2373.42372358299,798.0029432435699
+2,DALYs (Disability-Adjusted Life Years),487,Mpumalanga,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,289.10407498453003,462.24918786019,128.2260105472
+2,DALYs (Disability-Adjusted Life Years),487,Mpumalanga,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,139.24614074707,184.93230250598,106.31798858848
+2,DALYs (Disability-Adjusted Life Years),486,Limpopo,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,1153.59646081244,2425.87899888336,239.20632691699
+2,DALYs (Disability-Adjusted Life Years),482,Eastern Cape,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,180.75736297345,232.12624157570002,139.24259909998
+2,DALYs (Disability-Adjusted Life Years),484,Gauteng,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,478.52007574216003,860.94881738854,220.33590545951
+2,DALYs (Disability-Adjusted Life Years),488,North-West,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,2921.99540494802,4108.25379906475,1667.50328886379
+2,DALYs (Disability-Adjusted Life Years),482,Eastern Cape,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,3086.6645701000302,3730.43943248157,2465.1931704408
+2,DALYs (Disability-Adjusted Life Years),483,Free State,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,1547.1863186426901,2514.90293929507,564.29912448581
+2,DALYs (Disability-Adjusted Life Years),483,Free State,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,2419.25258151621,3007.12884008729,1841.9323081510001
+2,DALYs (Disability-Adjusted Life Years),482,Eastern Cape,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,1816.64737415871,2782.92006503486,1075.8132962895702
+2,DALYs (Disability-Adjusted Life Years),484,Gauteng,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,444.99890587654,631.2443960097,280.56038566163
+2,DALYs (Disability-Adjusted Life Years),482,Eastern Cape,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,2516.31673779938,3480.63546903526,1093.02476850607
+2,DALYs (Disability-Adjusted Life Years),485,KwaZulu-Natal,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,1651.1025610668298,2061.98870189553,1315.58220772515
+2,DALYs (Disability-Adjusted Life Years),486,Limpopo,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,447.09090412597,769.03593922611,231.18037402725
+2,DALYs (Disability-Adjusted Life Years),486,Limpopo,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,2772.02417900741,3916.39231312638,1605.4243901182701
+2,DALYs (Disability-Adjusted Life Years),483,Free State,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,4292.95614829794,4897.09804378147,3792.9041278381396
+2,DALYs (Disability-Adjusted Life Years),482,Eastern Cape,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,1017.94366126263,2069.93841783989,370.66111560208
+2,DALYs (Disability-Adjusted Life Years),487,Mpumalanga,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,845.51485082678,1561.02295021733,272.11166325759
+2,DALYs (Disability-Adjusted Life Years),488,North-West,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,1824.26346417691,2685.50899630659,1005.44341725269
+2,DALYs (Disability-Adjusted Life Years),488,North-West,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,2440.7232853657997,3001.672888255,1887.3039749754498
+2,DALYs (Disability-Adjusted Life Years),483,Free State,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,3461.3079570407303,4758.04407653946,2103.67401718276
+2,DALYs (Disability-Adjusted Life Years),485,KwaZulu-Natal,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,2878.3463393419697,3246.3698981761,2536.53775031937
+2,DALYs (Disability-Adjusted Life Years),488,North-West,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,551.83697854025,896.92940143136,317.13439300839997
+2,DALYs (Disability-Adjusted Life Years),486,Limpopo,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,2097.99915464625,2717.70887646601,1568.5853009953
+2,DALYs (Disability-Adjusted Life Years),483,Free State,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,3682.1734123583597,4316.363506216269,3023.53154088099
+2,DALYs (Disability-Adjusted Life Years),487,Mpumalanga,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,518.21553256227,757.6534600815,312.75929318836
+2,DALYs (Disability-Adjusted Life Years),484,Gauteng,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,1232.09713274253,2361.41445812429,324.60943319008
+2,DALYs (Disability-Adjusted Life Years),485,KwaZulu-Natal,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,2244.08083803834,2724.90774063131,1799.11731558583
+2,DALYs (Disability-Adjusted Life Years),486,Limpopo,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,584.09844778396,714.49333339742,469.14226085897997
+2,DALYs (Disability-Adjusted Life Years),483,Free State,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,2754.45393516079,3713.4386643294,1347.22233783524
+2,DALYs (Disability-Adjusted Life Years),484,Gauteng,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,6952.86916996537,8670.31701438416,5065.7463463952
+2,DALYs (Disability-Adjusted Life Years),485,KwaZulu-Natal,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,498.14109151438,608.72343311572,387.82445167878
+2,DALYs (Disability-Adjusted Life Years),486,Limpopo,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,4467.921089757259,5170.51626462488,3970.00426440165
+2,DALYs (Disability-Adjusted Life Years),485,KwaZulu-Natal,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,1860.6306467978802,2270.81209584575,1400.59720410519
+2,DALYs (Disability-Adjusted Life Years),484,Gauteng,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,494.73565217688,746.87812602392,308.38969562278
+2,DALYs (Disability-Adjusted Life Years),482,Eastern Cape,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,527.2997309834,782.2134381059101,319.1257989589
+2,DALYs (Disability-Adjusted Life Years),485,KwaZulu-Natal,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,2859.91636717732,3498.67700970781,2355.49010024944
+2,DALYs (Disability-Adjusted Life Years),484,Gauteng,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,370.4329459513,463.27878586306997,297.50997165982
+2,DALYs (Disability-Adjusted Life Years),485,KwaZulu-Natal,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,127.70234940465001,170.06056879291998,95.00173279084001
+2,DALYs (Disability-Adjusted Life Years),487,Mpumalanga,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,13753.89805091838,16415.75774469076,10493.47325164432
+2,DALYs (Disability-Adjusted Life Years),482,Eastern Cape,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,13107.75419336434,16130.259024323259,10026.72465101726
+2,DALYs (Disability-Adjusted Life Years),485,KwaZulu-Natal,3,Both,22,All ages,294,All causes,102,Alcohol use,3,Rate,2023,1379.41174038759,1890.3865014791602,950.16215389101
+2,DALYs (Disability-Adjusted Life Years),484,Gauteng,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,1964.38014903721,2394.1032856994298,1574.1074885458902
+2,DALYs (Disability-Adjusted Life Years),483,Free State,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,3202.27191935784,3940.41906269509,2460.6822237393503
+2,DALYs (Disability-Adjusted Life Years),482,Eastern Cape,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,648.5480754934,958.45025499563,406.0240129928
+2,DALYs (Disability-Adjusted Life Years),486,Limpopo,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,2860.02413699548,3396.82786185223,2321.80819563731
+2,DALYs (Disability-Adjusted Life Years),485,KwaZulu-Natal,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,496.30301829405,745.71030015334,302.19452177425
+2,DALYs (Disability-Adjusted Life Years),484,Gauteng,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,915.0862317121099,1069.77656916883,787.0183736871099
+2,DALYs (Disability-Adjusted Life Years),483,Free State,3,Both,22,All ages,294,All causes,102,Alcohol use,3,Rate,2023,1843.2899049795,2578.3805164164,1266.43018804338
+2,DALYs (Disability-Adjusted Life Years),484,Gauteng,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,746.0672340137501,1235.2662001788399,279.43903135262997
+2,DALYs (Disability-Adjusted Life Years),487,Mpumalanga,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,430.47366729704,607.61906304663,248.87308862581
+2,DALYs (Disability-Adjusted Life Years),485,KwaZulu-Natal,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,391.66608636794,590.82409166103,172.74776403259
+2,DALYs (Disability-Adjusted Life Years),488,North-West,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,4951.785314259189,5540.03031585277,4366.52237840466
+2,DALYs (Disability-Adjusted Life Years),482,Eastern Cape,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,586.34675924168,725.05188845848,482.78387510766004
+2,DALYs (Disability-Adjusted Life Years),487,Mpumalanga,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,388.75646359636,471.96181271762003,308.97502833016
+2,DALYs (Disability-Adjusted Life Years),483,Free State,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,484.22653866511996,734.79643756907,199.57944198670998
+2,DALYs (Disability-Adjusted Life Years),486,Limpopo,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,2059.10551633655,2539.8892869412803,1594.2635221722599
+2,DALYs (Disability-Adjusted Life Years),487,Mpumalanga,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,898.2104085839901,1132.90057867405,730.2091290002301
+2,DALYs (Disability-Adjusted Life Years),482,Eastern Cape,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1393.5077119364998,1680.01323055378,1166.20414379468
+2,DALYs (Disability-Adjusted Life Years),485,KwaZulu-Natal,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,10520.76623567639,13234.30561008668,8070.30100947935
+2,DALYs (Disability-Adjusted Life Years),485,KwaZulu-Natal,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,271.3358103812,343.19533719129,207.10021253691
+2,DALYs (Disability-Adjusted Life Years),485,KwaZulu-Natal,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,549.95557715825,792.05078501552,347.7168529672
+2,DALYs (Disability-Adjusted Life Years),485,KwaZulu-Natal,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1084.91942352461,1318.99902132744,897.1554909262001
+2,DALYs (Disability-Adjusted Life Years),485,KwaZulu-Natal,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,1923.02398248963,2738.49652442904,783.29412950336
+2,DALYs (Disability-Adjusted Life Years),484,Gauteng,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,2972.60541484829,3415.13542836255,2584.99776700087
+2,DALYs (Disability-Adjusted Life Years),482,Eastern Cape,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,1804.0990146351799,4292.3274774035,111.43609769462999
+2,DALYs (Disability-Adjusted Life Years),486,Limpopo,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,206.40076106307998,263.39047986428,154.67569527567
+2,DALYs (Disability-Adjusted Life Years),483,Free State,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,501.88138682463995,643.42888337786,390.185577748
+2,DALYs (Disability-Adjusted Life Years),489,Northern Cape,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,913.7695877948499,1206.60455389905,646.33771221982
+2,DALYs (Disability-Adjusted Life Years),488,North-West,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,483.76897968702,593.83254168748,390.02272403351
+2,DALYs (Disability-Adjusted Life Years),487,Mpumalanga,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,1736.9347360883899,4254.62346043741,90.1356993728
+2,DALYs (Disability-Adjusted Life Years),486,Limpopo,3,Both,22,All ages,294,All causes,102,Alcohol use,3,Rate,2023,1361.74631616309,1873.14646133805,901.8688247109301
+2,DALYs (Disability-Adjusted Life Years),485,KwaZulu-Natal,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,551.68484483574,963.9539824501501,256.70055560455
+2,DALYs (Disability-Adjusted Life Years),488,North-West,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,2175.0388610895,2717.8089237377403,1707.52811325174
+2,DALYs (Disability-Adjusted Life Years),489,Northern Cape,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,501.17370638358,758.3590755868701,209.95289804891
+2,DALYs (Disability-Adjusted Life Years),488,North-West,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,2868.5155883402003,3528.04668806739,2180.0219924683
+2,DALYs (Disability-Adjusted Life Years),488,North-West,3,Both,22,All ages,294,All causes,102,Alcohol use,3,Rate,2023,1769.19828493208,2481.6357122045397,1177.08620680031
+2,DALYs (Disability-Adjusted Life Years),486,Limpopo,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,226.13402607286,354.02976871115,92.33622480855999
+2,DALYs (Disability-Adjusted Life Years),486,Limpopo,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,2425.17891287832,2958.6971498134,1888.36111341018
+2,DALYs (Disability-Adjusted Life Years),488,North-West,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,233.26906482526002,366.38961248306003,97.88267278379001
+2,DALYs (Disability-Adjusted Life Years),483,Free State,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,638.35868424205,1211.8165971463,280.68269289864
+2,DALYs (Disability-Adjusted Life Years),488,North-West,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,567.45037299268,829.94900988883,338.00786463345
+2,DALYs (Disability-Adjusted Life Years),490,Western Cape,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,2881.44942583516,4120.205405968861,1510.41167479016
+2,DALYs (Disability-Adjusted Life Years),488,North-West,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,2213.96820528501,2970.87515636241,1123.21364210091
+2,DALYs (Disability-Adjusted Life Years),484,Gauteng,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,1538.4310855981798,1914.6112320514299,1225.59668766089
+2,DALYs (Disability-Adjusted Life Years),486,Limpopo,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,2084.94513280012,2806.91411673041,1088.04036825849
+2,DALYs (Disability-Adjusted Life Years),490,Western Cape,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,817.1778296170501,1144.03697418928,565.63768140147
+2,DALYs (Disability-Adjusted Life Years),483,Free State,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,3126.19903545955,3685.5652539800603,2531.46821470332
+2,DALYs (Disability-Adjusted Life Years),483,Free State,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,192.52388960439,254.55380020133998,147.38561386186
+2,DALYs (Disability-Adjusted Life Years),483,Free State,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,541.33911396123,786.47005865567,327.09529476187
+2,DALYs (Disability-Adjusted Life Years),483,Free State,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,11890.079148093551,15113.5482904316,8918.30579424243
+2,DALYs (Disability-Adjusted Life Years),483,Free State,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,852.16705120774,989.1819105348801,739.59848982584
+2,DALYs (Disability-Adjusted Life Years),489,Northern Cape,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,1499.26655782766,2406.01393923861,788.35942973235
+2,DALYs (Disability-Adjusted Life Years),483,Free State,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1615.41256749691,1930.74090225029,1336.56874473192
+2,DALYs (Disability-Adjusted Life Years),489,Northern Cape,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,3425.14685780889,4878.8707207808,2002.7770424611801
+2,DALYs (Disability-Adjusted Life Years),490,Western Cape,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,370.01245570583995,618.58016024467,169.89077705319
+2,DALYs (Disability-Adjusted Life Years),484,Gauteng,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,367.31476318562,448.71389393437,283.76456333178
+2,DALYs (Disability-Adjusted Life Years),489,Northern Cape,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,1024.59005078336,1555.54968477325,639.39472383613
+2,DALYs (Disability-Adjusted Life Years),486,Limpopo,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,521.04977633404,748.72790764178,316.00215490482
+2,DALYs (Disability-Adjusted Life Years),485,KwaZulu-Natal,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,1447.7514806434299,2991.52069219957,266.15853533938997
+2,DALYs (Disability-Adjusted Life Years),488,North-West,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,2842.56251407781,3501.47584021001,2256.06599010641
+2,DALYs (Disability-Adjusted Life Years),488,North-West,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,161.96798787679998,206.46607134289,123.07798102607
+2,DALYs (Disability-Adjusted Life Years),488,North-West,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,461.89029826315993,671.45539414942,278.10288688571995
+2,DALYs (Disability-Adjusted Life Years),484,Gauteng,3,Both,22,All ages,294,All causes,102,Alcohol use,3,Rate,2023,1270.47892719103,1718.13296808985,939.69444049522
+2,DALYs (Disability-Adjusted Life Years),489,Northern Cape,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,975.99841684165,1766.1827862810699,445.31802589827
+2,DALYs (Disability-Adjusted Life Years),488,North-West,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,9608.60793578443,12517.4638100675,6743.866524988331
+2,DALYs (Disability-Adjusted Life Years),488,North-West,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,457.14288508183,581.61758186436,343.57818539068
+2,DALYs (Disability-Adjusted Life Years),488,North-West,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1398.85665852489,1755.66881871644,1073.89799263536
+2,DALYs (Disability-Adjusted Life Years),488,North-West,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,546.50592001603,1152.71463108309,246.93352991179
+2,DALYs (Disability-Adjusted Life Years),490,Western Cape,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,386.45575417341996,623.17996803552,168.84884167110002
+2,DALYs (Disability-Adjusted Life Years),489,Northern Cape,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,13577.44856925218,17576.26925173195,8226.769274805181
+2,DALYs (Disability-Adjusted Life Years),489,Northern Cape,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,952.8253625902399,1410.75968080087,593.12417555026
+2,DALYs (Disability-Adjusted Life Years),486,Limpopo,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,482.24505472132,880.65837538453,210.94124892613002
+2,DALYs (Disability-Adjusted Life Years),489,Northern Cape,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,4191.81359366566,4746.03536474707,3712.31746893943
+2,DALYs (Disability-Adjusted Life Years),484,Gauteng,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,2206.0136682322,2600.28352346034,1857.5776743274
+2,DALYs (Disability-Adjusted Life Years),490,Western Cape,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,1845.56950008988,2193.11601928621,1581.9605885357
+2,DALYs (Disability-Adjusted Life Years),489,Northern Cape,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,549.54453427081,716.82177089321,393.69782431766004
+2,DALYs (Disability-Adjusted Life Years),489,Northern Cape,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,1716.46187416767,2144.42842504007,1255.79923043502
+2,DALYs (Disability-Adjusted Life Years),490,Western Cape,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,288.04092931948003,385.63257182067,205.47903162534
+2,DALYs (Disability-Adjusted Life Years),490,Western Cape,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,2672.06222047698,3223.7162036316104,2147.19771411705
+2,DALYs (Disability-Adjusted Life Years),484,Gauteng,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,136.25537406269999,170.73832618877998,102.53049589644999
+2,DALYs (Disability-Adjusted Life Years),489,Northern Cape,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,1870.8559852103201,4937.24380139186,195.97310240708
+2,DALYs (Disability-Adjusted Life Years),489,Northern Cape,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,4805.9459294731005,5857.49209218211,3747.1041755951796
+2,DALYs (Disability-Adjusted Life Years),489,Northern Cape,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,726.5388984216501,924.8856253560599,566.68714171169
+2,DALYs (Disability-Adjusted Life Years),489,Northern Cape,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,3913.09350460222,4689.28005055652,3118.03006807258
+2,DALYs (Disability-Adjusted Life Years),489,Northern Cape,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,3333.37892081034,4045.89957414387,2765.27424831625
+2,DALYs (Disability-Adjusted Life Years),490,Western Cape,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,3716.8035915185296,4394.96158168715,2954.38327423324
+2,DALYs (Disability-Adjusted Life Years),490,Western Cape,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,2518.41454587511,3502.5423433201695,924.83179667111
+2,DALYs (Disability-Adjusted Life Years),490,Western Cape,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,2731.7277316846503,3221.74702060708,2233.96233653981
+2,DALYs (Disability-Adjusted Life Years),489,Northern Cape,3,Both,22,All ages,294,All causes,102,Alcohol use,3,Rate,2023,2313.55404528519,3191.3105910766703,1645.16926749119
+2,DALYs (Disability-Adjusted Life Years),489,Northern Cape,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,3160.7812673014996,4343.7271705768,1444.52746262488
+2,DALYs (Disability-Adjusted Life Years),490,Western Cape,3,Both,22,All ages,294,All causes,102,Alcohol use,3,Rate,2023,1870.16741943558,2409.70690415978,1382.25793764432
+2,DALYs (Disability-Adjusted Life Years),489,Northern Cape,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1593.93448662914,1917.1561884024,1296.08428718573
+2,DALYs (Disability-Adjusted Life Years),490,Western Cape,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,606.13589708039,1008.0726084435601,334.35839865978
+2,DALYs (Disability-Adjusted Life Years),490,Western Cape,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,163.09321371755,214.30420308447,124.62801861534
+2,DALYs (Disability-Adjusted Life Years),489,Northern Cape,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,240.99624853117,318.75531195503,179.10510362926001
+2,DALYs (Disability-Adjusted Life Years),490,Western Cape,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,478.65029606979004,714.55869712124,224.45528137888002
+2,DALYs (Disability-Adjusted Life Years),490,Western Cape,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1067.15634738431,1403.89578126319,705.13021301404
+2,DALYs (Disability-Adjusted Life Years),490,Western Cape,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,983.9491592034901,1738.00482839557,405.57722203573996
+2,DALYs (Disability-Adjusted Life Years),490,Western Cape,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,917.7140874136701,1237.39766587885,627.35421474029
+2,DALYs (Disability-Adjusted Life Years),490,Western Cape,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,4812.11210561215,7573.970669921121,2836.2186971973
+2,DALYs (Disability-Adjusted Life Years),490,Western Cape,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,424.94563325294,614.8475550666001,310.6533034277
+2,DALYs (Disability-Adjusted Life Years),490,Western Cape,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1214.20141933104,1417.22131260702,1000.28633826716

@@ -1,0 +1,541 @@
+measure_id,measure_name,location_id,location_name,sex_id,sex_name,age_id,age_name,cause_id,cause_name,rei_id,rei_name,metric_id,metric_name,year,val,upper,lower
+2,DALYs (Disability-Adjusted Life Years),4750,Acre,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1735.7790618690801,2533.86786544553,849.08927345124
+2,DALYs (Disability-Adjusted Life Years),4753,Amapá,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1758.95992939047,2595.36962452869,849.36473560059
+2,DALYs (Disability-Adjusted Life Years),4750,Acre,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,1465.46881003237,1775.9981927437898,1121.04741975821
+2,DALYs (Disability-Adjusted Life Years),4751,Alagoas,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,2511.6530067087197,3038.2472975159303,2052.62764201355
+2,DALYs (Disability-Adjusted Life Years),4754,Bahia,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,463.43217150019996,749.8354913114,239.71746518147998
+2,DALYs (Disability-Adjusted Life Years),4755,Ceará,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,236.9960474998,360.92307576506,97.87027647932
+2,DALYs (Disability-Adjusted Life Years),4751,Alagoas,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,2570.2661229451,3678.18847287112,1315.64989972337
+2,DALYs (Disability-Adjusted Life Years),4750,Acre,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,196.91791215035002,301.07230643432,79.94643015705
+2,DALYs (Disability-Adjusted Life Years),4753,Amapá,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,351.14900900378996,488.83367768986,261.13809760721
+2,DALYs (Disability-Adjusted Life Years),4750,Acre,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,1238.429121338,1681.65318394468,608.88336210742
+2,DALYs (Disability-Adjusted Life Years),4751,Alagoas,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,226.19897927534998,269.51742816383,179.33024212045
+2,DALYs (Disability-Adjusted Life Years),4755,Ceará,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,872.25672204484,978.39441495629,758.56732812969
+2,DALYs (Disability-Adjusted Life Years),4756,Distrito Federal,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1807.86310636132,2696.5910011464903,808.2331313847001
+2,DALYs (Disability-Adjusted Life Years),4753,Amapá,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,2079.34616478378,2425.22910516111,1818.5792631571499
+2,DALYs (Disability-Adjusted Life Years),4753,Amapá,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,1136.49725739929,1388.47431196427,860.81583413505
+2,DALYs (Disability-Adjusted Life Years),4753,Amapá,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,1096.95026842272,1364.36125441623,860.16287268786
+2,DALYs (Disability-Adjusted Life Years),4753,Amapá,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,861.26052654969,1081.88649093479,620.53370345677
+2,DALYs (Disability-Adjusted Life Years),4756,Distrito Federal,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,649.33318768192,848.61953325647,461.25122297621
+2,DALYs (Disability-Adjusted Life Years),4751,Alagoas,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,620.69072234439,874.40858452383,377.22132010172
+2,DALYs (Disability-Adjusted Life Years),4755,Ceará,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,228.89195502833002,467.86912186293995,90.91437464653
+2,DALYs (Disability-Adjusted Life Years),4754,Bahia,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,2347.2884503526197,3536.4078987813996,1131.12247453238
+2,DALYs (Disability-Adjusted Life Years),4752,Amazonas,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,463.67195766731,656.5180526374401,296.75735111146
+2,DALYs (Disability-Adjusted Life Years),4753,Amapá,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,582.1530018344,653.17702440733,511.19715850636
+2,DALYs (Disability-Adjusted Life Years),4756,Distrito Federal,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,257.75774732164,341.85518060038,193.07426355466998
+2,DALYs (Disability-Adjusted Life Years),4753,Amapá,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,183.59238960349,288.49279203686,80.60575005482
+2,DALYs (Disability-Adjusted Life Years),4754,Bahia,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,127.40908600776,230.85785426213,56.39138901376
+2,DALYs (Disability-Adjusted Life Years),4750,Acre,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,222.47085448901998,443.84026690152,88.27515589205001
+2,DALYs (Disability-Adjusted Life Years),4751,Alagoas,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,679.75922013204,907.58541585552,511.48047351213006
+2,DALYs (Disability-Adjusted Life Years),4751,Alagoas,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,784.42924266001,1174.1425897584,469.50009101351
+2,DALYs (Disability-Adjusted Life Years),4753,Amapá,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,1393.54589354474,1705.54552696909,1082.61514572023
+2,DALYs (Disability-Adjusted Life Years),4756,Distrito Federal,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,375.99397346477,444.95370170081,288.85186256262
+2,DALYs (Disability-Adjusted Life Years),4753,Amapá,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,1172.62529555579,1670.12368045131,609.6592677024399
+2,DALYs (Disability-Adjusted Life Years),4750,Acre,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,1631.1433613354302,1958.73764069669,1311.08589428962
+2,DALYs (Disability-Adjusted Life Years),4756,Distrito Federal,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,1719.3736386911198,2054.60639958814,1411.2407105171
+2,DALYs (Disability-Adjusted Life Years),4752,Amazonas,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,531.46369184755,880.76316811064,268.76509338551
+2,DALYs (Disability-Adjusted Life Years),4756,Distrito Federal,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,246.58601095857003,296.63463948805,194.57095300453
+2,DALYs (Disability-Adjusted Life Years),4754,Bahia,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,734.4608900384201,1036.17009321342,462.36750903344006
+2,DALYs (Disability-Adjusted Life Years),4750,Acre,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,374.17532884711,496.44853895144,272.32632696693
+2,DALYs (Disability-Adjusted Life Years),4750,Acre,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,233.53396945471,412.38168435187,112.01697750365001
+2,DALYs (Disability-Adjusted Life Years),4753,Amapá,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,410.99247996399004,552.38892378626,315.50871197008
+2,DALYs (Disability-Adjusted Life Years),4755,Ceará,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,152.58284857909,294.67975590753,62.230272085660005
+2,DALYs (Disability-Adjusted Life Years),4754,Bahia,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,358.21355423551,487.00783581453,259.07477364759
+2,DALYs (Disability-Adjusted Life Years),4752,Amazonas,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,234.66573106318,381.42126920774,139.67662654699
+2,DALYs (Disability-Adjusted Life Years),4756,Distrito Federal,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,881.07346973222,1054.6289641408998,751.23977152265
+2,DALYs (Disability-Adjusted Life Years),4750,Acre,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,517.76974354699,840.93148002191,275.27162877617
+2,DALYs (Disability-Adjusted Life Years),4754,Bahia,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,328.32444363238,399.87317857325,222.08740837051
+2,DALYs (Disability-Adjusted Life Years),4751,Alagoas,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,454.89977970283996,506.54713294283,405.54170916949005
+2,DALYs (Disability-Adjusted Life Years),4752,Amazonas,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1945.0117766227502,2820.7122782731303,987.53110088687
+2,DALYs (Disability-Adjusted Life Years),4751,Alagoas,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,1449.19632188234,1685.11472294639,1247.2301936710599
+2,DALYs (Disability-Adjusted Life Years),4751,Alagoas,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,2772.40489102357,3272.5891286663104,2207.47683997456
+2,DALYs (Disability-Adjusted Life Years),4756,Distrito Federal,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,1336.23415433913,1598.67380722574,1093.79098958532
+2,DALYs (Disability-Adjusted Life Years),4753,Amapá,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,822.25272758213,923.7099553485501,716.4144149241
+2,DALYs (Disability-Adjusted Life Years),4756,Distrito Federal,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,1238.19148996379,1558.01460566446,940.8514295889601
+2,DALYs (Disability-Adjusted Life Years),4750,Acre,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,512.12202688662,702.4278481885,343.84871020291
+2,DALYs (Disability-Adjusted Life Years),4751,Alagoas,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,1620.45706805579,1999.39572159713,1279.58035515287
+2,DALYs (Disability-Adjusted Life Years),4755,Ceará,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,686.08833228489,955.87508703424,459.41026670905
+2,DALYs (Disability-Adjusted Life Years),4756,Distrito Federal,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,1066.04311963772,1287.52669726449,887.41541315835
+2,DALYs (Disability-Adjusted Life Years),4751,Alagoas,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,1275.6449123908799,1532.58687829332,1067.4520793960999
+2,DALYs (Disability-Adjusted Life Years),4754,Bahia,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,2432.028359026,2932.28820755655,1989.28940392494
+2,DALYs (Disability-Adjusted Life Years),4756,Distrito Federal,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,541.10737510276,929.03464811033,191.43699056393
+2,DALYs (Disability-Adjusted Life Years),4755,Ceará,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,590.73271294315,945.8172215117199,307.80483591369
+2,DALYs (Disability-Adjusted Life Years),4753,Amapá,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,222.40706196015998,446.54283457528,87.22020368457
+2,DALYs (Disability-Adjusted Life Years),4751,Alagoas,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,55.79743668502,77.71017686357,28.86801224098
+2,DALYs (Disability-Adjusted Life Years),4756,Distrito Federal,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,1178.37067444838,1596.38988285462,662.42015539258
+2,DALYs (Disability-Adjusted Life Years),4750,Acre,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,1991.80172545139,2343.30661384728,1744.02199188452
+2,DALYs (Disability-Adjusted Life Years),4754,Bahia,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,250.81955371365999,294.49141724335,201.02926595319
+2,DALYs (Disability-Adjusted Life Years),4752,Amazonas,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,1381.00723533331,1654.86429926507,1095.07347760113
+2,DALYs (Disability-Adjusted Life Years),4753,Amapá,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,166.83804284754999,297.74095992139,85.11361394254
+2,DALYs (Disability-Adjusted Life Years),4753,Amapá,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,504.84941202457003,697.21953078159,327.63053832042
+2,DALYs (Disability-Adjusted Life Years),4752,Amazonas,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,333.91962413564,451.9904454599,243.37925426001
+2,DALYs (Disability-Adjusted Life Years),4751,Alagoas,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,2048.81217988978,2798.9021602352,1069.81123352196
+2,DALYs (Disability-Adjusted Life Years),4751,Alagoas,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1171.24587523245,1315.4496092761,1004.95344840658
+2,DALYs (Disability-Adjusted Life Years),4754,Bahia,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,1289.4928709781,1505.81923038749,1111.20242121621
+2,DALYs (Disability-Adjusted Life Years),4750,Acre,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,352.89085965155,446.86126929847,223.72597274276
+2,DALYs (Disability-Adjusted Life Years),4755,Ceará,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,300.34911799866,365.34410330457,193.12024519671
+2,DALYs (Disability-Adjusted Life Years),4754,Bahia,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,2353.76486087116,2828.51750435923,1840.0690429634599
+2,DALYs (Disability-Adjusted Life Years),4756,Distrito Federal,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,169.74457173921002,271.30110411084996,66.01581539394
+2,DALYs (Disability-Adjusted Life Years),4751,Alagoas,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,314.40570832827,495.63027960172,126.98475424225
+2,DALYs (Disability-Adjusted Life Years),4755,Ceará,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,534.26299723898,705.49475621018,398.29124019918
+2,DALYs (Disability-Adjusted Life Years),4755,Ceará,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,676.12635258108,968.99167174437,434.25853033959
+2,DALYs (Disability-Adjusted Life Years),4755,Ceará,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,2009.54370110327,3033.731544007,912.9973533152701
+2,DALYs (Disability-Adjusted Life Years),4754,Bahia,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,779.19129292115,1210.7365433159,401.24301740299995
+2,DALYs (Disability-Adjusted Life Years),4750,Acre,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,1466.45157524642,1814.8621215898697,1131.84574312118
+2,DALYs (Disability-Adjusted Life Years),4752,Amazonas,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,495.10266478517997,586.65533745121,404.03382074147
+2,DALYs (Disability-Adjusted Life Years),4756,Distrito Federal,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,323.38387905313,361.09092642426,287.96665977255003
+2,DALYs (Disability-Adjusted Life Years),4756,Distrito Federal,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,229.94998589876,495.95458871238,70.01631033397
+2,DALYs (Disability-Adjusted Life Years),4758,Goiás,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,2044.28394846905,3106.93717547916,944.57070601084
+2,DALYs (Disability-Adjusted Life Years),4754,Bahia,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,407.57664180753994,451.24684574725006,371.14389070754004
+2,DALYs (Disability-Adjusted Life Years),4751,Alagoas,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,239.11651042831002,476.6110886635,96.96618289347
+2,DALYs (Disability-Adjusted Life Years),4755,Ceará,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,1900.0724394211702,2315.76561453954,1495.2339838677701
+2,DALYs (Disability-Adjusted Life Years),4754,Bahia,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,1732.0599068064698,2417.9904642942897,909.54683735353
+2,DALYs (Disability-Adjusted Life Years),4756,Distrito Federal,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,54.928763151949994,76.24620950879999,33.07152003111
+2,DALYs (Disability-Adjusted Life Years),4758,Goiás,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,502.58522041393,665.0851232697099,387.90582296176
+2,DALYs (Disability-Adjusted Life Years),4754,Bahia,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,1493.62775753012,1822.0829336394797,1165.34191852417
+2,DALYs (Disability-Adjusted Life Years),4758,Goiás,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,789.11133085523,1029.90511932477,557.0431775024
+2,DALYs (Disability-Adjusted Life Years),4754,Bahia,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,1625.2248763941097,1965.63110916291,1332.8913317372
+2,DALYs (Disability-Adjusted Life Years),4751,Alagoas,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,180.35396783645,326.80557066621003,83.453767611
+2,DALYs (Disability-Adjusted Life Years),4756,Distrito Federal,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,45.22550803973,88.95599247355,17.19597479951
+2,DALYs (Disability-Adjusted Life Years),4752,Amazonas,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,2049.22388766142,2480.54020519163,1775.42623719225
+2,DALYs (Disability-Adjusted Life Years),4750,Acre,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,965.6858460394701,1175.43795314615,793.30328358933
+2,DALYs (Disability-Adjusted Life Years),4750,Acre,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,1533.3880854711801,1869.75574743082,1221.20883296272
+2,DALYs (Disability-Adjusted Life Years),4756,Distrito Federal,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,704.11910642334,791.5280471495299,617.4673383826901
+2,DALYs (Disability-Adjusted Life Years),4753,Amapá,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,542.19150307855,861.42552715911,284.75921853811997
+2,DALYs (Disability-Adjusted Life Years),4754,Bahia,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,288.85676026697996,451.11916987416,116.94353145116001
+2,DALYs (Disability-Adjusted Life Years),4751,Alagoas,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,927.9682324668,1259.0266226427,627.8396630718601
+2,DALYs (Disability-Adjusted Life Years),4756,Distrito Federal,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,511.51151263346,707.51264802653,340.1197717246
+2,DALYs (Disability-Adjusted Life Years),4752,Amazonas,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,1407.5373219788898,1691.6683238603,1125.3039867576401
+2,DALYs (Disability-Adjusted Life Years),4752,Amazonas,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,1807.5631992499002,2237.43574892186,1477.8211662037
+2,DALYs (Disability-Adjusted Life Years),4754,Bahia,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,101.55334730391,118.83303288161001,83.61570401746
+2,DALYs (Disability-Adjusted Life Years),4761,Mato Grosso do Sul,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,2413.7256770999898,3536.8031389469597,1153.31966054888
+2,DALYs (Disability-Adjusted Life Years),4755,Ceará,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,265.57346451453,313.26317088332,214.11484965399
+2,DALYs (Disability-Adjusted Life Years),4754,Bahia,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1048.92539678571,1178.83943619445,913.07133472635
+2,DALYs (Disability-Adjusted Life Years),4752,Amazonas,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,144.23340918135,170.98566736834,117.47354004477
+2,DALYs (Disability-Adjusted Life Years),4754,Bahia,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,224.48245860351997,449.21240753143996,95.98227893261
+2,DALYs (Disability-Adjusted Life Years),4755,Ceará,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,1199.51004823996,1441.30404084098,992.93513931097
+2,DALYs (Disability-Adjusted Life Years),4752,Amazonas,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,1122.00918729499,1422.14974719975,888.55233985997
+2,DALYs (Disability-Adjusted Life Years),4756,Distrito Federal,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,544.72751699279,896.60995847947,268.80494744829997
+2,DALYs (Disability-Adjusted Life Years),4757,Espírito Santo,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,525.60385197247,869.8848302097999,259.28906863602003
+2,DALYs (Disability-Adjusted Life Years),4760,Minas Gerais,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,225.57659285166,501.96423094587004,71.34410623991
+2,DALYs (Disability-Adjusted Life Years),4757,Espírito Santo,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,72.93584101421,140.71564225487,28.94321893505
+2,DALYs (Disability-Adjusted Life Years),4757,Espírito Santo,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,796.53475797875,1125.22842833999,528.04492025856
+2,DALYs (Disability-Adjusted Life Years),4751,Alagoas,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,518.17689165565,844.5340099475301,264.31564838295003
+2,DALYs (Disability-Adjusted Life Years),4755,Ceará,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,1918.7047626304702,2234.8472310854,1546.19830827183
+2,DALYs (Disability-Adjusted Life Years),4752,Amazonas,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,703.68469234747,1078.6950871767601,370.99873490408
+2,DALYs (Disability-Adjusted Life Years),4755,Ceará,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,819.19669480302,1230.71466770063,471.36497301523
+2,DALYs (Disability-Adjusted Life Years),4759,Maranhão,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,2190.25836622682,3240.71299301224,1094.26009604315
+2,DALYs (Disability-Adjusted Life Years),4760,Minas Gerais,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,225.61679437318998,350.10763786717,90.70736812116
+2,DALYs (Disability-Adjusted Life Years),4757,Espírito Santo,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,2407.27377937987,3562.19948109497,1175.39419099058
+2,DALYs (Disability-Adjusted Life Years),4750,Acre,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,147.4785140836,176.60223635718,117.63598734734
+2,DALYs (Disability-Adjusted Life Years),4754,Bahia,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,725.14980551974,1003.81318143673,472.47146201615
+2,DALYs (Disability-Adjusted Life Years),4758,Goiás,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,1038.72242238423,1222.45497655428,908.43505046192
+2,DALYs (Disability-Adjusted Life Years),4758,Goiás,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,1995.56584940821,2395.78563403817,1590.45955215775
+2,DALYs (Disability-Adjusted Life Years),4753,Amapá,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,310.59454546115995,369.02011455339004,228.67677083320999
+2,DALYs (Disability-Adjusted Life Years),4752,Amazonas,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,1031.5578523782501,1282.17379820313,840.6421337972799
+2,DALYs (Disability-Adjusted Life Years),4758,Goiás,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,366.76473981823,404.20263742862994,333.30552593787
+2,DALYs (Disability-Adjusted Life Years),4759,Maranhão,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,199.70371773809,348.59452013771,91.49216014879
+2,DALYs (Disability-Adjusted Life Years),4757,Espírito Santo,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,484.79331568158005,731.8384892642499,281.70391316389004
+2,DALYs (Disability-Adjusted Life Years),4751,Alagoas,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,342.34576895446,420.33548222713995,217.20744834509
+2,DALYs (Disability-Adjusted Life Years),4759,Maranhão,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,589.7676957280199,803.53457415269,438.83568559351
+2,DALYs (Disability-Adjusted Life Years),4759,Maranhão,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,1268.90569524059,1650.50470826845,970.5961978112
+2,DALYs (Disability-Adjusted Life Years),4752,Amazonas,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,1221.30887073207,1693.41419766953,661.84833121929
+2,DALYs (Disability-Adjusted Life Years),4755,Ceará,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,1636.5478457500599,2011.75380524746,1278.6921213938801
+2,DALYs (Disability-Adjusted Life Years),4755,Ceará,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,1543.19836092151,2149.66598928849,756.8783315865201
+2,DALYs (Disability-Adjusted Life Years),4758,Goiás,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,1615.8813790495701,2202.38803375223,843.1383855223501
+2,DALYs (Disability-Adjusted Life Years),4757,Espírito Santo,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,525.43673856125,691.5679389739901,378.18601551540996
+2,DALYs (Disability-Adjusted Life Years),4758,Goiás,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,89.37573034427,176.41432608558,35.54813767356
+2,DALYs (Disability-Adjusted Life Years),4750,Acre,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,750.02890294368,1127.46903654222,396.97640076601
+2,DALYs (Disability-Adjusted Life Years),4760,Minas Gerais,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,86.83579987563,188.28625127513,24.45154585665
+2,DALYs (Disability-Adjusted Life Years),4760,Minas Gerais,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,2252.03010858791,3376.0688560428403,1025.70506948564
+2,DALYs (Disability-Adjusted Life Years),4752,Amazonas,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,678.1815036054601,746.45979208371,612.53879522136
+2,DALYs (Disability-Adjusted Life Years),4760,Minas Gerais,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,496.77489302230003,665.87364445125,355.45102589827
+2,DALYs (Disability-Adjusted Life Years),4758,Goiás,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,1808.3558130045699,2176.12388510476,1425.1808992716801
+2,DALYs (Disability-Adjusted Life Years),4762,Mato Grosso,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,2241.75229529597,3282.5253261892594,1122.3924155601
+2,DALYs (Disability-Adjusted Life Years),4752,Amazonas,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,220.69692111446997,441.06677114123,87.6134975378
+2,DALYs (Disability-Adjusted Life Years),4752,Amazonas,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,216.23019349432,331.91654082048996,95.80372955853
+2,DALYs (Disability-Adjusted Life Years),4755,Ceará,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,358.92171520756,394.53047199283003,318.83263220762
+2,DALYs (Disability-Adjusted Life Years),4755,Ceará,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,1217.60474957348,1470.92068574378,1022.49492445301
+2,DALYs (Disability-Adjusted Life Years),4753,Amapá,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,1623.71902922714,1988.5090653582,1324.63700444813
+2,DALYs (Disability-Adjusted Life Years),4757,Espírito Santo,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,349.44948925402997,413.05809035872,261.82997314339997
+2,DALYs (Disability-Adjusted Life Years),4760,Minas Gerais,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,148.04332822118,189.18059773457,116.15424431413
+2,DALYs (Disability-Adjusted Life Years),4760,Minas Gerais,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,542.94545473182,903.68083647837,266.63121437398996
+2,DALYs (Disability-Adjusted Life Years),4757,Espírito Santo,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,2297.4153305466602,2631.47838423461,1920.8305894243601
+2,DALYs (Disability-Adjusted Life Years),4752,Amazonas,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,347.29514280272997,426.42881408057997,289.79742097613
+2,DALYs (Disability-Adjusted Life Years),4750,Acre,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,391.96818567716997,452.53381629768,341.68436243209
+2,DALYs (Disability-Adjusted Life Years),4755,Ceará,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,182.56880247328,264.0445283768,144.07877680484
+2,DALYs (Disability-Adjusted Life Years),4760,Minas Gerais,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,753.6515637159699,1030.78369900617,503.41881608342004
+2,DALYs (Disability-Adjusted Life Years),4752,Amazonas,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1047.61919513789,1178.40679920534,919.3631280968499
+2,DALYs (Disability-Adjusted Life Years),4759,Maranhão,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,1577.46413485267,1886.72676568108,1352.17770391321
+2,DALYs (Disability-Adjusted Life Years),4758,Goiás,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,76.66031348044,105.42589925903,44.98403102688
+2,DALYs (Disability-Adjusted Life Years),4759,Maranhão,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,2221.46379195509,2650.1987968717203,1725.53455099812
+2,DALYs (Disability-Adjusted Life Years),4753,Amapá,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,138.95268333036,165.85838921431,111.90118518928
+2,DALYs (Disability-Adjusted Life Years),4750,Acre,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,161.77405248592,187.65694174617,136.66938724202
+2,DALYs (Disability-Adjusted Life Years),4757,Espírito Santo,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,1228.95473354899,1476.80681002315,1013.70448576139
+2,DALYs (Disability-Adjusted Life Years),4758,Goiás,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,1137.89014172845,1360.88180025668,930.54817625922
+2,DALYs (Disability-Adjusted Life Years),4759,Maranhão,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,356.12900911129003,426.38997180798003,250.53831043404
+2,DALYs (Disability-Adjusted Life Years),4760,Minas Gerais,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,1051.47708289068,1383.90060034769,752.73589533095
+2,DALYs (Disability-Adjusted Life Years),4760,Minas Gerais,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,1000.6430600908301,1179.22787884684,856.9560100863399
+2,DALYs (Disability-Adjusted Life Years),4757,Espírito Santo,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,2258.00712911186,2777.24654297154,1802.3327696499398
+2,DALYs (Disability-Adjusted Life Years),4758,Goiás,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,238.52061813972003,486.11957226028,84.37462474237
+2,DALYs (Disability-Adjusted Life Years),4757,Espírito Santo,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,1814.4291143088901,2474.79434820881,971.3204958478
+2,DALYs (Disability-Adjusted Life Years),4758,Goiás,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,339.4166381689,403.62195175459,233.02262739553
+2,DALYs (Disability-Adjusted Life Years),4759,Maranhão,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,1792.34777742097,2420.10082299432,906.42727426864
+2,DALYs (Disability-Adjusted Life Years),4750,Acre,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,790.5704011484099,883.7380031822901,691.68399253112
+2,DALYs (Disability-Adjusted Life Years),4760,Minas Gerais,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,344.08101008494,411.03326735995006,232.25748772828
+2,DALYs (Disability-Adjusted Life Years),4760,Minas Gerais,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1045.08886331836,1178.31157015934,921.0195406220599
+2,DALYs (Disability-Adjusted Life Years),4759,Maranhão,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,1369.78253619348,1706.4200230839401,1050.5163669927001
+2,DALYs (Disability-Adjusted Life Years),4757,Espírito Santo,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,1686.95155435831,2075.19687263632,1318.14893592875
+2,DALYs (Disability-Adjusted Life Years),4758,Goiás,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,212.93677935895002,328.61053887308,84.43452262773
+2,DALYs (Disability-Adjusted Life Years),4760,Minas Gerais,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,2018.7952093418198,2446.8514348437197,1614.67132586617
+2,DALYs (Disability-Adjusted Life Years),4760,Minas Gerais,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,2186.48375394811,2579.96498772676,1754.4883165791302
+2,DALYs (Disability-Adjusted Life Years),4758,Goiás,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,929.9247389619001,1052.85538373719,826.1568000677601
+2,DALYs (Disability-Adjusted Life Years),4761,Mato Grosso do Sul,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,612.16343920901,782.51741163491,472.65090090779
+2,DALYs (Disability-Adjusted Life Years),4761,Mato Grosso do Sul,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,1138.15040875541,1448.91866559304,846.7818666252499
+2,DALYs (Disability-Adjusted Life Years),4753,Amapá,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,578.26666441158,938.1957527385199,283.49296084621
+2,DALYs (Disability-Adjusted Life Years),4758,Goiás,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,492.76277754828,798.62110965881,248.54114562693
+2,DALYs (Disability-Adjusted Life Years),4759,Maranhão,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,2285.39202147245,2795.99484423477,1862.5569800857702
+2,DALYs (Disability-Adjusted Life Years),4761,Mato Grosso do Sul,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,362.60114213849,428.84468402582,254.00535355974003
+2,DALYs (Disability-Adjusted Life Years),4759,Maranhão,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,1044.84306630838,1259.45839879806,849.23053123986
+2,DALYs (Disability-Adjusted Life Years),4757,Espírito Santo,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,373.02901890877,445.57344752621,295.30579813995996
+2,DALYs (Disability-Adjusted Life Years),4760,Minas Gerais,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,1698.68825268791,2377.83026799284,874.9978496514699
+2,DALYs (Disability-Adjusted Life Years),4757,Espírito Santo,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,1357.65747127826,1615.66959186224,1139.74078041632
+2,DALYs (Disability-Adjusted Life Years),4757,Espírito Santo,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,245.51914122927002,485.52891339411997,91.26466244468
+2,DALYs (Disability-Adjusted Life Years),4758,Goiás,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,1908.72753797423,2342.8778654863,1567.4054048171502
+2,DALYs (Disability-Adjusted Life Years),4760,Minas Gerais,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,1285.3869102159601,1535.21163890946,1088.07710779364
+2,DALYs (Disability-Adjusted Life Years),4760,Minas Gerais,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,2410.12613196359,2794.17684938583,2072.08723676508
+2,DALYs (Disability-Adjusted Life Years),4759,Maranhão,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,202.93585425471,428.50330941497,71.47037347303
+2,DALYs (Disability-Adjusted Life Years),4763,Pará,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1853.99715187801,2754.28010874466,904.1512091489999
+2,DALYs (Disability-Adjusted Life Years),4759,Maranhão,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,210.56173835945998,248.13317896036003,165.92966674354
+2,DALYs (Disability-Adjusted Life Years),4761,Mato Grosso do Sul,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,126.73490786521,248.54583598199,52.22007068128
+2,DALYs (Disability-Adjusted Life Years),4762,Mato Grosso,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,670.4321862541,911.69795115681,456.11116428875
+2,DALYs (Disability-Adjusted Life Years),4762,Mato Grosso,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,535.66343047165,890.0892141762101,271.86210480592
+2,DALYs (Disability-Adjusted Life Years),4759,Maranhão,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,287.9782847149,444.37488244309003,101.82762022515001
+2,DALYs (Disability-Adjusted Life Years),4760,Minas Gerais,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,320.42859987365,383.10944438730996,258.77042037686005
+2,DALYs (Disability-Adjusted Life Years),4761,Mato Grosso do Sul,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,2501.92646150543,2993.89259424908,1950.4450058167301
+2,DALYs (Disability-Adjusted Life Years),4761,Mato Grosso do Sul,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,1201.99583268229,1401.91569847856,1045.33736401606
+2,DALYs (Disability-Adjusted Life Years),4758,Goiás,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,309.99682797622,371.10579131469,253.55571592042998
+2,DALYs (Disability-Adjusted Life Years),4757,Espírito Santo,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,699.45701583177,1166.87814387824,329.52706077398
+2,DALYs (Disability-Adjusted Life Years),4758,Goiás,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,760.6113064807599,1048.1599681652199,524.37266553983
+2,DALYs (Disability-Adjusted Life Years),4757,Espírito Santo,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,243.63057483846998,376.80158228937,96.20103675527
+2,DALYs (Disability-Adjusted Life Years),4763,Pará,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,1653.09399716836,1981.2237495676802,1300.90513692328
+2,DALYs (Disability-Adjusted Life Years),4761,Mato Grosso do Sul,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,2308.1010476861197,2689.22389099282,1986.9015172276997
+2,DALYs (Disability-Adjusted Life Years),4759,Maranhão,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,893.1920963338001,1339.47536380015,491.3815730216
+2,DALYs (Disability-Adjusted Life Years),4763,Pará,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,1614.25213833097,1893.04351647855,1409.8307780960301
+2,DALYs (Disability-Adjusted Life Years),4762,Mato Grosso,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,1259.59507562381,1552.71675078913,979.18238368674
+2,DALYs (Disability-Adjusted Life Years),4762,Mato Grosso,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,127.42778711368999,211.6583876357,73.42529321271
+2,DALYs (Disability-Adjusted Life Years),4761,Mato Grosso do Sul,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,1896.8599789136401,2639.77923734133,1005.36096373366
+2,DALYs (Disability-Adjusted Life Years),4762,Mato Grosso,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,430.96793019722,581.70185557862,319.12849049197
+2,DALYs (Disability-Adjusted Life Years),4763,Pará,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,600.63360725311,655.9793203482,549.3865275867399
+2,DALYs (Disability-Adjusted Life Years),4761,Mato Grosso do Sul,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,2029.01370271185,2467.8085636529,1624.94982944435
+2,DALYs (Disability-Adjusted Life Years),4763,Pará,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,1341.26979967118,1928.5425719401599,671.9328021153
+2,DALYs (Disability-Adjusted Life Years),4759,Maranhão,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,475.71136974414003,785.8827673221,249.90661091355
+2,DALYs (Disability-Adjusted Life Years),4763,Pará,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,1234.33868955009,1517.60930743345,982.93036156615
+2,DALYs (Disability-Adjusted Life Years),4759,Maranhão,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,755.73900075267,1028.05060244324,499.80706173466
+2,DALYs (Disability-Adjusted Life Years),4764,Paraíba,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,980.9971328284299,1328.95914362981,705.31643431031
+2,DALYs (Disability-Adjusted Life Years),4760,Minas Gerais,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,786.7569634085701,1242.6699328135,394.57892335824994
+2,DALYs (Disability-Adjusted Life Years),4764,Paraíba,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,2514.3872587448,3729.76305305881,1219.84298120887
+2,DALYs (Disability-Adjusted Life Years),4758,Goiás,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,763.5744514356701,1185.63044997381,403.02052414567004
+2,DALYs (Disability-Adjusted Life Years),4762,Mato Grosso,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,1799.35444931373,2143.20836567563,1449.87206877769
+2,DALYs (Disability-Adjusted Life Years),4762,Mato Grosso,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,1318.1145319346099,1518.17779911538,1160.04403272384
+2,DALYs (Disability-Adjusted Life Years),4761,Mato Grosso do Sul,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,1129.89387471385,1366.42214491762,920.35142278491
+2,DALYs (Disability-Adjusted Life Years),4761,Mato Grosso do Sul,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,287.49093177303996,342.18001888514,230.26253935434002
+2,DALYs (Disability-Adjusted Life Years),4761,Mato Grosso do Sul,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,237.53039258592003,477.99703756568,87.77439172327999
+2,DALYs (Disability-Adjusted Life Years),4759,Maranhão,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,561.61907887756,619.75050065758,499.15560213028
+2,DALYs (Disability-Adjusted Life Years),4757,Espírito Santo,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,439.80348856103996,489.98054903733004,401.99484112652
+2,DALYs (Disability-Adjusted Life Years),4765,Paraná,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,246.85006820421,288.63952317556,205.75640909149
+2,DALYs (Disability-Adjusted Life Years),4763,Pará,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,280.15715542871,537.3568908403,109.62502147404
+2,DALYs (Disability-Adjusted Life Years),4764,Paraíba,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,154.07509003802002,290.07931185278,63.06122987455
+2,DALYs (Disability-Adjusted Life Years),4764,Paraíba,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,2324.93601859816,2717.90739066671,1889.97690994116
+2,DALYs (Disability-Adjusted Life Years),4764,Paraíba,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,625.50173712517,825.5536240621201,469.88158184928
+2,DALYs (Disability-Adjusted Life Years),4763,Pará,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,915.50564529796,1115.75322378515,739.46746537174
+2,DALYs (Disability-Adjusted Life Years),4762,Mato Grosso,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,1571.1809401489502,2131.46358286767,827.3448674633499
+2,DALYs (Disability-Adjusted Life Years),4763,Pará,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,192.39803183987001,352.11510045789,88.92923684313
+2,DALYs (Disability-Adjusted Life Years),4763,Pará,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,237.31269853444,308.72894549641,184.40322204599
+2,DALYs (Disability-Adjusted Life Years),4762,Mato Grosso,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,1557.15742809624,1886.73960475517,1240.2379130284398
+2,DALYs (Disability-Adjusted Life Years),4763,Pará,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,331.47892127596003,438.58752718571003,243.32541566948
+2,DALYs (Disability-Adjusted Life Years),4766,Pernambuco,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,2486.8493724290697,3685.3411850366397,1196.84924441935
+2,DALYs (Disability-Adjusted Life Years),4760,Minas Gerais,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,316.96173063371,348.80739754052996,289.62868457451
+2,DALYs (Disability-Adjusted Life Years),4764,Paraíba,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,1906.1637032137198,2569.33694736498,949.7494148681999
+2,DALYs (Disability-Adjusted Life Years),4759,Maranhão,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,248.4929793132,312.18872662229,212.86178431823
+2,DALYs (Disability-Adjusted Life Years),4762,Mato Grosso,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,345.97669658523,404.24359299446,271.03502748885
+2,DALYs (Disability-Adjusted Life Years),4765,Paraná,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,230.86636950022003,458.37996308770005,84.78020138101
+2,DALYs (Disability-Adjusted Life Years),4765,Paraná,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,2421.82448247698,3643.03145966732,1122.0590284780399
+2,DALYs (Disability-Adjusted Life Years),4761,Mato Grosso do Sul,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,214.69164876600001,340.15398878882,88.56591232824
+2,DALYs (Disability-Adjusted Life Years),4757,Espírito Santo,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,54.60525351283,79.58479328353,29.19919469777
+2,DALYs (Disability-Adjusted Life Years),4764,Paraíba,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,1176.90571805984,1365.56866659816,1018.90859114721
+2,DALYs (Disability-Adjusted Life Years),4763,Pará,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,1264.06798910155,1533.44877521483,997.5164485970699
+2,DALYs (Disability-Adjusted Life Years),4763,Pará,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,309.2508395299,367.43826235004,230.16063476105998
+2,DALYs (Disability-Adjusted Life Years),4768,Rio de Janeiro,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,3009.16927157126,4372.906338862121,1449.39188459983
+2,DALYs (Disability-Adjusted Life Years),4767,Piaui,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,2273.45394812374,3398.0508197946097,1120.51490984434
+2,DALYs (Disability-Adjusted Life Years),4765,Paraná,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1033.7338477541,1185.75038927275,903.8843713738399
+2,DALYs (Disability-Adjusted Life Years),4761,Mato Grosso do Sul,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,795.52427866636,1251.12928731035,401.30761669519
+2,DALYs (Disability-Adjusted Life Years),4763,Pará,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,1791.3723849125402,2202.19059624159,1447.59124606721
+2,DALYs (Disability-Adjusted Life Years),4766,Pernambuco,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,833.0691509512101,1133.50354273769,546.6521295972
+2,DALYs (Disability-Adjusted Life Years),4763,Pará,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,208.25782279492998,313.46703631196,85.58379519408
+2,DALYs (Disability-Adjusted Life Years),4764,Paraíba,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,221.76698422777997,459.26396584713996,76.93530510613
+2,DALYs (Disability-Adjusted Life Years),4762,Mato Grosso,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,1159.33880972736,1403.71424687781,941.9662144509899
+2,DALYs (Disability-Adjusted Life Years),4763,Pará,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,187.08592660253,222.22871566246,151.63833507598
+2,DALYs (Disability-Adjusted Life Years),4762,Mato Grosso,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,236.20244646426,481.58175602793006,84.4362443368
+2,DALYs (Disability-Adjusted Life Years),4766,Pernambuco,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,341.33548273918,415.35718761458,225.38642522578002
+2,DALYs (Disability-Adjusted Life Years),4765,Paraná,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,80.64967884503,156.31321338284,32.80024903754
+2,DALYs (Disability-Adjusted Life Years),4765,Paraná,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,781.16134279863,1096.71195407887,499.24708293611
+2,DALYs (Disability-Adjusted Life Years),4763,Pará,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,760.7775199146,1173.03599336423,419.52627002955006
+2,DALYs (Disability-Adjusted Life Years),4759,Maranhão,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1024.62458285768,1156.74181090931,886.8031000018
+2,DALYs (Disability-Adjusted Life Years),4763,Pará,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,860.05704107294,974.7577337416101,753.76137337864
+2,DALYs (Disability-Adjusted Life Years),4761,Mato Grosso do Sul,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,559.44711293991,934.4435989405699,287.34359572492997
+2,DALYs (Disability-Adjusted Life Years),4763,Pará,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,567.89590673308,909.87562795891,291.83692734352
+2,DALYs (Disability-Adjusted Life Years),4764,Paraíba,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,1762.96479377633,2157.55747828488,1376.71071037406
+2,DALYs (Disability-Adjusted Life Years),4757,Espírito Santo,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1105.5202195654101,1251.54243026882,974.23962904209
+2,DALYs (Disability-Adjusted Life Years),4767,Piaui,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,535.2975086344501,882.70808703284,274.58387510458004
+2,DALYs (Disability-Adjusted Life Years),4766,Pernambuco,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,642.0220913341,840.77975793228,485.17191171359
+2,DALYs (Disability-Adjusted Life Years),4762,Mato Grosso,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,2073.2567848752997,2501.21172899663,1671.4694017219401
+2,DALYs (Disability-Adjusted Life Years),4764,Paraíba,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,552.4589507472,888.84779883467,287.85115699051
+2,DALYs (Disability-Adjusted Life Years),4767,Piaui,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,998.7123680776099,1428.18295266478,702.50821284571
+2,DALYs (Disability-Adjusted Life Years),4765,Paraná,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,530.95241978257,726.28990942715,386.8635708291
+2,DALYs (Disability-Adjusted Life Years),4766,Pernambuco,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,2280.2184687408503,2783.54858427317,1873.3286324971
+2,DALYs (Disability-Adjusted Life Years),4766,Pernambuco,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,2395.43692791077,2859.75370298583,1921.49669224512
+2,DALYs (Disability-Adjusted Life Years),4768,Rio de Janeiro,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,3099.58661060526,3571.8975970315896,2538.62417454098
+2,DALYs (Disability-Adjusted Life Years),4764,Paraíba,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,336.50172875096,407.60135586015997,211.29353531965998
+2,DALYs (Disability-Adjusted Life Years),4764,Paraíba,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,1159.46556160265,1389.48510140296,971.4692418743001
+2,DALYs (Disability-Adjusted Life Years),4765,Paraná,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,654.96411031605,1037.66962827104,345.92460861962
+2,DALYs (Disability-Adjusted Life Years),4765,Paraná,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,971.3550460387099,1264.43714319686,693.66675397933
+2,DALYs (Disability-Adjusted Life Years),4767,Piaui,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,778.15562776789,1064.3758145526501,518.68000866386
+2,DALYs (Disability-Adjusted Life Years),4761,Mato Grosso do Sul,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,455.80043547390005,507.65983348002,409.19561702705
+2,DALYs (Disability-Adjusted Life Years),4768,Rio de Janeiro,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,2437.46183641067,2929.9730974621502,1918.5680311562699
+2,DALYs (Disability-Adjusted Life Years),4762,Mato Grosso,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,239.40089210725,367.69245307501,90.07394855304
+2,DALYs (Disability-Adjusted Life Years),4763,Pará,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,621.7448562229999,871.25182170076,402.97099605568
+2,DALYs (Disability-Adjusted Life Years),4767,Piaui,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,629.6701369552301,850.7287559813999,456.7506094531
+2,DALYs (Disability-Adjusted Life Years),4761,Mato Grosso do Sul,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,925.82972056109,1251.6020294815798,629.0700544364099
+2,DALYs (Disability-Adjusted Life Years),4765,Paraná,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,357.56833946958,425.84587284728997,257.68179898324
+2,DALYs (Disability-Adjusted Life Years),4768,Rio de Janeiro,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,630.02292433656,1036.8661823074501,307.49594831303
+2,DALYs (Disability-Adjusted Life Years),4762,Mato Grosso,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,286.94370173329,338.3751619235,230.73527297166
+2,DALYs (Disability-Adjusted Life Years),4766,Pernambuco,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,1917.8496691130601,2620.3279755539497,962.5577118241199
+2,DALYs (Disability-Adjusted Life Years),4768,Rio de Janeiro,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,2358.8198315618097,3267.19814042385,1267.60919833337
+2,DALYs (Disability-Adjusted Life Years),4767,Piaui,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,190.44140888913,327.30139319775,96.04465150636
+2,DALYs (Disability-Adjusted Life Years),4767,Piaui,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,2362.06211727587,2881.67421899892,1823.34732546694
+2,DALYs (Disability-Adjusted Life Years),4766,Pernambuco,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,1233.7682979799101,1441.45984024421,1064.5535270863
+2,DALYs (Disability-Adjusted Life Years),4764,Paraíba,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,295.53551285817,453.57127866120004,118.19890695391
+2,DALYs (Disability-Adjusted Life Years),4766,Pernambuco,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,225.97931928596003,261.39690169376,183.59670997294
+2,DALYs (Disability-Adjusted Life Years),4769,Rio Grande do Norte,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,2339.52439572749,3429.0173314229696,1123.21114798487
+2,DALYs (Disability-Adjusted Life Years),4764,Paraíba,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,2491.0192991987,3021.3350877182,1997.8909494775098
+2,DALYs (Disability-Adjusted Life Years),4768,Rio de Janeiro,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,1084.9274183496,1341.0843128574002,892.8470143839301
+2,DALYs (Disability-Adjusted Life Years),4765,Paraná,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,2306.65112342481,2653.59024597326,1882.2259934283402
+2,DALYs (Disability-Adjusted Life Years),4766,Pernambuco,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,138.80206697483,255.60646204761,60.793424784429995
+2,DALYs (Disability-Adjusted Life Years),4765,Paraná,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,2306.02983622472,2796.46153399586,1853.0508324741902
+2,DALYs (Disability-Adjusted Life Years),4767,Piaui,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,1278.40613158795,1518.52536041078,1061.92134043216
+2,DALYs (Disability-Adjusted Life Years),4767,Piaui,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,1852.8908377573798,2531.32164304543,961.14385979121
+2,DALYs (Disability-Adjusted Life Years),4761,Mato Grosso do Sul,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,188.40417550275,262.1047342384,123.0725824818
+2,DALYs (Disability-Adjusted Life Years),4765,Paraná,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,1039.9580890350899,1243.7435599151102,881.1620327746199
+2,DALYs (Disability-Adjusted Life Years),4766,Pernambuco,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,1885.55528758007,2271.69415024315,1483.7082310461
+2,DALYs (Disability-Adjusted Life Years),4766,Pernambuco,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,288.99294576381,532.34927927078,120.68793110160999
+2,DALYs (Disability-Adjusted Life Years),4768,Rio de Janeiro,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,175.81679717871998,353.03626354912,78.8083911063
+2,DALYs (Disability-Adjusted Life Years),4765,Paraná,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,1724.32405127136,2418.65335615445,885.3547764871599
+2,DALYs (Disability-Adjusted Life Years),4768,Rio de Janeiro,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,1410.99848250492,1840.6957556593497,972.2524759707601
+2,DALYs (Disability-Adjusted Life Years),4769,Rio Grande do Norte,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,134.47098421246,245.02210226379,63.04239611713
+2,DALYs (Disability-Adjusted Life Years),4769,Rio Grande do Norte,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,624.51467106185,788.00616400906,468.80441897437
+2,DALYs (Disability-Adjusted Life Years),4767,Piaui,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,1463.61767174551,1829.1154012283603,1143.18358707676
+2,DALYs (Disability-Adjusted Life Years),4766,Pernambuco,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,745.33094755384,1148.88994733336,398.50082589354
+2,DALYs (Disability-Adjusted Life Years),4768,Rio de Janeiro,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,88.255885988,209.38021478224,13.33670591467
+2,DALYs (Disability-Adjusted Life Years),4762,Mato Grosso,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,736.19568340482,1145.10425073576,361.49563031937
+2,DALYs (Disability-Adjusted Life Years),4765,Paraná,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,336.50664835128,399.99239301569,269.01266535896997
+2,DALYs (Disability-Adjusted Life Years),4769,Rio Grande do Norte,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,664.34391705595,955.9720943163,434.43832456354005
+2,DALYs (Disability-Adjusted Life Years),4764,Paraíba,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,801.20746882627,1102.61651986639,547.5992836499499
+2,DALYs (Disability-Adjusted Life Years),4771,Roraima,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1814.23982847705,2620.77769349028,908.6993988849001
+2,DALYs (Disability-Adjusted Life Years),4766,Pernambuco,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,1326.28728837582,1589.01916957555,1076.87917073602
+2,DALYs (Disability-Adjusted Life Years),4764,Paraíba,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,232.47306303938998,275.53381469731,188.52659385785
+2,DALYs (Disability-Adjusted Life Years),4770,Rondônia,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,228.72649189178998,279.32011530816,201.12726393557
+2,DALYs (Disability-Adjusted Life Years),4767,Piaui,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,205.10958991338998,439.95718907235,62.75080521166
+2,DALYs (Disability-Adjusted Life Years),4765,Paraná,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,2058.81294757155,2506.90641311354,1614.58838756365
+2,DALYs (Disability-Adjusted Life Years),4773,Santa Catarina,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,2207.79831704076,3346.7424030611896,988.41835141096
+2,DALYs (Disability-Adjusted Life Years),4768,Rio de Janeiro,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,630.06433093477,683.95561929449,580.26471344177
+2,DALYs (Disability-Adjusted Life Years),4768,Rio de Janeiro,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,370.38999243019,572.02001022927,146.53784952482
+2,DALYs (Disability-Adjusted Life Years),4761,Mato Grosso do Sul,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1035.76739389773,1180.76441799181,897.4766391009
+2,DALYs (Disability-Adjusted Life Years),4770,Rondônia,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,2277.26613557226,3334.2160216412503,1130.03608502501
+2,DALYs (Disability-Adjusted Life Years),4767,Piaui,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,1189.10326018623,1418.48276811944,1011.08421591943
+2,DALYs (Disability-Adjusted Life Years),4771,Roraima,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,359.48566280352,428.6261515475,269.93617326837
+2,DALYs (Disability-Adjusted Life Years),4769,Rio Grande do Norte,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,1030.35521790964,1212.12357418336,889.3105839910099
+2,DALYs (Disability-Adjusted Life Years),4770,Rondônia,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,536.47068781587,872.51790530256,280.28316543398
+2,DALYs (Disability-Adjusted Life Years),4768,Rio de Janeiro,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,641.95786709607,828.3523209579299,471.62548337785
+2,DALYs (Disability-Adjusted Life Years),4767,Piaui,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,349.93622512344,420.36282285293,237.35304776725002
+2,DALYs (Disability-Adjusted Life Years),4771,Roraima,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,1028.13550965345,1298.27212097603,785.38145130038
+2,DALYs (Disability-Adjusted Life Years),4770,Rondônia,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,156.60960773199,273.54398536696,77.68024361291
+2,DALYs (Disability-Adjusted Life Years),4770,Rondônia,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,1812.87102497032,2179.12374724168,1472.03904650416
+2,DALYs (Disability-Adjusted Life Years),4765,Paraná,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,751.37587646749,1201.3001621981,354.98876737486
+2,DALYs (Disability-Adjusted Life Years),4770,Rondônia,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,683.64827424368,915.2007906316,460.27011140029
+2,DALYs (Disability-Adjusted Life Years),4770,Rondônia,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,490.52297833635,678.3228566319,348.09426397095996
+2,DALYs (Disability-Adjusted Life Years),4772,Rio Grande do Sul,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,2803.54443067947,4147.90493052837,1320.01874438471
+2,DALYs (Disability-Adjusted Life Years),4765,Paraná,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,1258.48284477106,1520.49867368348,1055.0854986172699
+2,DALYs (Disability-Adjusted Life Years),4772,Rio Grande do Sul,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,528.28415782062,840.51361810311,283.18368192232
+2,DALYs (Disability-Adjusted Life Years),4769,Rio Grande do Norte,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,2179.6130316511503,2587.2165412575,1764.43781255624
+2,DALYs (Disability-Adjusted Life Years),4768,Rio de Janeiro,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,492.88039651309003,801.7480518432,244.48883396954
+2,DALYs (Disability-Adjusted Life Years),4771,Roraima,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,1688.48415909763,2014.11465913371,1410.1195111458799
+2,DALYs (Disability-Adjusted Life Years),4766,Pernambuco,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,564.65424008765,888.74766193449,288.07935894162
+2,DALYs (Disability-Adjusted Life Years),4770,Rondônia,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,331.99802178174997,391.76358580374995,230.46986954368998
+2,DALYs (Disability-Adjusted Life Years),4771,Roraima,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,339.1933314573,455.41334872065,248.94420517251
+2,DALYs (Disability-Adjusted Life Years),4773,Santa Catarina,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,2046.25719268351,2425.64502354793,1664.7056241753
+2,DALYs (Disability-Adjusted Life Years),4769,Rio Grande do Norte,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,1622.82387851535,1981.22157430793,1279.9583760865598
+2,DALYs (Disability-Adjusted Life Years),4770,Rondônia,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,2139.24451828029,2578.24062326195,1702.1475337424802
+2,DALYs (Disability-Adjusted Life Years),4770,Rondônia,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1013.0497047384,1121.49587212861,881.2255512648001
+2,DALYs (Disability-Adjusted Life Years),4766,Pernambuco,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,463.26019356457994,507.02574139549,413.50291783405
+2,DALYs (Disability-Adjusted Life Years),4764,Paraíba,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,890.59837406869,1333.82146569351,516.78796231805
+2,DALYs (Disability-Adjusted Life Years),4771,Roraima,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,291.93213489989,452.68289668271,178.82480157456
+2,DALYs (Disability-Adjusted Life Years),4766,Pernambuco,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,296.89629960311,458.9599098839,117.03642604184
+2,DALYs (Disability-Adjusted Life Years),4771,Roraima,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,1343.69541112044,1584.59526299136,1052.84087830018
+2,DALYs (Disability-Adjusted Life Years),4770,Rondônia,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,2011.87256873109,2431.66408206677,1570.29339331568
+2,DALYs (Disability-Adjusted Life Years),4762,Mato Grosso,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,432.91468364305,486.31000367808,388.68367960168996
+2,DALYs (Disability-Adjusted Life Years),4768,Rio de Janeiro,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,413.77661807789997,479.75017969346,321.80940110027
+2,DALYs (Disability-Adjusted Life Years),4770,Rondônia,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,297.5151254785,350.63049196259004,238.10624169029
+2,DALYs (Disability-Adjusted Life Years),4769,Rio Grande do Norte,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,1877.03213607315,2547.98387251264,902.8370017217201
+2,DALYs (Disability-Adjusted Life Years),4767,Piaui,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,277.09389337839997,433.29353029358003,113.22219307805001
+2,DALYs (Disability-Adjusted Life Years),4770,Rondônia,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,1118.77757017983,1301.7997532889,965.6067163931499
+2,DALYs (Disability-Adjusted Life Years),4771,Roraima,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,179.87147811483,216.9427087551,141.1526072302
+2,DALYs (Disability-Adjusted Life Years),4772,Rio Grande do Sul,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,908.2185859413,1306.22318126767,572.28664829149
+2,DALYs (Disability-Adjusted Life Years),4767,Piaui,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,2251.1344518806,2729.9693188114898,1811.5716681703898
+2,DALYs (Disability-Adjusted Life Years),4765,Paraná,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,373.21758994408,405.75329507857003,340.71018078099
+2,DALYs (Disability-Adjusted Life Years),4768,Rio de Janeiro,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,165.66267273006,226.64676568195998,109.07722365790998
+2,DALYs (Disability-Adjusted Life Years),4772,Rio Grande do Sul,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,772.88978952968,1070.011052308,548.36203662486
+2,DALYs (Disability-Adjusted Life Years),4773,Santa Catarina,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,1571.6662925769099,2205.33188110941,824.0776718392001
+2,DALYs (Disability-Adjusted Life Years),4768,Rio de Janeiro,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,1102.5366863308,1536.31461320736,739.30106707887
+2,DALYs (Disability-Adjusted Life Years),4768,Rio de Janeiro,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,1171.4817449043799,1403.0964476831,1001.5792993971
+2,DALYs (Disability-Adjusted Life Years),4769,Rio Grande do Norte,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,283.59610328316,346.00310468394997,174.04482962788
+2,DALYs (Disability-Adjusted Life Years),4765,Paraná,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,256.60351376921,403.59045768567,104.63826365425
+2,DALYs (Disability-Adjusted Life Years),4771,Roraima,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,1244.54311069702,1675.9017836346202,633.50163115624
+2,DALYs (Disability-Adjusted Life Years),4770,Rondônia,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,1625.02077796205,2172.02002080659,858.48387644964
+2,DALYs (Disability-Adjusted Life Years),4770,Rondônia,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,829.7667276022601,1238.78217954032,432.28895647239005
+2,DALYs (Disability-Adjusted Life Years),4769,Rio Grande do Norte,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,1077.87384378074,1319.1121561432901,890.18325776867
+2,DALYs (Disability-Adjusted Life Years),4774,Sergipe,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,2253.2102781767703,3315.29414143117,1071.40998032741
+2,DALYs (Disability-Adjusted Life Years),4772,Rio Grande do Sul,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,72.91537765439,148.49312013213,26.001175373840002
+2,DALYs (Disability-Adjusted Life Years),4768,Rio de Janeiro,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,2948.1080232736203,3605.21645691228,2391.83660370812
+2,DALYs (Disability-Adjusted Life Years),4772,Rio Grande do Sul,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,1018.1309687139101,1411.29404713103,692.40149638165
+2,DALYs (Disability-Adjusted Life Years),4770,Rondônia,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,1579.8058127221002,1958.2106055138702,1228.51729985634
+2,DALYs (Disability-Adjusted Life Years),4771,Roraima,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,2408.50618944214,2757.9407097,2070.19060890522
+2,DALYs (Disability-Adjusted Life Years),4773,Santa Catarina,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,781.1543631348101,1261.4726994851799,378.49761492739
+2,DALYs (Disability-Adjusted Life Years),4770,Rondônia,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,446.57612734575,504.07011745574,399.27341621645
+2,DALYs (Disability-Adjusted Life Years),4767,Piaui,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,273.18153905862,326.64036751832,218.03752979737
+2,DALYs (Disability-Adjusted Life Years),4769,Rio Grande do Norte,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,221.87945945564,466.36948599723,74.16467901959
+2,DALYs (Disability-Adjusted Life Years),4773,Santa Catarina,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,212.20652740845,338.74878235506,91.04982021677
+2,DALYs (Disability-Adjusted Life Years),4766,Pernambuco,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,69.50492650654,87.5026197274,44.99188743407
+2,DALYs (Disability-Adjusted Life Years),4762,Mato Grosso,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,256.86375197865004,288.97577964124,226.30579534214002
+2,DALYs (Disability-Adjusted Life Years),4766,Pernambuco,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,860.57838117566,1163.01591001736,588.14504164701
+2,DALYs (Disability-Adjusted Life Years),4773,Santa Catarina,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,806.0194702892701,1048.35038602705,561.54814630521
+2,DALYs (Disability-Adjusted Life Years),4774,Sergipe,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,654.58402735799,915.5674442087401,436.30713810127
+2,DALYs (Disability-Adjusted Life Years),4771,Roraima,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,601.45855499655,950.9501255937801,309.03002976591
+2,DALYs (Disability-Adjusted Life Years),4776,Tocantins,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,2152.74084693205,3183.18432440301,1059.69903990297
+2,DALYs (Disability-Adjusted Life Years),4772,Rio Grande do Sul,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,864.29670105995,1035.00778414094,730.35065170395
+2,DALYs (Disability-Adjusted Life Years),4775,São Paulo,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,2443.39217452441,3683.21560615349,1133.75506496329
+2,DALYs (Disability-Adjusted Life Years),4768,Rio de Janeiro,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1402.58907572762,1590.24306264959,1239.03161734065
+2,DALYs (Disability-Adjusted Life Years),4764,Paraíba,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,386.01592471213996,431.22837364248,347.14925894072
+2,DALYs (Disability-Adjusted Life Years),4773,Santa Catarina,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,407.12440574121,751.31323851268,144.10281694259
+2,DALYs (Disability-Adjusted Life Years),4768,Rio de Janeiro,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,279.43184800155996,331.78676955328,224.84868893951003
+2,DALYs (Disability-Adjusted Life Years),4771,Roraima,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,272.40582551824997,514.22250349817,130.41554574238
+2,DALYs (Disability-Adjusted Life Years),4769,Rio Grande do Norte,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,2265.54663123885,2794.4671137279797,1842.4210655072898
+2,DALYs (Disability-Adjusted Life Years),4769,Rio Grande do Norte,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,266.47814297582,409.78497293597997,109.97088436601
+2,DALYs (Disability-Adjusted Life Years),4770,Rondônia,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,249.14618510638002,497.33980668909004,94.50070898615
+2,DALYs (Disability-Adjusted Life Years),4770,Rondônia,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,1088.0516025535298,1312.34203525615,886.73216614108
+2,DALYs (Disability-Adjusted Life Years),4771,Roraima,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,1158.3443633618,1405.4113557088,900.84090142901
+2,DALYs (Disability-Adjusted Life Years),4775,São Paulo,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,651.49068224491,1009.49202001243,327.6967855702
+2,DALYs (Disability-Adjusted Life Years),4772,Rio Grande do Sul,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,2618.41043335183,3161.4459303099,2049.0607609775902
+2,DALYs (Disability-Adjusted Life Years),4773,Santa Catarina,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,462.00488908922,595.80109598586,355.57487972295
+2,DALYs (Disability-Adjusted Life Years),4771,Roraima,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,516.4698016442301,588.5616768226399,444.91041882614996
+2,DALYs (Disability-Adjusted Life Years),4774,Sergipe,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,457.35121073297,619.34096963042,332.21360480579
+2,DALYs (Disability-Adjusted Life Years),4762,Mato Grosso,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,910.7865477082099,1021.7215662311299,803.66743234927
+2,DALYs (Disability-Adjusted Life Years),4775,São Paulo,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,348.53072893996,378.2579761935,320.7373459606
+2,DALYs (Disability-Adjusted Life Years),4776,Tocantins,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,131.18742935325,220.88096779568,76.68751220965
+2,DALYs (Disability-Adjusted Life Years),4769,Rio Grande do Norte,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,519.97995252524,861.5564278229199,267.09149257639
+2,DALYs (Disability-Adjusted Life Years),4772,Rio Grande do Sul,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,2697.41287654434,3285.6825962434,2126.48709468996
+2,DALYs (Disability-Adjusted Life Years),4774,Sergipe,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,2072.07976456464,2393.7602419516998,1699.2472870416098
+2,DALYs (Disability-Adjusted Life Years),4771,Roraima,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,520.7202055687001,606.13904891278,447.26874466199
+2,DALYs (Disability-Adjusted Life Years),4773,Santa Catarina,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,67.70123079092001,130.37096522603,29.220047735039998
+2,DALYs (Disability-Adjusted Life Years),4774,Sergipe,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,138.9921619019,239.26997780507998,66.66130533235
+2,DALYs (Disability-Adjusted Life Years),4771,Roraima,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,757.2518344733,857.2127662614699,662.93312823541
+2,DALYs (Disability-Adjusted Life Years),4771,Roraima,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,941.7150288526599,1150.64039548559,767.57077956534
+2,DALYs (Disability-Adjusted Life Years),4767,Piaui,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,913.41957737563,1403.18797035557,495.71035874182996
+2,DALYs (Disability-Adjusted Life Years),4766,Pernambuco,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1032.11187525299,1177.22558400102,896.07414569025
+2,DALYs (Disability-Adjusted Life Years),4772,Rio Grande do Sul,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,2012.54574798555,2837.4123822051697,1038.6989649224
+2,DALYs (Disability-Adjusted Life Years),4771,Roraima,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,557.1488750923301,866.5120959226001,303.75994302778
+2,DALYs (Disability-Adjusted Life Years),4773,Santa Catarina,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,786.64489212816,942.31899067882,677.23837779173
+2,DALYs (Disability-Adjusted Life Years),4772,Rio Grande do Sul,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,405.00112130146,479.24795559984,313.16342013427
+2,DALYs (Disability-Adjusted Life Years),4774,Sergipe,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,1524.5668393412,2091.8296708829,789.49373785518
+2,DALYs (Disability-Adjusted Life Years),4770,Rondônia,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,272.72844517738,415.3253295318,108.01311516547001
+2,DALYs (Disability-Adjusted Life Years),4773,Santa Catarina,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,660.65678088221,1046.03242221919,340.82118091337003
+2,DALYs (Disability-Adjusted Life Years),4773,Santa Catarina,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,721.78742954139,1014.06213353519,481.24355069422006
+2,DALYs (Disability-Adjusted Life Years),4764,Paraíba,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,76.02000674805,108.92743645393001,60.36723457092
+2,DALYs (Disability-Adjusted Life Years),4773,Santa Catarina,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,416.2329410341,458.61761588453,377.33595092607
+2,DALYs (Disability-Adjusted Life Years),4776,Tocantins,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,979.5985448282399,1251.69670265768,723.70679073256
+2,DALYs (Disability-Adjusted Life Years),4772,Rio Grande do Sul,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,1194.09263128829,1462.06286582474,990.57965419794
+2,DALYs (Disability-Adjusted Life Years),4769,Rio Grande do Norte,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,220.23424180336,267.18542041506,168.89640526373
+2,DALYs (Disability-Adjusted Life Years),4775,São Paulo,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,1030.04507012217,1427.42700077637,690.35706884189
+2,DALYs (Disability-Adjusted Life Years),4776,Tocantins,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,503.90118440163,694.68347759113,360.38150322729
+2,DALYs (Disability-Adjusted Life Years),4772,Rio Grande do Sul,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,142.20458961702,281.51780941016,63.670594771370006
+2,DALYs (Disability-Adjusted Life Years),4776,Tocantins,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,309.41037100176,378.12146671875,215.57908563491
+2,DALYs (Disability-Adjusted Life Years),4775,São Paulo,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,1253.96747108792,1616.6998444078502,911.84256901467
+2,DALYs (Disability-Adjusted Life Years),4774,Sergipe,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,224.61326359907,469.65550105511,72.78993987740999
+2,DALYs (Disability-Adjusted Life Years),4775,São Paulo,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,69.38611267709,158.67305910618,17.54804245095
+2,DALYs (Disability-Adjusted Life Years),4769,Rio Grande do Norte,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,833.36507293975,1115.78218441493,559.25784316298
+2,DALYs (Disability-Adjusted Life Years),4774,Sergipe,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,1477.13241543556,1729.86423855852,1298.48876558665
+2,DALYs (Disability-Adjusted Life Years),4764,Paraíba,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1070.10623880104,1213.64379028373,921.24885698267
+2,DALYs (Disability-Adjusted Life Years),4767,Piaui,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,429.03273056405,479.12754661404995,381.12386529861
+2,DALYs (Disability-Adjusted Life Years),4772,Rio Grande do Sul,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,2613.7169702435704,3319.10861332336,2056.67632520647
+2,DALYs (Disability-Adjusted Life Years),4773,Santa Catarina,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,1931.06056566505,2342.85862834793,1538.5177339491202
+2,DALYs (Disability-Adjusted Life Years),4771,Roraima,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,194.35489515204,297.58323888841,84.53620270548001
+2,DALYs (Disability-Adjusted Life Years),4776,Tocantins,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,1872.88630418156,2313.25220576444,1404.34822766038
+2,DALYs (Disability-Adjusted Life Years),4775,São Paulo,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,575.70149555844,735.4142835391,444.1060029969
+2,DALYs (Disability-Adjusted Life Years),4775,São Paulo,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,218.07459081113,270.93192183341,179.50853361477002
+2,DALYs (Disability-Adjusted Life Years),4774,Sergipe,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,538.96427425314,885.56033987025,273.38884548351
+2,DALYs (Disability-Adjusted Life Years),4775,São Paulo,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,2530.23819928079,3035.06419306478,1964.1153921487598
+2,DALYs (Disability-Adjusted Life Years),4776,Tocantins,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,2052.16475008279,2507.6682612854997,1657.62362096884
+2,DALYs (Disability-Adjusted Life Years),4772,Rio Grande do Sul,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,332.32727324713,523.13659193507,141.65295912589
+2,DALYs (Disability-Adjusted Life Years),4773,Santa Catarina,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,220.05263034135,255.21802169587,184.50259755532
+2,DALYs (Disability-Adjusted Life Years),4769,Rio Grande do Norte,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,721.16739551393,1087.74842991756,393.94688050474997
+2,DALYs (Disability-Adjusted Life Years),4774,Sergipe,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,1333.8575799151301,1653.1252950526698,1039.15693532986
+2,DALYs (Disability-Adjusted Life Years),4776,Tocantins,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,1633.44578977168,2221.9806417836103,843.1974820954899
+2,DALYs (Disability-Adjusted Life Years),4773,Santa Catarina,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,941.93338051112,1140.84915368149,765.6171756088401
+2,DALYs (Disability-Adjusted Life Years),4775,São Paulo,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,1980.3489926559998,2723.79553818801,1033.97630665458
+2,DALYs (Disability-Adjusted Life Years),4776,Tocantins,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,1370.31301980135,1621.76265894339,1185.30216354847
+2,DALYs (Disability-Adjusted Life Years),4771,Roraima,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,486.56555969799,666.93016709119,324.21149731252
+2,DALYs (Disability-Adjusted Life Years),4776,Tocantins,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,220.02360654726,446.97493915252,81.63657442993001
+2,DALYs (Disability-Adjusted Life Years),4775,São Paulo,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,369.30832661036,445.10919949352,264.31070742549
+2,DALYs (Disability-Adjusted Life Years),4774,Sergipe,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,1373.9982957198802,1615.9263233107,1159.41063937173
+2,DALYs (Disability-Adjusted Life Years),4774,Sergipe,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,304.62557367024,366.94650836904,209.64541605761
+2,DALYs (Disability-Adjusted Life Years),4772,Rio Grande do Sul,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,290.64403924446,346.23331864211,236.42297164176
+2,DALYs (Disability-Adjusted Life Years),4773,Santa Catarina,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,335.45973645591,391.36824968087996,258.45041618747
+2,DALYs (Disability-Adjusted Life Years),4767,Piaui,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,335.8315900302,401.15914281395,274.33578691381996
+2,DALYs (Disability-Adjusted Life Years),4776,Tocantins,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,1382.72849140544,1718.7738289056301,1092.82538468756
+2,DALYs (Disability-Adjusted Life Years),4775,São Paulo,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,281.29111235455,599.248587037,84.97272074624
+2,DALYs (Disability-Adjusted Life Years),4775,São Paulo,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1026.89498564633,1177.19930696889,899.5027334552
+2,DALYs (Disability-Adjusted Life Years),4775,São Paulo,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,1040.59359030459,1285.08506603306,871.54247209769
+2,DALYs (Disability-Adjusted Life Years),4776,Tocantins,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,268.35452883441,312.85781023805,213.24076315978
+2,DALYs (Disability-Adjusted Life Years),4776,Tocantins,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,547.07775964206,875.32851778161,289.16944518203996
+2,DALYs (Disability-Adjusted Life Years),4774,Sergipe,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,249.55876094989003,390.57064794615997,95.64759383133
+2,DALYs (Disability-Adjusted Life Years),4776,Tocantins,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,1187.99925758001,1439.51524172949,953.5904406251201
+2,DALYs (Disability-Adjusted Life Years),4773,Santa Catarina,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,793.81559903319,889.77450293029,697.9547151979
+2,DALYs (Disability-Adjusted Life Years),4769,Rio Grande do Norte,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,354.87610836673,401.52549273273,314.68081083218
+2,DALYs (Disability-Adjusted Life Years),4775,São Paulo,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,2317.96212881051,2802.94655979425,1846.5598045311601
+2,DALYs (Disability-Adjusted Life Years),4772,Rio Grande do Sul,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,857.7647350353899,1314.1355950294999,455.25811360412996
+2,DALYs (Disability-Adjusted Life Years),4775,São Paulo,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,1874.2369977438298,2506.7093780596,1460.49375747741
+2,DALYs (Disability-Adjusted Life Years),4774,Sergipe,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,634.54570644537,885.4219777150099,418.75864432956
+2,DALYs (Disability-Adjusted Life Years),4774,Sergipe,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,2265.16375814442,2706.32372660082,1839.73467791684
+2,DALYs (Disability-Adjusted Life Years),4776,Tocantins,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,215.78103676855002,342.86139025924,81.24825566541999
+2,DALYs (Disability-Adjusted Life Years),4773,Santa Catarina,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,2069.57305580721,2494.47733018899,1677.90363943949
+2,DALYs (Disability-Adjusted Life Years),4767,Piaui,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1021.89236665733,1171.81268611976,869.8909042145999
+2,DALYs (Disability-Adjusted Life Years),4775,São Paulo,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,988.85063995284,1213.61332065531,826.0262172398201
+2,DALYs (Disability-Adjusted Life Years),4776,Tocantins,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,729.5641859357501,1124.51593679598,352.48925500304
+2,DALYs (Disability-Adjusted Life Years),4772,Rio Grande do Sul,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,602.54283752277,664.7295414274,548.02205274445
+2,DALYs (Disability-Adjusted Life Years),4776,Tocantins,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,685.8361654153,937.00615516997,458.40393020115
+2,DALYs (Disability-Adjusted Life Years),4775,São Paulo,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,279.56103724249,331.84576496133,222.59265954822
+2,DALYs (Disability-Adjusted Life Years),4775,São Paulo,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,279.19554030662,433.30078245942,114.95922052766001
+2,DALYs (Disability-Adjusted Life Years),4774,Sergipe,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,263.34070454961,313.98052527778,209.90350598705
+2,DALYs (Disability-Adjusted Life Years),4769,Rio Grande do Norte,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,105.38233044089999,159.56136193010002,84.9208165694
+2,DALYs (Disability-Adjusted Life Years),4776,Tocantins,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,392.28946779129996,440.00960990839997,344.37574547855
+2,DALYs (Disability-Adjusted Life Years),4773,Santa Catarina,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,305.75620295980997,366.1977309435,240.44999981204998
+2,DALYs (Disability-Adjusted Life Years),4772,Rio Grande do Sul,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,335.47267652684,397.50907573951,277.93194328823
+2,DALYs (Disability-Adjusted Life Years),4775,São Paulo,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,685.05160251331,1089.20900046366,342.44076457757
+2,DALYs (Disability-Adjusted Life Years),4774,Sergipe,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,767.07327003209,1216.04556218572,400.3380773405
+2,DALYs (Disability-Adjusted Life Years),4769,Rio Grande do Norte,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,953.06138181314,1084.12231201857,821.87009907958
+2,DALYs (Disability-Adjusted Life Years),4776,Tocantins,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,233.20709617410998,295.9178586566,187.08902845882
+2,DALYs (Disability-Adjusted Life Years),4772,Rio Grande do Sul,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1159.6801097144498,1313.8815199575602,1014.37969550962
+2,DALYs (Disability-Adjusted Life Years),4774,Sergipe,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,390.56212173863,439.26024190358,352.32030971787
+2,DALYs (Disability-Adjusted Life Years),4776,Tocantins,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,975.98889319696,1104.66206508005,850.89095038255
+2,DALYs (Disability-Adjusted Life Years),4774,Sergipe,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,70.88844840258,82.88073696476,49.86158785749
+2,DALYs (Disability-Adjusted Life Years),4774,Sergipe,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,941.34266687876,1057.43607893391,822.04922566505

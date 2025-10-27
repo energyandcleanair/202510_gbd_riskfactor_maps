@@ -1,0 +1,641 @@
+measure_id,measure_name,location_id,location_name,sex_id,sex_name,age_id,age_name,cause_id,cause_name,rei_id,rei_name,metric_id,metric_name,year,val,upper,lower
+2,DALYs (Disability-Adjusted Life Years),4842,Arunachal Pradesh,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1184.59132908887,1559.36751130864,832.43513870195
+2,DALYs (Disability-Adjusted Life Years),4846,Chhattisgarh,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,905.1068568885399,1410.04479518443,455.19546180697995
+2,DALYs (Disability-Adjusted Life Years),163,India,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,973.55923276726,1357.90433106414,659.40121517363
+2,DALYs (Disability-Adjusted Life Years),4844,Bihar,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,340.03392702532,560.7167769865999,197.28576816296
+2,DALYs (Disability-Adjusted Life Years),4843,Assam,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,882.7589610938,1298.89902777106,561.19387875726
+2,DALYs (Disability-Adjusted Life Years),4844,Bihar,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,712.3507590870399,962.72668547583,520.66486755393
+2,DALYs (Disability-Adjusted Life Years),4841,Andhra Pradesh,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,611.07866926312,939.09072165729,342.9713926579
+2,DALYs (Disability-Adjusted Life Years),4841,Andhra Pradesh,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,1238.35800916526,1746.9156849310298,688.23641164867
+2,DALYs (Disability-Adjusted Life Years),163,India,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,194.20703434031998,230.25062440144,159.27592739696001
+2,DALYs (Disability-Adjusted Life Years),4842,Arunachal Pradesh,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,152.34769934854,243.3966366134,99.10452797326
+2,DALYs (Disability-Adjusted Life Years),4843,Assam,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,171.06667565115,221.85005076584002,122.26362921881
+2,DALYs (Disability-Adjusted Life Years),4846,Chhattisgarh,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,309.32740219862,419.36641570124004,184.48916367691
+2,DALYs (Disability-Adjusted Life Years),163,India,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,2208.88048739756,2634.26057324578,1821.31584584005
+2,DALYs (Disability-Adjusted Life Years),163,India,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,281.71542840852,335.77021877242,226.5829348069
+2,DALYs (Disability-Adjusted Life Years),4844,Bihar,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,745.83906357221,941.40868640922,572.3478299180799
+2,DALYs (Disability-Adjusted Life Years),4843,Assam,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,2019.2778637611802,2431.11470201666,1651.45443664272
+2,DALYs (Disability-Adjusted Life Years),4846,Chhattisgarh,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,2069.5431709905997,2628.59479117951,1593.02677412772
+2,DALYs (Disability-Adjusted Life Years),4842,Arunachal Pradesh,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,150.93121254059,217.5817488345,101.66220518015
+2,DALYs (Disability-Adjusted Life Years),163,India,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,526.70866968455,786.87714741595,277.74383751769
+2,DALYs (Disability-Adjusted Life Years),4841,Andhra Pradesh,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,288.91332450878,378.98158626805997,198.31469731067997
+2,DALYs (Disability-Adjusted Life Years),4846,Chhattisgarh,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,255.41064588969002,327.79656930776,200.74718860412
+2,DALYs (Disability-Adjusted Life Years),163,India,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,1111.41598075937,1515.0736127360599,713.7913527076901
+2,DALYs (Disability-Adjusted Life Years),4843,Assam,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,233.56145848396997,281.69458836294,193.20938214471
+2,DALYs (Disability-Adjusted Life Years),4844,Bihar,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,1341.19885569553,1873.36748203405,895.87205571174
+2,DALYs (Disability-Adjusted Life Years),4842,Arunachal Pradesh,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,435.48774916403,532.70576419061,352.5162823087
+2,DALYs (Disability-Adjusted Life Years),163,India,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1235.73569371854,1587.8698344491502,939.16876094287
+2,DALYs (Disability-Adjusted Life Years),4846,Chhattisgarh,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1455.70805981125,1957.74901506435,1064.4249064850499
+2,DALYs (Disability-Adjusted Life Years),4841,Andhra Pradesh,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,2619.45132293058,3153.6441664026797,2101.23176500733
+2,DALYs (Disability-Adjusted Life Years),4842,Arunachal Pradesh,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,648.48707823214,937.03097993523,388.72857170634
+2,DALYs (Disability-Adjusted Life Years),4842,Arunachal Pradesh,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,240.52707737154998,498.97686329051004,50.653493195980005
+2,DALYs (Disability-Adjusted Life Years),4843,Assam,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1184.73214367991,1508.08810104797,886.3907517316
+2,DALYs (Disability-Adjusted Life Years),4850,Goa,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,3666.11849805969,4606.31751923893,2921.9137121746503
+2,DALYs (Disability-Adjusted Life Years),4841,Andhra Pradesh,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,381.82793763796,469.95009555558,309.95259164533996
+2,DALYs (Disability-Adjusted Life Years),4844,Bihar,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,158.93562955348,203.67813797278,109.34428800579
+2,DALYs (Disability-Adjusted Life Years),4850,Goa,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,477.3998413518,616.04066250774,356.20817111742997
+2,DALYs (Disability-Adjusted Life Years),163,India,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,301.77911513,398.13732278596996,220.49619401663
+2,DALYs (Disability-Adjusted Life Years),4852,Haryana,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,311.74347256568,749.84640630549,145.86293137306998
+2,DALYs (Disability-Adjusted Life Years),4846,Chhattisgarh,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,379.80524335122004,706.93738776513,184.24037587863
+2,DALYs (Disability-Adjusted Life Years),4853,Himachal Pradesh,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,419.69126751281,646.87372501117,230.15099195796
+2,DALYs (Disability-Adjusted Life Years),4842,Arunachal Pradesh,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,51.10617011948,81.4200122993,20.17715299084
+2,DALYs (Disability-Adjusted Life Years),4844,Bihar,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,1335.1517761150299,1594.8370061057901,1070.8142706912702
+2,DALYs (Disability-Adjusted Life Years),4841,Andhra Pradesh,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1749.4032686920302,2262.83984636589,1304.30761391049
+2,DALYs (Disability-Adjusted Life Years),4849,Delhi,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,321.12659934882004,526.4882379717301,159.96292251567
+2,DALYs (Disability-Adjusted Life Years),4851,Gujarat,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,706.20994760243,1012.32294559802,437.27255361223
+2,DALYs (Disability-Adjusted Life Years),4854,Jammu & Kashmir and Ladakh,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,905.30346048939,1125.30001850793,723.79883350036
+2,DALYs (Disability-Adjusted Life Years),4842,Arunachal Pradesh,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,293.08949096666004,387.41125486176,172.87582569439
+2,DALYs (Disability-Adjusted Life Years),4843,Assam,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,270.64055795584,531.27695270752,144.57552204994
+2,DALYs (Disability-Adjusted Life Years),4843,Assam,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,3457.7653544454597,4091.16159909459,2856.98697030742
+2,DALYs (Disability-Adjusted Life Years),4844,Bihar,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,226.65868233131002,283.32252806596,173.98705806277
+2,DALYs (Disability-Adjusted Life Years),163,India,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,639.93942997475,829.12358662285,472.12482030279995
+2,DALYs (Disability-Adjusted Life Years),4842,Arunachal Pradesh,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,1028.4905308270102,1240.58834985228,827.6226695362
+2,DALYs (Disability-Adjusted Life Years),4850,Goa,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1178.04592566988,1719.63867118974,735.15679727251
+2,DALYs (Disability-Adjusted Life Years),4852,Haryana,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,912.90354629768,1259.81899203626,600.2225348504099
+2,DALYs (Disability-Adjusted Life Years),4846,Chhattisgarh,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,747.22130836015,988.41653119838,535.56221051814
+2,DALYs (Disability-Adjusted Life Years),163,India,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,4119.59015305823,4683.696694299,3499.7101650895097
+2,DALYs (Disability-Adjusted Life Years),4843,Assam,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,327.17946822699,470.79995905456,199.37706226927997
+2,DALYs (Disability-Adjusted Life Years),4844,Bihar,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1018.5125330214601,1237.57740031326,785.5724455027
+2,DALYs (Disability-Adjusted Life Years),4842,Arunachal Pradesh,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,135.28796985178,164.0127071379,108.82414256943
+2,DALYs (Disability-Adjusted Life Years),4846,Chhattisgarh,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1168.20932348698,1482.83624553516,944.9854296403199
+2,DALYs (Disability-Adjusted Life Years),4852,Haryana,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1065.1413483506299,1342.60219704294,832.92581329166
+2,DALYs (Disability-Adjusted Life Years),4853,Himachal Pradesh,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,215.24556149123998,273.89924934616,148.73730364463
+2,DALYs (Disability-Adjusted Life Years),4843,Assam,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,2460.66342097912,3098.50797813712,1845.7512765743
+2,DALYs (Disability-Adjusted Life Years),4843,Assam,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,2014.2814683316499,3030.69169131739,670.38111479564
+2,DALYs (Disability-Adjusted Life Years),4841,Andhra Pradesh,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,636.76863971751,945.61079974209,422.03915033671
+2,DALYs (Disability-Adjusted Life Years),4849,Delhi,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,151.84727236301998,270.06983949459,96.48065786102
+2,DALYs (Disability-Adjusted Life Years),163,India,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,987.7466906035199,1198.8840689251501,806.40810176673
+2,DALYs (Disability-Adjusted Life Years),4843,Assam,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,888.3319609557201,1126.74601527046,694.19396269035
+2,DALYs (Disability-Adjusted Life Years),4851,Gujarat,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,157.33012901766,198.69452916305002,123.38816593301001
+2,DALYs (Disability-Adjusted Life Years),4853,Himachal Pradesh,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,1737.26600342573,2179.80190034977,1363.40708717134
+2,DALYs (Disability-Adjusted Life Years),4849,Delhi,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,1865.41394072656,2223.4681242696797,1550.51114341344
+2,DALYs (Disability-Adjusted Life Years),4854,Jammu & Kashmir and Ladakh,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,320.79291412778,576.30095261186,177.16560169596002
+2,DALYs (Disability-Adjusted Life Years),4841,Andhra Pradesh,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,3823.2242659866397,4583.0027481564,3085.99950560848
+2,DALYs (Disability-Adjusted Life Years),4850,Goa,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,232.79003889457,476.31880206238003,127.53701795420001
+2,DALYs (Disability-Adjusted Life Years),4853,Himachal Pradesh,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,356.75906577521,446.88196502854,275.91998610069
+2,DALYs (Disability-Adjusted Life Years),4851,Gujarat,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,2387.12063635022,2923.9541133216503,1908.4540112642899
+2,DALYs (Disability-Adjusted Life Years),163,India,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,1124.09471778144,1457.7878562348399,834.8380053123
+2,DALYs (Disability-Adjusted Life Years),4849,Delhi,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,201.87015891321,253.71316959813998,151.944504883
+2,DALYs (Disability-Adjusted Life Years),4841,Andhra Pradesh,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,794.50845598414,995.73244219103,640.7974342715901
+2,DALYs (Disability-Adjusted Life Years),4852,Haryana,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,751.40434547308,1091.62660029179,449.29519277713996
+2,DALYs (Disability-Adjusted Life Years),4841,Andhra Pradesh,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,1773.41402735155,2308.90390487191,1283.54623782441
+2,DALYs (Disability-Adjusted Life Years),4851,Gujarat,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,278.30088928842997,337.55132021521,222.99538541432
+2,DALYs (Disability-Adjusted Life Years),4841,Andhra Pradesh,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,3081.89398504413,3827.07281676982,2492.55030070103
+2,DALYs (Disability-Adjusted Life Years),4855,Jharkhand,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,143.79460593226,188.87705410604,101.29155016917
+2,DALYs (Disability-Adjusted Life Years),4850,Goa,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,331.88261576963,576.36817203551,161.44112443416998
+2,DALYs (Disability-Adjusted Life Years),4843,Assam,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,211.4257543235,406.66738520124,57.85216944978
+2,DALYs (Disability-Adjusted Life Years),4853,Himachal Pradesh,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1314.02099321344,1867.8921395204302,803.98686761242
+2,DALYs (Disability-Adjusted Life Years),4841,Andhra Pradesh,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1378.04092066834,1724.56687446662,1092.0094508485602
+2,DALYs (Disability-Adjusted Life Years),4850,Goa,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,216.84105225799,264.9984212525,175.00515939695
+2,DALYs (Disability-Adjusted Life Years),4849,Delhi,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,573.24548612092,811.8554619801099,381.01057640555
+2,DALYs (Disability-Adjusted Life Years),4843,Assam,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,792.24512996893,1190.76000424876,485.78369529804
+2,DALYs (Disability-Adjusted Life Years),163,India,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1107.63367319141,1655.45690142417,538.29378493229
+2,DALYs (Disability-Adjusted Life Years),4855,Jharkhand,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,1836.76923007072,2304.35177648577,1431.40942295217
+2,DALYs (Disability-Adjusted Life Years),4841,Andhra Pradesh,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,2819.13683006972,3571.1259120554096,2247.87571637884
+2,DALYs (Disability-Adjusted Life Years),4844,Bihar,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,334.83689671788,490.99742756417,185.83823241571
+2,DALYs (Disability-Adjusted Life Years),4843,Assam,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,3945.6557542760097,4790.763803871881,3285.79046885526
+2,DALYs (Disability-Adjusted Life Years),4841,Andhra Pradesh,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,573.9359678088899,729.3409388089,451.76264093885
+2,DALYs (Disability-Adjusted Life Years),4854,Jammu & Kashmir and Ladakh,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,162.30587187737,209.61916977878997,114.26855587075
+2,DALYs (Disability-Adjusted Life Years),4841,Andhra Pradesh,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,4025.6671870740397,5229.82918704491,3002.57937798589
+2,DALYs (Disability-Adjusted Life Years),4844,Bihar,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,723.83463941733,1072.95961408693,458.02840183802
+2,DALYs (Disability-Adjusted Life Years),4843,Assam,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,2492.79030700463,3009.9017864144503,2048.56285018242
+2,DALYs (Disability-Adjusted Life Years),4851,Gujarat,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1192.22166728023,1629.3872036181601,846.54776565125
+2,DALYs (Disability-Adjusted Life Years),4841,Andhra Pradesh,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,4032.9106052844504,6007.017346101,1254.33751171376
+2,DALYs (Disability-Adjusted Life Years),4843,Assam,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,567.42096187429,784.78331165189,432.48598907515
+2,DALYs (Disability-Adjusted Life Years),4854,Jammu & Kashmir and Ladakh,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,1378.7620850553199,1688.7044486661,1097.8287998791
+2,DALYs (Disability-Adjusted Life Years),4855,Jharkhand,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,237.35856050550998,286.13367111519,191.93203354749
+2,DALYs (Disability-Adjusted Life Years),4842,Arunachal Pradesh,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,361.21562194808,531.9869144241201,230.20800472707
+2,DALYs (Disability-Adjusted Life Years),4850,Goa,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1763.20381492503,2266.39899229212,1332.91641525973
+2,DALYs (Disability-Adjusted Life Years),4842,Arunachal Pradesh,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,491.75720094327,755.85969373689,265.64853183292
+2,DALYs (Disability-Adjusted Life Years),4850,Goa,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,473.78254123164,635.42957087748,265.75092517166
+2,DALYs (Disability-Adjusted Life Years),4841,Andhra Pradesh,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1566.39351062971,2314.86902296268,769.71814886166
+2,DALYs (Disability-Adjusted Life Years),4852,Haryana,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,191.50288205690998,262.65677414043,142.44903677545
+2,DALYs (Disability-Adjusted Life Years),4854,Jammu & Kashmir and Ladakh,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,229.26734859463,283.90213796710003,185.1547959077
+2,DALYs (Disability-Adjusted Life Years),4856,Karnataka,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,645.83022777008,1013.54436011519,426.72479083623006
+2,DALYs (Disability-Adjusted Life Years),4841,Andhra Pradesh,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,332.00108096054,664.13602683325,51.350031788529996
+2,DALYs (Disability-Adjusted Life Years),163,India,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,4215.98133971517,4921.7690961709495,3633.2114563420696
+2,DALYs (Disability-Adjusted Life Years),4852,Haryana,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,2550.9515961717198,3069.04564581057,2097.9900563902297
+2,DALYs (Disability-Adjusted Life Years),4841,Andhra Pradesh,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,427.97161683103,688.84990562493,182.95546060234
+2,DALYs (Disability-Adjusted Life Years),4843,Assam,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,879.9251947259401,1346.84234067546,435.94360288562996
+2,DALYs (Disability-Adjusted Life Years),4859,Madhya Pradesh,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,1025.22452150418,1557.68929489466,650.86922974314
+2,DALYs (Disability-Adjusted Life Years),4853,Himachal Pradesh,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,233.12432633905001,491.79812071614003,127.57514679526
+2,DALYs (Disability-Adjusted Life Years),4843,Assam,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,121.77714352705,199.61411317294,49.6602993822
+2,DALYs (Disability-Adjusted Life Years),163,India,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,2603.70739841123,3246.917265392,1978.25810636282
+2,DALYs (Disability-Adjusted Life Years),4849,Delhi,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,361.55324363245,1128.10232166034,125.77269539263999
+2,DALYs (Disability-Adjusted Life Years),4857,Kerala,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,153.43298746197001,256.38382746237,95.8716349621
+2,DALYs (Disability-Adjusted Life Years),4855,Jharkhand,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1429.50113398648,1787.46799067935,1139.33995468672
+2,DALYs (Disability-Adjusted Life Years),4846,Chhattisgarh,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,3433.15002697663,4443.634512806159,2610.90249307983
+2,DALYs (Disability-Adjusted Life Years),4846,Chhattisgarh,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,1214.40668406068,1677.05334270393,825.0082305756899
+2,DALYs (Disability-Adjusted Life Years),4860,Maharashtra,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,332.75788066524,439.51698039762,246.76147516371998
+2,DALYs (Disability-Adjusted Life Years),4846,Chhattisgarh,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,2839.69618087867,4313.35192198975,882.35452534046
+2,DALYs (Disability-Adjusted Life Years),4852,Haryana,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,302.07905007427996,366.68865491852,245.71143290901998
+2,DALYs (Disability-Adjusted Life Years),4851,Gujarat,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,256.53206979638,454.10849394449,125.5934925159
+2,DALYs (Disability-Adjusted Life Years),4861,Manipur,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,487.42435644303,608.99003364412,363.67362395336
+2,DALYs (Disability-Adjusted Life Years),4846,Chhattisgarh,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,5501.67378263874,6467.18834324387,4688.29215246581
+2,DALYs (Disability-Adjusted Life Years),4854,Jammu & Kashmir and Ladakh,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,901.55663938866,1221.39535096047,621.65394868133
+2,DALYs (Disability-Adjusted Life Years),4860,Maharashtra,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,910.15171436751,1128.67063954445,742.08339999662
+2,DALYs (Disability-Adjusted Life Years),4853,Himachal Pradesh,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,504.39324157997004,637.57998967077,413.65756786505005
+2,DALYs (Disability-Adjusted Life Years),4846,Chhattisgarh,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,1882.86917245366,2355.86282069135,1514.40747966696
+2,DALYs (Disability-Adjusted Life Years),4846,Chhattisgarh,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,956.25080515833,1226.86284823214,762.90887085057
+2,DALYs (Disability-Adjusted Life Years),4861,Manipur,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,1980.5541647823,2435.76324878652,1600.34583767461
+2,DALYs (Disability-Adjusted Life Years),4859,Madhya Pradesh,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,205.27109867388998,265.41020488529,139.25256761634998
+2,DALYs (Disability-Adjusted Life Years),163,India,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,2176.46116698447,2646.79022958216,1792.67148600587
+2,DALYs (Disability-Adjusted Life Years),4849,Delhi,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,574.38421651597,800.40785781281,388.56498452705
+2,DALYs (Disability-Adjusted Life Years),4856,Karnataka,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,259.54370253908996,331.25055117063,176.34479795764
+2,DALYs (Disability-Adjusted Life Years),163,India,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,2540.18791528657,3771.1899150560503,791.58978661567
+2,DALYs (Disability-Adjusted Life Years),4851,Gujarat,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,689.8734223653,856.04913933466,536.67187888013
+2,DALYs (Disability-Adjusted Life Years),4861,Manipur,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,183.69727847795,231.6884060377,146.72177801771
+2,DALYs (Disability-Adjusted Life Years),4853,Himachal Pradesh,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,980.7918712631499,1223.1451365896,793.20059300103
+2,DALYs (Disability-Adjusted Life Years),4857,Kerala,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,177.80282946564,207.43168245777,144.47269367326
+2,DALYs (Disability-Adjusted Life Years),4846,Chhattisgarh,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,252.78076967957,486.47492959095996,57.34331289471999
+2,DALYs (Disability-Adjusted Life Years),4852,Haryana,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1234.9223210967,1712.90232700707,843.3906356774501
+2,DALYs (Disability-Adjusted Life Years),4859,Madhya Pradesh,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,1512.05165986314,1875.5368442057202,1206.7854509938
+2,DALYs (Disability-Adjusted Life Years),4856,Karnataka,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,2566.03363852875,3055.22688039751,2113.93297428993
+2,DALYs (Disability-Adjusted Life Years),4846,Chhattisgarh,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,843.00644545615,1271.1650338038,428.28107512888
+2,DALYs (Disability-Adjusted Life Years),4843,Assam,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,468.36609944239996,716.76703417239,247.93981052671
+2,DALYs (Disability-Adjusted Life Years),4855,Jharkhand,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,1204.877364313,1962.5371078499597,725.67710802648
+2,DALYs (Disability-Adjusted Life Years),4855,Jharkhand,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,272.87939999961,493.15454848759,157.7668862456
+2,DALYs (Disability-Adjusted Life Years),4857,Kerala,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1359.13411538422,1653.92475484494,1091.6543837832598
+2,DALYs (Disability-Adjusted Life Years),4849,Delhi,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,779.23055667057,961.8810215432899,620.1533158344901
+2,DALYs (Disability-Adjusted Life Years),4854,Jammu & Kashmir and Ladakh,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,202.49636787438,361.52181069117,124.11971667742
+2,DALYs (Disability-Adjusted Life Years),4861,Manipur,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,986.20301076084,1332.52285648642,680.0791222009
+2,DALYs (Disability-Adjusted Life Years),4851,Gujarat,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1019.1906445979299,1223.2229692553199,819.11563483626
+2,DALYs (Disability-Adjusted Life Years),4846,Chhattisgarh,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,141.00256620058002,234.35863701473,62.991571227440005
+2,DALYs (Disability-Adjusted Life Years),4859,Madhya Pradesh,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,214.71327303213,267.81878128121,177.59286314718
+2,DALYs (Disability-Adjusted Life Years),4856,Karnataka,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,316.14648992158,383.2770062367,253.53581144116
+2,DALYs (Disability-Adjusted Life Years),4842,Arunachal Pradesh,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,1475.15810054498,1831.1902637542498,1183.16851920919
+2,DALYs (Disability-Adjusted Life Years),4843,Assam,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,667.9649124008599,1014.39462151515,388.38785925984
+2,DALYs (Disability-Adjusted Life Years),4860,Maharashtra,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,701.80920911792,1010.69908675434,447.59749984435
+2,DALYs (Disability-Adjusted Life Years),4849,Delhi,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,2526.59206679069,3019.63357161544,2084.41001127643
+2,DALYs (Disability-Adjusted Life Years),4844,Bihar,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,3762.2510941297505,4361.28784640828,3070.5152454723097
+2,DALYs (Disability-Adjusted Life Years),163,India,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,490.74884779102,612.58068767188,399.13043171426
+2,DALYs (Disability-Adjusted Life Years),4854,Jammu & Kashmir and Ladakh,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,472.25398966785997,581.21123696692,382.09106175431
+2,DALYs (Disability-Adjusted Life Years),4857,Kerala,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,383.22421523522,917.21312323372,174.35798574401
+2,DALYs (Disability-Adjusted Life Years),4856,Karnataka,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1435.06147173788,1905.42441522664,1036.71707890992
+2,DALYs (Disability-Adjusted Life Years),163,India,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,263.01782624407,481.01796982261,75.73364079161
+2,DALYs (Disability-Adjusted Life Years),4855,Jharkhand,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,491.74925771912996,691.7522709759199,311.40335912485
+2,DALYs (Disability-Adjusted Life Years),4850,Goa,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,156.40564204174,352.56773758105,46.64858719602
+2,DALYs (Disability-Adjusted Life Years),4844,Bihar,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,1015.9974328612899,1340.86763348742,735.73268860444
+2,DALYs (Disability-Adjusted Life Years),4859,Madhya Pradesh,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1248.14672118327,1668.52199579156,891.21554601052
+2,DALYs (Disability-Adjusted Life Years),4844,Bihar,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,4710.81779730605,5758.30580284458,3887.21839776846
+2,DALYs (Disability-Adjusted Life Years),4841,Andhra Pradesh,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,2069.23568802877,2875.20432887441,1353.31009227648
+2,DALYs (Disability-Adjusted Life Years),4861,Manipur,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,755.87034251043,1283.84233538498,410.18683742242
+2,DALYs (Disability-Adjusted Life Years),4862,Meghalaya,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,754.83575445353,1097.60419554339,455.80443137882
+2,DALYs (Disability-Adjusted Life Years),4846,Chhattisgarh,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,524.5020035078201,854.8825354546199,290.35964702327
+2,DALYs (Disability-Adjusted Life Years),4844,Bihar,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,1854.7164734471,2417.46895384734,1317.22703148951
+2,DALYs (Disability-Adjusted Life Years),4860,Maharashtra,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,207.62427875179,260.19402849688,158.3403294844
+2,DALYs (Disability-Adjusted Life Years),4850,Goa,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,268.34169852472,439.19778331491,108.19557905906001
+2,DALYs (Disability-Adjusted Life Years),4844,Bihar,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,1898.97600137592,2799.62894451999,537.93889930036
+2,DALYs (Disability-Adjusted Life Years),4855,Jharkhand,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,767.6632437911601,942.0964726674899,610.47210964252
+2,DALYs (Disability-Adjusted Life Years),4842,Arunachal Pradesh,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,1066.9895147915402,1405.72314632104,793.08559333668
+2,DALYs (Disability-Adjusted Life Years),4844,Bihar,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,1263.66732729472,1580.6774358807102,1016.56992380774
+2,DALYs (Disability-Adjusted Life Years),4842,Arunachal Pradesh,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,654.0668918425899,981.46833026944,308.05942808388
+2,DALYs (Disability-Adjusted Life Years),4842,Arunachal Pradesh,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,1031.99781377734,1546.08647150656,338.67444712770003
+2,DALYs (Disability-Adjusted Life Years),4844,Bihar,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,333.18217871374,422.44691540013,265.28790765985
+2,DALYs (Disability-Adjusted Life Years),4861,Manipur,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,227.53557413791003,316.35893653265,163.76235875412002
+2,DALYs (Disability-Adjusted Life Years),4860,Maharashtra,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,2631.91916626618,3166.88213791883,2095.14048179565
+2,DALYs (Disability-Adjusted Life Years),4863,Mizoram,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,969.7059465551799,1547.26774459079,576.9581935748901
+2,DALYs (Disability-Adjusted Life Years),163,India,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,206.64961086033998,327.45756431785003,89.86353482896
+2,DALYs (Disability-Adjusted Life Years),4857,Kerala,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,140.05490813112002,170.83357320938,103.56186318349
+2,DALYs (Disability-Adjusted Life Years),4849,Delhi,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,1734.38634640824,2207.8042145650797,1267.9049185029
+2,DALYs (Disability-Adjusted Life Years),4849,Delhi,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,1789.41303021374,2747.5588483478,574.1590210871
+2,DALYs (Disability-Adjusted Life Years),4856,Karnataka,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,409.07503575372,600.75653678662,272.41247632753
+2,DALYs (Disability-Adjusted Life Years),4860,Maharashtra,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,311.79318740733,377.37418300718997,247.71124475803998
+2,DALYs (Disability-Adjusted Life Years),4864,Nagaland,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,461.94339977003,829.51487788998,233.18927775154
+2,DALYs (Disability-Adjusted Life Years),4861,Manipur,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,878.1870913283399,1081.44651451041,697.9181745227901
+2,DALYs (Disability-Adjusted Life Years),4846,Chhattisgarh,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,1395.3866155051,1910.37816873766,856.25366652127
+2,DALYs (Disability-Adjusted Life Years),4859,Madhya Pradesh,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,277.97523902858,450.01194914756,177.34110943984
+2,DALYs (Disability-Adjusted Life Years),4862,Meghalaya,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,284.04967155466,382.8764185404,170.12626153825
+2,DALYs (Disability-Adjusted Life Years),4851,Gujarat,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,3772.769612677,4377.70863363655,3109.01137377223
+2,DALYs (Disability-Adjusted Life Years),4857,Kerala,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,3679.6838463621,4357.896927792311,2978.18714208311
+2,DALYs (Disability-Adjusted Life Years),4844,Bihar,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,239.37932680198,413.97448239582997,101.99299094995999
+2,DALYs (Disability-Adjusted Life Years),4865,Odisha,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,467.20818906273,600.99042686545,366.47306109765
+2,DALYs (Disability-Adjusted Life Years),4863,Mizoram,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,151.00111797992,239.83876481053,70.19057256669
+2,DALYs (Disability-Adjusted Life Years),4862,Meghalaya,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,1030.221094145,1231.94822973589,822.57421292168
+2,DALYs (Disability-Adjusted Life Years),4857,Kerala,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,374.16821202362,452.82115851902,304.98002680218997
+2,DALYs (Disability-Adjusted Life Years),4849,Delhi,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,165.16605144466,293.08013662851,65.98389416413
+2,DALYs (Disability-Adjusted Life Years),4867,Punjab,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,259.10091059844996,330.80229970487,190.88042008025
+2,DALYs (Disability-Adjusted Life Years),4861,Manipur,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,752.72071179172,1145.06093678868,481.88691532913
+2,DALYs (Disability-Adjusted Life Years),4842,Arunachal Pradesh,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,402.04418380103,571.29024721619,268.91174647843
+2,DALYs (Disability-Adjusted Life Years),4860,Maharashtra,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1150.91802491473,1591.69887515895,785.1259477812899
+2,DALYs (Disability-Adjusted Life Years),4865,Odisha,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1004.6198814183199,1258.1142364412399,792.1385945363099
+2,DALYs (Disability-Adjusted Life Years),4856,Karnataka,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,217.99759560158003,282.23598826716,158.6065024724
+2,DALYs (Disability-Adjusted Life Years),4850,Goa,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,571.24624157025,895.49457191145,279.65906172021
+2,DALYs (Disability-Adjusted Life Years),4863,Mizoram,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,449.9923128364,556.32768564409,362.82284160232996
+2,DALYs (Disability-Adjusted Life Years),4867,Punjab,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,3161.05648793044,3867.52125162409,2579.6652395912
+2,DALYs (Disability-Adjusted Life Years),4842,Arunachal Pradesh,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,3045.9306691648003,3823.16941720977,2460.60386105381
+2,DALYs (Disability-Adjusted Life Years),4853,Himachal Pradesh,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,2458.94045275599,3162.40695927698,1765.18141990429
+2,DALYs (Disability-Adjusted Life Years),4844,Bihar,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,96.17861405120999,162.32585441793998,39.41577390636
+2,DALYs (Disability-Adjusted Life Years),4862,Meghalaya,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,128.63229025669,164.23126917145,102.02083041086
+2,DALYs (Disability-Adjusted Life Years),4857,Kerala,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,915.1816775260099,1307.74328286174,606.2208832013699
+2,DALYs (Disability-Adjusted Life Years),4851,Gujarat,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,2698.87261822234,3491.8950189670104,1976.45485157535
+2,DALYs (Disability-Adjusted Life Years),4859,Madhya Pradesh,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,569.28024454967,775.67876576521,403.5355889745
+2,DALYs (Disability-Adjusted Life Years),4851,Gujarat,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,2727.91547229463,4029.2646429698902,958.45294670479
+2,DALYs (Disability-Adjusted Life Years),4853,Himachal Pradesh,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,2393.6413983438,3511.58935624791,798.4188558771499
+2,DALYs (Disability-Adjusted Life Years),4864,Nagaland,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,519.04133058918,668.72948040831,370.88994252614003
+2,DALYs (Disability-Adjusted Life Years),4842,Arunachal Pradesh,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,1542.4083378764599,1950.34635360506,1235.64143762037
+2,DALYs (Disability-Adjusted Life Years),4856,Karnataka,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1281.3942639434601,1621.97191238226,998.7935419995699
+2,DALYs (Disability-Adjusted Life Years),4849,Delhi,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,714.68722656487,938.56220240892,550.89689807536
+2,DALYs (Disability-Adjusted Life Years),4867,Punjab,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,321.34743627273,399.27378429245,259.05770098089
+2,DALYs (Disability-Adjusted Life Years),4842,Arunachal Pradesh,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,945.60557245374,1213.08599877225,748.52866861093
+2,DALYs (Disability-Adjusted Life Years),4849,Delhi,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,2476.92306164719,3172.36104076262,1985.27906149308
+2,DALYs (Disability-Adjusted Life Years),4852,Haryana,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,542.8741754874201,821.03149580552,285.29580641176
+2,DALYs (Disability-Adjusted Life Years),4844,Bihar,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,637.1049574326499,980.42700054078,309.43817935718
+2,DALYs (Disability-Adjusted Life Years),4864,Nagaland,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,1158.61303363069,1455.26196132423,909.64312531244
+2,DALYs (Disability-Adjusted Life Years),4862,Meghalaya,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1182.30396789793,1628.6131337960999,850.1254960687301
+2,DALYs (Disability-Adjusted Life Years),4851,Gujarat,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,1229.7182829646,1688.4361523376301,883.23497499238
+2,DALYs (Disability-Adjusted Life Years),4860,Maharashtra,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,298.62283041317,445.09326991218,194.76229982559
+2,DALYs (Disability-Adjusted Life Years),4863,Mizoram,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,319.66213105962,495.42796568419,180.69062321015
+2,DALYs (Disability-Adjusted Life Years),4853,Himachal Pradesh,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,2501.9636226481502,3223.89716254618,2024.45126405358
+2,DALYs (Disability-Adjusted Life Years),4849,Delhi,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,1325.64778691029,1631.0853884642402,1027.23604813205
+2,DALYs (Disability-Adjusted Life Years),4853,Himachal Pradesh,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1306.10254081583,1966.3943236408102,607.73877881622
+2,DALYs (Disability-Adjusted Life Years),4849,Delhi,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,548.54279813321,682.03556571681,432.16664505456
+2,DALYs (Disability-Adjusted Life Years),4868,Rajasthan,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,786.30173438881,1349.57269740326,379.03499650648
+2,DALYs (Disability-Adjusted Life Years),4859,Madhya Pradesh,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,769.84610122407,975.0526712713,599.64367591643
+2,DALYs (Disability-Adjusted Life Years),4846,Chhattisgarh,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,5335.53122556761,6346.53749781588,4421.391953185111
+2,DALYs (Disability-Adjusted Life Years),4864,Nagaland,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,170.46416647201,203.76041480792,138.65012579315
+2,DALYs (Disability-Adjusted Life Years),4853,Himachal Pradesh,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,2753.8978784380897,3349.57643122284,2277.94383938489
+2,DALYs (Disability-Adjusted Life Years),4869,Sikkim,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1190.12805547611,1649.7000201963801,808.54495098002
+2,DALYs (Disability-Adjusted Life Years),4853,Himachal Pradesh,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,550.13799485291,714.23700862995,427.53968110837
+2,DALYs (Disability-Adjusted Life Years),4867,Punjab,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,895.85624307951,1311.8202542123702,589.05679865552
+2,DALYs (Disability-Adjusted Life Years),4851,Gujarat,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,3725.08617036763,4506.48041121254,3047.7061717616198
+2,DALYs (Disability-Adjusted Life Years),4853,Himachal Pradesh,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,80.60146597355,175.4948709599,32.35263302711
+2,DALYs (Disability-Adjusted Life Years),4851,Gujarat,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,170.46276928307,329.59439773672,43.52290211428
+2,DALYs (Disability-Adjusted Life Years),4851,Gujarat,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,2056.72025669217,2491.0122972222102,1607.76417733106
+2,DALYs (Disability-Adjusted Life Years),4849,Delhi,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,110.54825793167,179.62708571891,49.61080129026
+2,DALYs (Disability-Adjusted Life Years),4851,Gujarat,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,375.36861930167,472.27313561925996,295.02157431347
+2,DALYs (Disability-Adjusted Life Years),4849,Delhi,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1393.8958562831199,2093.49168435661,681.5646195587
+2,DALYs (Disability-Adjusted Life Years),4865,Odisha,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,1386.03769137613,1909.8869888839,795.48496092453
+2,DALYs (Disability-Adjusted Life Years),4863,Mizoram,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,386.80936396821,484.51559962218,299.85617529608
+2,DALYs (Disability-Adjusted Life Years),4852,Haryana,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,959.6387972235301,1367.9317838643901,578.22728691571
+2,DALYs (Disability-Adjusted Life Years),4864,Nagaland,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,745.21102942317,1026.68738837707,530.48074588561
+2,DALYs (Disability-Adjusted Life Years),4863,Mizoram,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,1322.6990961638,1594.60822810812,1048.77590932403
+2,DALYs (Disability-Adjusted Life Years),4849,Delhi,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,421.55076285988,646.5223510770301,220.39725263316
+2,DALYs (Disability-Adjusted Life Years),4862,Meghalaya,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,151.55715350107002,258.8880436402,89.16335383268999
+2,DALYs (Disability-Adjusted Life Years),4863,Mizoram,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,156.03680298135,199.15191977786,121.64185571735999
+2,DALYs (Disability-Adjusted Life Years),4868,Rajasthan,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,181.50190701928,229.11739586747,133.70865267571
+2,DALYs (Disability-Adjusted Life Years),4851,Gujarat,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,157.77963423563,255.64725135515002,62.439051398749996
+2,DALYs (Disability-Adjusted Life Years),4869,Sikkim,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,121.21280824630999,180.65554719418998,80.46119060056
+2,DALYs (Disability-Adjusted Life Years),4850,Goa,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,2165.87314515076,3020.27951378036,1425.3082307030302
+2,DALYs (Disability-Adjusted Life Years),4865,Odisha,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,155.19267832104,202.98921632445,115.49266574375
+2,DALYs (Disability-Adjusted Life Years),4853,Himachal Pradesh,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,114.40082107299001,191.65043415373,46.44140810985
+2,DALYs (Disability-Adjusted Life Years),4865,Odisha,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,2603.88641973575,3232.03108818083,2119.48519544227
+2,DALYs (Disability-Adjusted Life Years),4868,Rajasthan,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,1187.44434747521,1540.6242956844699,891.7618795997299
+2,DALYs (Disability-Adjusted Life Years),4867,Punjab,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,200.35994695565,363.63153644749997,102.26854472919001
+2,DALYs (Disability-Adjusted Life Years),4850,Goa,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,3520.22865043716,4413.221384293501,2775.19682128513
+2,DALYs (Disability-Adjusted Life Years),4863,Mizoram,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1119.77938205297,1526.22511675408,758.97097090151
+2,DALYs (Disability-Adjusted Life Years),4869,Sikkim,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,217.8646889048,302.06778048737,149.24557561211
+2,DALYs (Disability-Adjusted Life Years),4851,Gujarat,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1202.86309100196,1879.8640970155802,597.46652217859
+2,DALYs (Disability-Adjusted Life Years),4864,Nagaland,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,757.32457166826,1450.5251901302,377.83903969624
+2,DALYs (Disability-Adjusted Life Years),4867,Punjab,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,544.59099139744,825.2515351797799,285.8507975781
+2,DALYs (Disability-Adjusted Life Years),4855,Jharkhand,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,264.8151808092,486.70313268113,76.62089114620001
+2,DALYs (Disability-Adjusted Life Years),4862,Meghalaya,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,168.78282012746,234.70774626143,112.7961655594
+2,DALYs (Disability-Adjusted Life Years),4868,Rajasthan,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,215.81710249089,268.08454980301997,175.57949472987
+2,DALYs (Disability-Adjusted Life Years),4865,Odisha,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,298.42058767392996,360.09255392193,244.27545760828
+2,DALYs (Disability-Adjusted Life Years),4870,Tamil Nadu,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,762.44418022697,1132.61656854375,469.97700767603004
+2,DALYs (Disability-Adjusted Life Years),4862,Meghalaya,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,519.4946094391399,642.08942732044,423.67956868426
+2,DALYs (Disability-Adjusted Life Years),4869,Sikkim,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,676.8231759453901,841.1380365795701,537.20540028808
+2,DALYs (Disability-Adjusted Life Years),4867,Punjab,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,1045.0530001233599,1503.11221314216,701.78998905033
+2,DALYs (Disability-Adjusted Life Years),4851,Gujarat,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,489.92450704634996,781.43193866832,256.71685637762
+2,DALYs (Disability-Adjusted Life Years),4865,Odisha,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1346.8834857389002,1800.2358756917602,962.69977097652
+2,DALYs (Disability-Adjusted Life Years),4864,Nagaland,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,184.0512486104,258.63990660951,133.91623121782
+2,DALYs (Disability-Adjusted Life Years),4868,Rajasthan,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1311.62551568346,1743.9377687208698,972.7800038308001
+2,DALYs (Disability-Adjusted Life Years),4852,Haryana,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,4288.17945249413,4977.10539164131,3640.6286984491
+2,DALYs (Disability-Adjusted Life Years),4867,Punjab,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1745.61372342131,2169.79918327863,1381.24915049276
+2,DALYs (Disability-Adjusted Life Years),4849,Delhi,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,1012.47229747802,1426.0855336496302,670.85292906985
+2,DALYs (Disability-Adjusted Life Years),4869,Sikkim,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,416.00797978583995,678.54749861174,217.61462479299
+2,DALYs (Disability-Adjusted Life Years),4871,Telangana,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,917.6286985477599,1163.63459011437,698.1912202032701
+2,DALYs (Disability-Adjusted Life Years),4853,Himachal Pradesh,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,481.17146932055994,743.73828335741,250.29804170654998
+2,DALYs (Disability-Adjusted Life Years),4864,Nagaland,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,752.7624801457699,978.94336034921,506.65176185928
+2,DALYs (Disability-Adjusted Life Years),4870,Tamil Nadu,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,164.73862781933,205.33870883645,124.05528588702
+2,DALYs (Disability-Adjusted Life Years),4870,Tamil Nadu,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,3783.90518934865,4645.57073146049,2993.79005188928
+2,DALYs (Disability-Adjusted Life Years),4850,Goa,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,4443.73969006679,5897.11571664819,3128.34754370884
+2,DALYs (Disability-Adjusted Life Years),4871,Telangana,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,2068.62585038418,2646.03058029719,1604.67622663282
+2,DALYs (Disability-Adjusted Life Years),4865,Odisha,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,270.79296376311,520.19813828688,162.41638239315
+2,DALYs (Disability-Adjusted Life Years),4872,Tripura,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,269.95508362787,360.9706326895,179.82677942144
+2,DALYs (Disability-Adjusted Life Years),4868,Rajasthan,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,204.88060307337997,329.54251171947,125.91586914377001
+2,DALYs (Disability-Adjusted Life Years),4850,Goa,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,1974.2653366258698,2611.3963644094197,1483.94518208629
+2,DALYs (Disability-Adjusted Life Years),4850,Goa,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,4044.58089369469,6248.31458917403,1168.3149344809501
+2,DALYs (Disability-Adjusted Life Years),4854,Jammu & Kashmir and Ladakh,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,2705.80974162762,3133.3760341388,2225.90565330918
+2,DALYs (Disability-Adjusted Life Years),4870,Tamil Nadu,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,407.91341281424,502.65802557996005,312.25221984229995
+2,DALYs (Disability-Adjusted Life Years),4872,Tripura,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,1956.4350917041802,2358.07420904843,1604.53942328241
+2,DALYs (Disability-Adjusted Life Years),4850,Goa,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,1457.42895339986,1973.32885083535,1126.2228057223701
+2,DALYs (Disability-Adjusted Life Years),4872,Tripura,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,195.7886874709,251.78286744885,150.94428255286002
+2,DALYs (Disability-Adjusted Life Years),4869,Sikkim,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,322.74394390372004,420.35732872344994,197.41555416343
+2,DALYs (Disability-Adjusted Life Years),4868,Rajasthan,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,749.45687038749,1073.88200165435,479.73729233251
+2,DALYs (Disability-Adjusted Life Years),4851,Gujarat,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,1195.65135623264,1675.3813843387502,775.40157356818
+2,DALYs (Disability-Adjusted Life Years),4870,Tamil Nadu,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1215.25162857225,1715.5680103868,837.3185942779
+2,DALYs (Disability-Adjusted Life Years),4856,Karnataka,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,3763.49464845858,4523.76719471435,3078.79161070685
+2,DALYs (Disability-Adjusted Life Years),4850,Goa,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,1454.9902136304202,1843.15698205531,1146.0789758994601
+2,DALYs (Disability-Adjusted Life Years),4869,Sikkim,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,1442.669280092,1762.7615811412302,1153.29032561023
+2,DALYs (Disability-Adjusted Life Years),4850,Goa,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,1265.36308117132,1720.77583714882,938.49564046806
+2,DALYs (Disability-Adjusted Life Years),4868,Rajasthan,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,607.56265746217,795.1823833712001,461.09335005837
+2,DALYs (Disability-Adjusted Life Years),4871,Telangana,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,1353.33815658244,2049.6656782339696,576.82423292853
+2,DALYs (Disability-Adjusted Life Years),4872,Tripura,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1072.09359526013,1413.92099485768,816.0325427842599
+2,DALYs (Disability-Adjusted Life Years),4854,Jammu & Kashmir and Ladakh,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,900.48332908074,1181.19143325709,680.56203437361
+2,DALYs (Disability-Adjusted Life Years),4869,Sikkim,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,189.40756976596,233.60943621137,146.62326253468999
+2,DALYs (Disability-Adjusted Life Years),4855,Jharkhand,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,508.69228729264,747.7856439173501,270.58694955454
+2,DALYs (Disability-Adjusted Life Years),4857,Kerala,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,565.3654847789201,888.70970991001,283.44293126662996
+2,DALYs (Disability-Adjusted Life Years),4854,Jammu & Kashmir and Ladakh,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1065.3127714979798,1621.87855695085,539.75552014085
+2,DALYs (Disability-Adjusted Life Years),4859,Madhya Pradesh,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,2016.81384519338,2656.68826576134,1450.94487183766
+2,DALYs (Disability-Adjusted Life Years),4859,Madhya Pradesh,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,2233.02456792781,3272.57462754496,670.46902978063
+2,DALYs (Disability-Adjusted Life Years),4871,Telangana,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,402.52581218404,552.42280568021,265.71659158474
+2,DALYs (Disability-Adjusted Life Years),4870,Tamil Nadu,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,385.02764768205,564.38870400195,242.23536952476
+2,DALYs (Disability-Adjusted Life Years),4873,Uttar Pradesh,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,1481.89677806276,2174.37045940423,928.23905912
+2,DALYs (Disability-Adjusted Life Years),4871,Telangana,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,2983.81044094358,3822.4278414803,2365.3270221093
+2,DALYs (Disability-Adjusted Life Years),4872,Tripura,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,201.19695477332002,332.47916950229,125.41769560584001
+2,DALYs (Disability-Adjusted Life Years),4854,Jammu & Kashmir and Ladakh,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,3329.81687717741,4038.56067020823,2750.78397122458
+2,DALYs (Disability-Adjusted Life Years),4871,Telangana,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,500.68528875792003,626.90452711109,380.48343742904
+2,DALYs (Disability-Adjusted Life Years),4872,Tripura,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,773.57250396016,1244.86398534604,445.16648287744
+2,DALYs (Disability-Adjusted Life Years),4872,Tripura,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,398.65691616874,600.07268807861,223.26943834734
+2,DALYs (Disability-Adjusted Life Years),4852,Haryana,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,1019.16076349774,1380.68511024621,723.25330086948
+2,DALYs (Disability-Adjusted Life Years),4870,Tamil Nadu,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,569.82430888807,674.2954718832,475.1512650088
+2,DALYs (Disability-Adjusted Life Years),4852,Haryana,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,3873.5100742332,4592.8932181213095,3233.7364378605203
+2,DALYs (Disability-Adjusted Life Years),4852,Haryana,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,3043.5970557556,3720.83341041528,2491.92472783837
+2,DALYs (Disability-Adjusted Life Years),4873,Uttar Pradesh,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,146.90091966835,186.21011476818,108.70667784787
+2,DALYs (Disability-Adjusted Life Years),4871,Telangana,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,2082.61217566035,2876.47824757868,1451.51370652839
+2,DALYs (Disability-Adjusted Life Years),4872,Tripura,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1204.56064961735,1502.5674781289702,911.5972187280901
+2,DALYs (Disability-Adjusted Life Years),4873,Uttar Pradesh,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,2130.40822952104,2609.91542168936,1667.78847463374
+2,DALYs (Disability-Adjusted Life Years),4870,Tamil Nadu,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1264.53582273453,1526.8074435515,1011.91172661304
+2,DALYs (Disability-Adjusted Life Years),4854,Jammu & Kashmir and Ladakh,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,2519.64719233894,2988.8086411033,2040.3932288866602
+2,DALYs (Disability-Adjusted Life Years),4873,Uttar Pradesh,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,248.0148946416,310.1154364985,184.86456506224
+2,DALYs (Disability-Adjusted Life Years),4874,Uttarakhand,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1049.49662583966,1552.29471286026,690.43986709303
+2,DALYs (Disability-Adjusted Life Years),4852,Haryana,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,2533.2597515708,3245.3826561894,1870.94362610879
+2,DALYs (Disability-Adjusted Life Years),4856,Karnataka,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,3512.30046871332,4568.36816064594,2600.97016953986
+2,DALYs (Disability-Adjusted Life Years),4854,Jammu & Kashmir and Ladakh,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,336.96165451572,424.57741621907,265.75535983354
+2,DALYs (Disability-Adjusted Life Years),4871,Telangana,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,950.73870307168,1843.82892210884,493.02431413319
+2,DALYs (Disability-Adjusted Life Years),4852,Haryana,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1782.78454358347,2691.84966131412,823.08066782696
+2,DALYs (Disability-Adjusted Life Years),4873,Uttar Pradesh,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1277.12377547769,1638.5424527418002,930.1235947059399
+2,DALYs (Disability-Adjusted Life Years),4852,Haryana,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,2347.36680354195,3542.45253343079,766.93909182824
+2,DALYs (Disability-Adjusted Life Years),4853,Himachal Pradesh,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,1224.28923296194,1688.6339930013198,787.6282664469501
+2,DALYs (Disability-Adjusted Life Years),4855,Jharkhand,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,487.15407150402007,750.36375306691,276.63223210588995
+2,DALYs (Disability-Adjusted Life Years),4874,Uttarakhand,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,429.06582117788,1055.78849392316,170.45302714925
+2,DALYs (Disability-Adjusted Life Years),4873,Uttar Pradesh,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,183.87450718867,270.72827089595,124.78117474537
+2,DALYs (Disability-Adjusted Life Years),4854,Jammu & Kashmir and Ladakh,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,2046.3724347324699,2622.69461916576,1470.66963764042
+2,DALYs (Disability-Adjusted Life Years),4852,Haryana,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,500.95021775481,650.67078749914,402.72422438423
+2,DALYs (Disability-Adjusted Life Years),4856,Karnataka,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,3257.73254446773,5053.20749384098,685.6788020028799
+2,DALYs (Disability-Adjusted Life Years),4854,Jammu & Kashmir and Ladakh,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,2315.7913885744,3378.74594456749,794.3971936836399
+2,DALYs (Disability-Adjusted Life Years),4873,Uttar Pradesh,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,934.64236268054,1300.76592506931,588.26635409019
+2,DALYs (Disability-Adjusted Life Years),4874,Uttarakhand,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,802.31255608638,1112.5677629157299,581.2004058986
+2,DALYs (Disability-Adjusted Life Years),4873,Uttar Pradesh,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,747.8115668526,956.07227407285,602.79599739126
+2,DALYs (Disability-Adjusted Life Years),4874,Uttarakhand,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,799.5071311648901,1217.6508764078499,448.4779448198
+2,DALYs (Disability-Adjusted Life Years),4856,Karnataka,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,1930.64853883631,2457.13752010403,1517.5136424423501
+2,DALYs (Disability-Adjusted Life Years),4874,Uttarakhand,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1315.21945215737,1707.6898562387003,994.52188031203
+2,DALYs (Disability-Adjusted Life Years),4853,Himachal Pradesh,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,3334.1325987471796,3892.3039992673102,2823.32974613818
+2,DALYs (Disability-Adjusted Life Years),4874,Uttarakhand,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,319.49434215518,468.71820034709,187.50257537241
+2,DALYs (Disability-Adjusted Life Years),4874,Uttarakhand,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,3066.24584215802,3684.31309658111,2449.83287730044
+2,DALYs (Disability-Adjusted Life Years),4874,Uttarakhand,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,375.99092978032,495.06561158968003,247.50720149443998
+2,DALYs (Disability-Adjusted Life Years),4856,Karnataka,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,3000.43440565678,3732.92449397014,2478.4759827358002
+2,DALYs (Disability-Adjusted Life Years),4852,Haryana,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,253.45548645889002,452.60175647343004,91.67693838899
+2,DALYs (Disability-Adjusted Life Years),4856,Karnataka,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1435.62392390027,2258.72275257138,663.45417538614
+2,DALYs (Disability-Adjusted Life Years),4859,Madhya Pradesh,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,205.71800414007,413.18062333921995,43.010857593080004
+2,DALYs (Disability-Adjusted Life Years),4850,Goa,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,2748.67025932285,4067.0849342981096,1396.30641691534
+2,DALYs (Disability-Adjusted Life Years),4856,Karnataka,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,2394.84858102897,2880.03362798321,1948.06784046749
+2,DALYs (Disability-Adjusted Life Years),4875,West Bengal,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,495.71109658412,842.12178992942,272.83016616393
+2,DALYs (Disability-Adjusted Life Years),4859,Madhya Pradesh,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,515.90749516264,638.4961684350201,413.25809034191
+2,DALYs (Disability-Adjusted Life Years),4875,West Bengal,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,189.43996637764,243.8672536428,136.88457166065
+2,DALYs (Disability-Adjusted Life Years),4856,Karnataka,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,259.94811751559,529.84099140713,50.63894537008
+2,DALYs (Disability-Adjusted Life Years),4875,West Bengal,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,1721.10566430179,2114.1339541945003,1324.15599854074
+2,DALYs (Disability-Adjusted Life Years),4875,West Bengal,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,265.13095250098996,321.45169598536,209.66094862555
+2,DALYs (Disability-Adjusted Life Years),4852,Haryana,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,162.453450346,264.85864058912,67.28653827565999
+2,DALYs (Disability-Adjusted Life Years),4875,West Bengal,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1023.6136525714999,1365.25979584333,766.55893205622
+2,DALYs (Disability-Adjusted Life Years),4856,Karnataka,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,712.37201106489,948.86612616071,541.739308228
+2,DALYs (Disability-Adjusted Life Years),4857,Kerala,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,1686.7169956879102,2340.9145518642204,1077.50091207172
+2,DALYs (Disability-Adjusted Life Years),4875,West Bengal,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,197.47704294245997,292.64020967754,127.52274739979
+2,DALYs (Disability-Adjusted Life Years),4875,West Bengal,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,560.36424813056,726.52866899683,409.63679604259005
+2,DALYs (Disability-Adjusted Life Years),4854,Jammu & Kashmir and Ladakh,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,91.23823748826,143.10194005745998,37.09823379656
+2,DALYs (Disability-Adjusted Life Years),4859,Madhya Pradesh,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,662.62810810596,1067.90112727002,308.38696532435
+2,DALYs (Disability-Adjusted Life Years),4875,West Bengal,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1162.1633609781,1421.9772885508899,913.7882555991799
+2,DALYs (Disability-Adjusted Life Years),4855,Jharkhand,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,694.10805578785,1034.20304911642,419.83661878409004
+2,DALYs (Disability-Adjusted Life Years),4855,Jharkhand,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,4527.1054952921495,5527.1586010743595,3769.1040820109397
+2,DALYs (Disability-Adjusted Life Years),4854,Jammu & Kashmir and Ladakh,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,95.90892349354999,191.73557401394,38.2237021265
+2,DALYs (Disability-Adjusted Life Years),4855,Jharkhand,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,3785.60112528,4434.9518065518405,3100.06051653387
+2,DALYs (Disability-Adjusted Life Years),4855,Jharkhand,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,1396.88765301931,1745.2280294876,1141.4919132560499
+2,DALYs (Disability-Adjusted Life Years),4856,Karnataka,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,180.89924465332,296.06885977274,68.88760471037
+2,DALYs (Disability-Adjusted Life Years),4855,Jharkhand,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,450.09191641218,608.1938294693899,349.70338894843997
+2,DALYs (Disability-Adjusted Life Years),4857,Kerala,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,3013.10932320855,3597.53597592925,2384.68643780038
+2,DALYs (Disability-Adjusted Life Years),4859,Madhya Pradesh,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,150.67280326372,242.98544497976002,65.6347934431
+2,DALYs (Disability-Adjusted Life Years),4855,Jharkhand,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,122.42692550752999,214.14041225026,45.28516472681
+2,DALYs (Disability-Adjusted Life Years),4853,Himachal Pradesh,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,1127.07650180442,1439.42582281757,837.4005822498301
+2,DALYs (Disability-Adjusted Life Years),4860,Maharashtra,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,3467.6133247977996,4059.65217086499,2932.36872070954
+2,DALYs (Disability-Adjusted Life Years),44538,Other Union Territories,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,276.64560287822997,365.14423016361997,163.85243714429
+2,DALYs (Disability-Adjusted Life Years),44538,Other Union Territories,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,2501.09403654652,3028.9865192672,2016.59679866091
+2,DALYs (Disability-Adjusted Life Years),44538,Other Union Territories,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,343.95890455164,466.22243161120997,231.71672888323
+2,DALYs (Disability-Adjusted Life Years),4856,Karnataka,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,641.62310201149,998.28527774191,334.04505787905
+2,DALYs (Disability-Adjusted Life Years),44538,Other Union Territories,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,995.07155482305,1389.9922360672101,669.8500090113
+2,DALYs (Disability-Adjusted Life Years),4854,Jammu & Kashmir and Ladakh,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,1104.20094243785,1516.59366900134,740.60541213704
+2,DALYs (Disability-Adjusted Life Years),44538,Other Union Territories,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,263.2770036363,403.00486489760004,184.56409344913
+2,DALYs (Disability-Adjusted Life Years),44538,Other Union Territories,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,366.11935070404,477.92971904891004,281.95144801101003
+2,DALYs (Disability-Adjusted Life Years),44538,Other Union Territories,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,355.43172141033,572.9805979936,181.96740415545
+2,DALYs (Disability-Adjusted Life Years),4859,Madhya Pradesh,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,460.97999100641,690.58728138126,250.32288305589
+2,DALYs (Disability-Adjusted Life Years),44538,Other Union Territories,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1283.70041506916,1616.60796749679,947.45720087895
+2,DALYs (Disability-Adjusted Life Years),4857,Kerala,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,4036.0213430083195,5025.48036324218,3116.8172645241
+2,DALYs (Disability-Adjusted Life Years),4857,Kerala,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,2852.91173119432,4336.530877955,850.9319783109
+2,DALYs (Disability-Adjusted Life Years),4862,Meghalaya,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,2055.11162728672,2471.37036264268,1671.75653915185
+2,DALYs (Disability-Adjusted Life Years),4855,Jharkhand,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,2103.68103133282,2682.62594006605,1554.78046097625
+2,DALYs (Disability-Adjusted Life Years),4855,Jharkhand,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,1673.34668751037,2525.88281509511,578.0265045428999
+2,DALYs (Disability-Adjusted Life Years),4857,Kerala,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,165.39413076472,321.0098760692,56.87403373193
+2,DALYs (Disability-Adjusted Life Years),4855,Jharkhand,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,716.30376474653,1092.41724169961,363.79220287527
+2,DALYs (Disability-Adjusted Life Years),4860,Maharashtra,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,2283.7237359300902,2921.1027083082,1728.26731088371
+2,DALYs (Disability-Adjusted Life Years),4860,Maharashtra,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,2296.20860742559,3332.9653615394595,936.70527504009
+2,DALYs (Disability-Adjusted Life Years),4856,Karnataka,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,1800.6407368010302,2420.07027916663,1197.3105069231801
+2,DALYs (Disability-Adjusted Life Years),4857,Kerala,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,1355.11399755596,1858.80744468804,941.64353904502
+2,DALYs (Disability-Adjusted Life Years),4859,Madhya Pradesh,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,948.7813667291799,1330.58175099123,594.68829248275
+2,DALYs (Disability-Adjusted Life Years),4861,Manipur,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,596.15784884262,925.8423590236001,317.29626544691996
+2,DALYs (Disability-Adjusted Life Years),4857,Kerala,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,1164.67844450527,1626.52766324485,873.14133985221
+2,DALYs (Disability-Adjusted Life Years),4862,Meghalaya,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,1190.3648036308,1544.82998163028,836.52334736646
+2,DALYs (Disability-Adjusted Life Years),4862,Meghalaya,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,1108.3099474170801,1640.0578437596998,398.71308112266996
+2,DALYs (Disability-Adjusted Life Years),4860,Maharashtra,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,852.81173748766,1188.2791579153102,580.5918925439901
+2,DALYs (Disability-Adjusted Life Years),4860,Maharashtra,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,2687.0993130542997,3436.94292423773,2175.73415849019
+2,DALYs (Disability-Adjusted Life Years),4862,Meghalaya,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,452.29582920455005,634.93727588427,297.55962911513
+2,DALYs (Disability-Adjusted Life Years),4857,Kerala,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,2382.20818519385,2948.5763465943696,1848.50916257583
+2,DALYs (Disability-Adjusted Life Years),4860,Maharashtra,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,1513.31376441666,1895.47601196978,1206.80259281228
+2,DALYs (Disability-Adjusted Life Years),4857,Kerala,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,408.53962443141995,556.01696934287,322.21028354783
+2,DALYs (Disability-Adjusted Life Years),4863,Mizoram,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,451.37197484225004,695.6129461063999,247.17939878622
+2,DALYs (Disability-Adjusted Life Years),4862,Meghalaya,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,3649.3307683080698,4390.08448853399,2961.36686999969
+2,DALYs (Disability-Adjusted Life Years),4860,Maharashtra,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1222.8263176662201,1975.75825438468,567.15063519633
+2,DALYs (Disability-Adjusted Life Years),4864,Nagaland,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,1450.40696908373,2208.0221270933303,481.32753196737
+2,DALYs (Disability-Adjusted Life Years),4861,Manipur,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,816.67786923551,1145.9276620514602,530.95299239101
+2,DALYs (Disability-Adjusted Life Years),4860,Maharashtra,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,467.85395094009,594.2215202314,368.69659918332
+2,DALYs (Disability-Adjusted Life Years),4862,Meghalaya,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,2096.83098392014,2508.15331898637,1737.57462921574
+2,DALYs (Disability-Adjusted Life Years),4862,Meghalaya,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,726.91493325841,929.92757778713,546.93543897106
+2,DALYs (Disability-Adjusted Life Years),4854,Jammu & Kashmir and Ladakh,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,401.99150419139,613.14651398573,210.6611644834
+2,DALYs (Disability-Adjusted Life Years),4863,Mizoram,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,250.65694178089,367.22642968696,155.59733636527
+2,DALYs (Disability-Adjusted Life Years),4862,Meghalaya,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,138.80034190036,265.42081691515,55.49764060441
+2,DALYs (Disability-Adjusted Life Years),4860,Maharashtra,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,214.28719712985003,358.78329884945,76.74062646496
+2,DALYs (Disability-Adjusted Life Years),4864,Nagaland,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,111.31757594055,197.90005015954998,48.9048126782
+2,DALYs (Disability-Adjusted Life Years),4857,Kerala,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,2032.61625015166,3153.5019359266303,980.2280220839499
+2,DALYs (Disability-Adjusted Life Years),4860,Maharashtra,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,439.44087631477004,680.9885025794999,187.05825685198
+2,DALYs (Disability-Adjusted Life Years),4862,Meghalaya,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,576.60925205019,883.8226752157201,281.78675294754004
+2,DALYs (Disability-Adjusted Life Years),4862,Meghalaya,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,61.81722780194,101.22162985544,26.19541601649
+2,DALYs (Disability-Adjusted Life Years),4859,Madhya Pradesh,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,4303.327776038151,5021.9288847832,3514.42363947713
+2,DALYs (Disability-Adjusted Life Years),4857,Kerala,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,525.64415851063,815.23321357247,218.22796171900998
+2,DALYs (Disability-Adjusted Life Years),4861,Manipur,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,2547.43415471171,3022.70005210855,2060.85154634266
+2,DALYs (Disability-Adjusted Life Years),4863,Mizoram,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,1723.29844805403,2086.25390227325,1400.82881151995
+2,DALYs (Disability-Adjusted Life Years),4861,Manipur,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,838.77402434507,1155.1754800161,545.34863465978
+2,DALYs (Disability-Adjusted Life Years),4864,Nagaland,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,82.53635427025,137.19390491481002,35.33616058674
+2,DALYs (Disability-Adjusted Life Years),4862,Meghalaya,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,394.35458127846,598.60739264864,206.12724760722003
+2,DALYs (Disability-Adjusted Life Years),4863,Mizoram,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,319.5996418718,453.34939991852,212.76796511447003
+2,DALYs (Disability-Adjusted Life Years),4861,Manipur,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,2054.6488863382,2587.56483955978,1681.8538232325798
+2,DALYs (Disability-Adjusted Life Years),4862,Meghalaya,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,412.07372937716,613.28066206406,256.47999439566
+2,DALYs (Disability-Adjusted Life Years),4863,Mizoram,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,1577.38155242686,2102.68427941529,1224.94479454795
+2,DALYs (Disability-Adjusted Life Years),4861,Manipur,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,2513.4268621618003,3010.87717969873,2023.6472987258599
+2,DALYs (Disability-Adjusted Life Years),4860,Maharashtra,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,820.05056808243,1137.07745531428,508.12527725142996
+2,DALYs (Disability-Adjusted Life Years),4863,Mizoram,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,670.71498523841,890.8344713078401,470.74947936994
+2,DALYs (Disability-Adjusted Life Years),4863,Mizoram,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,2751.31782513461,3247.1143869918606,2196.41286351012
+2,DALYs (Disability-Adjusted Life Years),4861,Manipur,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,803.92301942578,1018.7106200862399,607.5673064364701
+2,DALYs (Disability-Adjusted Life Years),4863,Mizoram,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,936.3131656864599,1419.35026089149,363.27837019929
+2,DALYs (Disability-Adjusted Life Years),4863,Mizoram,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,518.50650623388,678.76907061272,406.81492960187
+2,DALYs (Disability-Adjusted Life Years),4860,Maharashtra,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,572.76090595244,885.56210325085,312.24943846544
+2,DALYs (Disability-Adjusted Life Years),4864,Nagaland,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,415.77158295196995,627.47337808887,205.85849247216998
+2,DALYs (Disability-Adjusted Life Years),4861,Manipur,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,2113.5895814814303,2722.51905949135,1606.07061182757
+2,DALYs (Disability-Adjusted Life Years),4865,Odisha,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,4236.80469906154,4928.88922212902,3629.72456274447
+2,DALYs (Disability-Adjusted Life Years),4864,Nagaland,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,2062.40314115092,2461.05002533258,1655.09080440296
+2,DALYs (Disability-Adjusted Life Years),4861,Manipur,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,1965.20776332011,2943.9517983169303,661.53056253223
+2,DALYs (Disability-Adjusted Life Years),4863,Mizoram,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,88.53977797652999,142.1310759621,39.97268976451
+2,DALYs (Disability-Adjusted Life Years),4861,Manipur,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1191.6103348455702,1791.3236506489998,577.07583565958
+2,DALYs (Disability-Adjusted Life Years),4859,Madhya Pradesh,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,984.26801310819,1316.49226064824,694.2254806533899
+2,DALYs (Disability-Adjusted Life Years),4861,Manipur,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,122.23288418681,201.69108043433002,51.46775753361
+2,DALYs (Disability-Adjusted Life Years),4859,Madhya Pradesh,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,5490.9312156635,6336.75237068663,4690.78985031053
+2,DALYs (Disability-Adjusted Life Years),4865,Odisha,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,2508.5262667341403,3285.66826706157,1838.35111417076
+2,DALYs (Disability-Adjusted Life Years),4863,Mizoram,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,147.3952119875,263.79112252486,58.52476823879999
+2,DALYs (Disability-Adjusted Life Years),4859,Madhya Pradesh,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,1987.17148750609,2402.74083388187,1593.91168397034
+2,DALYs (Disability-Adjusted Life Years),4865,Odisha,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,2178.06651355556,3401.67577704453,722.64266613285
+2,DALYs (Disability-Adjusted Life Years),4864,Nagaland,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,1828.88856412913,2271.84432329224,1390.29417619076
+2,DALYs (Disability-Adjusted Life Years),4868,Rajasthan,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,4435.1786831175,5085.2308350845105,3677.13306657151
+2,DALYs (Disability-Adjusted Life Years),4863,Mizoram,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,718.55796708793,1138.6490264976999,320.87686456075
+2,DALYs (Disability-Adjusted Life Years),4861,Manipur,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,382.86391130639,661.80920734848,160.33082356305002
+2,DALYs (Disability-Adjusted Life Years),4867,Punjab,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,2314.9741013481303,3077.12926211339,1525.25794867949
+2,DALYs (Disability-Adjusted Life Years),4867,Punjab,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,474.75647568042,727.27812989608,237.61097763868
+2,DALYs (Disability-Adjusted Life Years),4865,Odisha,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,307.23038302786,543.7326392073601,81.01800299583999
+2,DALYs (Disability-Adjusted Life Years),4868,Rajasthan,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,566.2477145901701,732.70035021381,422.1241748016
+2,DALYs (Disability-Adjusted Life Years),4868,Rajasthan,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,1578.2360552668001,2022.1535374699,1135.0742082839
+2,DALYs (Disability-Adjusted Life Years),4864,Nagaland,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,623.54786012739,875.7665447758301,387.05739182504004
+2,DALYs (Disability-Adjusted Life Years),4868,Rajasthan,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,1734.53355325788,2608.4135672007,555.23901585684
+2,DALYs (Disability-Adjusted Life Years),4868,Rajasthan,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,5320.09201117231,6225.83948893467,4574.4069157344
+2,DALYs (Disability-Adjusted Life Years),4867,Punjab,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,4434.36931825793,5187.85657742454,3536.84897944457
+2,DALYs (Disability-Adjusted Life Years),4868,Rajasthan,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,2309.52056886532,2942.6393568028698,1817.33298796316
+2,DALYs (Disability-Adjusted Life Years),4865,Odisha,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,851.43389427735,1238.77523673945,497.44836533592
+2,DALYs (Disability-Adjusted Life Years),4868,Rajasthan,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,677.92368494014,1042.38588637881,317.27697543735
+2,DALYs (Disability-Adjusted Life Years),4865,Odisha,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,4177.2683626566495,4895.26070741883,3479.83098724367
+2,DALYs (Disability-Adjusted Life Years),4865,Odisha,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,2020.1571334811802,2489.1997438679,1629.15319743748
+2,DALYs (Disability-Adjusted Life Years),4865,Odisha,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,584.92039466592,772.47208546524,444.51371244667996
+2,DALYs (Disability-Adjusted Life Years),4865,Odisha,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,814.2221339835901,1362.30077227542,365.70150623432
+2,DALYs (Disability-Adjusted Life Years),4868,Rajasthan,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,400.33336437302,508.69014143737996,317.03159876504003
+2,DALYs (Disability-Adjusted Life Years),4870,Tamil Nadu,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,367.38180559488,609.38847430885,140.63174192735
+2,DALYs (Disability-Adjusted Life Years),4868,Rajasthan,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,194.17390276427,398.29258446062,65.70664119359999
+2,DALYs (Disability-Adjusted Life Years),4870,Tamil Nadu,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,461.25360064189,741.00017148017,207.85900579045003
+2,DALYs (Disability-Adjusted Life Years),4867,Punjab,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,4795.99286231975,6029.21602005814,3714.44567737668
+2,DALYs (Disability-Adjusted Life Years),4867,Punjab,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,4472.46679158926,6566.328112903109,1079.80467140981
+2,DALYs (Disability-Adjusted Life Years),4868,Rajasthan,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,80.66725014190999,138.40043859664,31.56572985752
+2,DALYs (Disability-Adjusted Life Years),4865,Odisha,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,167.62393475659002,269.10711548791,67.46820289404
+2,DALYs (Disability-Adjusted Life Years),4869,Sikkim,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,2270.5691809565596,2711.0045131883203,1854.5333965681698
+2,DALYs (Disability-Adjusted Life Years),4867,Punjab,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,200.09719763545002,337.67931574659,74.08408749511
+2,DALYs (Disability-Adjusted Life Years),4865,Odisha,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,551.7312818652899,830.98980474144,290.4553851625
+2,DALYs (Disability-Adjusted Life Years),4871,Telangana,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,5336.15011929285,6334.6796202510395,4350.29506243022
+2,DALYs (Disability-Adjusted Life Years),4869,Sikkim,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,1591.1148844518198,2013.6733422909701,1189.88202057582
+2,DALYs (Disability-Adjusted Life Years),4869,Sikkim,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,1402.55134260934,2160.73381673509,462.23465515394
+2,DALYs (Disability-Adjusted Life Years),4870,Tamil Nadu,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,677.8846013236,1082.67542567574,359.46116822003
+2,DALYs (Disability-Adjusted Life Years),4864,Nagaland,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,594.92409718235,862.7692415172,393.68514989714
+2,DALYs (Disability-Adjusted Life Years),4864,Nagaland,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,2309.04798731272,2782.78787405992,1933.9315690312
+2,DALYs (Disability-Adjusted Life Years),4864,Nagaland,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,1497.19576769813,1835.8740088784998,1214.65732892182
+2,DALYs (Disability-Adjusted Life Years),4864,Nagaland,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,639.77999156032,833.2354029704401,483.34529509308
+2,DALYs (Disability-Adjusted Life Years),4871,Telangana,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,2887.3068922601797,3687.69446173936,2173.68524172428
+2,DALYs (Disability-Adjusted Life Years),4868,Rajasthan,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,903.03861318581,1304.97754478275,566.57821619737
+2,DALYs (Disability-Adjusted Life Years),4871,Telangana,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,5459.13741646301,7048.2727503089,3931.38831200336
+2,DALYs (Disability-Adjusted Life Years),4871,Telangana,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,5584.35674871248,8509.83356524205,1303.43425418832
+2,DALYs (Disability-Adjusted Life Years),4867,Punjab,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,1937.11087842463,2350.64645794045,1514.55000401578
+2,DALYs (Disability-Adjusted Life Years),4867,Punjab,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,2712.0566687670303,3398.0613599535,2177.24593710453
+2,DALYs (Disability-Adjusted Life Years),4871,Telangana,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,3143.45825974257,3968.3685599717896,2537.11518299287
+2,DALYs (Disability-Adjusted Life Years),4867,Punjab,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,1516.2863472540898,1854.07373042022,1189.74262106266
+2,DALYs (Disability-Adjusted Life Years),4868,Rajasthan,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,483.25295567503997,725.59338112526,260.70279803070997
+2,DALYs (Disability-Adjusted Life Years),4871,Telangana,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,3647.44497534793,4534.63173453828,2891.86675441653
+2,DALYs (Disability-Adjusted Life Years),4871,Telangana,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,881.30929619159,1243.12242138651,612.8501167527501
+2,DALYs (Disability-Adjusted Life Years),4867,Punjab,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,497.05984688637,684.54621092152,362.76019669104
+2,DALYs (Disability-Adjusted Life Years),4869,Sikkim,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,604.81024935598,804.0671117392,436.22985654592
+2,DALYs (Disability-Adjusted Life Years),4872,Tripura,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,624.85531323769,970.57747481666,336.71105130466
+2,DALYs (Disability-Adjusted Life Years),4871,Telangana,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,429.95147264982,947.88830839585,22.02655396898
+2,DALYs (Disability-Adjusted Life Years),4865,Odisha,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,766.84384257945,1144.56121211549,440.36841679937004
+2,DALYs (Disability-Adjusted Life Years),4869,Sikkim,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,125.8071709136,244.42771324750998,45.21660425799
+2,DALYs (Disability-Adjusted Life Years),4870,Tamil Nadu,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,1471.39674153069,2015.98367178305,931.1713084218701
+2,DALYs (Disability-Adjusted Life Years),4864,Nagaland,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,699.61178130829,1051.5329788971198,329.27593868631
+2,DALYs (Disability-Adjusted Life Years),4869,Sikkim,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,998.9410094679799,1470.38765329767,481.27892745072006
+2,DALYs (Disability-Adjusted Life Years),4867,Punjab,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,201.52244884368,329.72173671709,81.40578153359
+2,DALYs (Disability-Adjusted Life Years),4871,Telangana,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,250.94151894514,410.94119033731,86.75058369343
+2,DALYs (Disability-Adjusted Life Years),4869,Sikkim,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,2483.13543687856,3148.95713711605,2001.6998747891298
+2,DALYs (Disability-Adjusted Life Years),4873,Uttar Pradesh,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,1818.02506151833,2434.15002351243,1346.89317607196
+2,DALYs (Disability-Adjusted Life Years),4872,Tripura,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,1218.1500339021102,1743.96912134381,741.77763015468
+2,DALYs (Disability-Adjusted Life Years),4873,Uttar Pradesh,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,2036.62789239355,3067.57253288495,658.00920443176
+2,DALYs (Disability-Adjusted Life Years),4869,Sikkim,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,1470.03829197571,1839.2322080367,1152.0200482120702
+2,DALYs (Disability-Adjusted Life Years),4869,Sikkim,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,872.65098746742,1132.19781521008,674.05881780391
+2,DALYs (Disability-Adjusted Life Years),4873,Uttar Pradesh,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,772.03586793121,1139.39133380856,491.00121264005
+2,DALYs (Disability-Adjusted Life Years),4871,Telangana,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,2143.97771483859,3135.79306477481,1102.6857800507698
+2,DALYs (Disability-Adjusted Life Years),4873,Uttar Pradesh,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,6942.61132716205,7935.53250908513,6087.220630869259
+2,DALYs (Disability-Adjusted Life Years),4873,Uttar Pradesh,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,2368.6994806849298,2930.12450566336,1942.66215244474
+2,DALYs (Disability-Adjusted Life Years),4873,Uttar Pradesh,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,785.22644761263,1214.49896681343,368.2525002607
+2,DALYs (Disability-Adjusted Life Years),4873,Uttar Pradesh,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,355.88421178323,446.47446302618994,283.64406349313003
+2,DALYs (Disability-Adjusted Life Years),4875,West Bengal,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,334.89449781103997,658.8376369107,93.14137782496
+2,DALYs (Disability-Adjusted Life Years),4870,Tamil Nadu,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,3151.58518328015,3778.4659569391997,2554.58300991638
+2,DALYs (Disability-Adjusted Life Years),4867,Punjab,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,2803.71076508106,4099.56414956186,1344.63456635799
+2,DALYs (Disability-Adjusted Life Years),4873,Uttar Pradesh,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,318.17111587513,580.49240001319,39.39090700014
+2,DALYs (Disability-Adjusted Life Years),4871,Telangana,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,736.3504361553,1155.32498393363,405.58846651817
+2,DALYs (Disability-Adjusted Life Years),4873,Uttar Pradesh,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,135.73301756922,216.29468082463,51.22377731377001
+2,DALYs (Disability-Adjusted Life Years),4874,Uttarakhand,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,5601.69094234319,6734.91827774697,4632.84807393533
+2,DALYs (Disability-Adjusted Life Years),4869,Sikkim,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,87.31288226221,134.78060695426,38.8199997255
+2,DALYs (Disability-Adjusted Life Years),4870,Tamil Nadu,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,3171.18089167683,4175.98077375514,2350.8791212007
+2,DALYs (Disability-Adjusted Life Years),4870,Tamil Nadu,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,3150.44024367018,4789.62968810303,989.3305299383501
+2,DALYs (Disability-Adjusted Life Years),4872,Tripura,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,4288.4321271401395,5052.08163619706,3586.90330803983
+2,DALYs (Disability-Adjusted Life Years),4869,Sikkim,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,467.48536885473004,686.54450595319,244.55623557947
+2,DALYs (Disability-Adjusted Life Years),4870,Tamil Nadu,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,1512.53819222644,1955.1553589842501,1107.48394585648
+2,DALYs (Disability-Adjusted Life Years),4870,Tamil Nadu,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,2054.89085947466,2736.49907969863,1570.35920486268
+2,DALYs (Disability-Adjusted Life Years),4874,Uttarakhand,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,3583.7933800034702,4687.6728527663,2605.1696639473403
+2,DALYs (Disability-Adjusted Life Years),4871,Telangana,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,3232.3545441057104,4436.76973836814,2099.50991928789
+2,DALYs (Disability-Adjusted Life Years),4874,Uttarakhand,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,3756.72140007919,5585.769222932449,1124.1707101028098
+2,DALYs (Disability-Adjusted Life Years),4874,Uttarakhand,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,1673.4775124618802,2217.26495155464,1249.6763817061199
+2,DALYs (Disability-Adjusted Life Years),44538,Other Union Territories,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,2307.93437049789,2817.78628483997,1789.99082242856
+2,DALYs (Disability-Adjusted Life Years),4870,Tamil Nadu,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,2271.71202772074,2953.52944774484,1755.23709414491
+2,DALYs (Disability-Adjusted Life Years),4874,Uttarakhand,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,2992.5610032018603,3709.58777904155,2477.63033291508
+2,DALYs (Disability-Adjusted Life Years),4870,Tamil Nadu,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,579.9291665376201,735.8614371568,459.26668907114
+2,DALYs (Disability-Adjusted Life Years),4874,Uttarakhand,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1877.03382818631,2753.33401600472,953.86384336306
+2,DALYs (Disability-Adjusted Life Years),4874,Uttarakhand,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,4575.76663112971,5519.157257294631,3725.5934527305003
+2,DALYs (Disability-Adjusted Life Years),4874,Uttarakhand,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,201.93574573740997,411.12321760951,54.093402719640004
+2,DALYs (Disability-Adjusted Life Years),4874,Uttarakhand,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,940.32286178164,1229.73733902988,732.58741203154
+2,DALYs (Disability-Adjusted Life Years),4873,Uttar Pradesh,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,510.19237533305,771.36038735982,272.30483284764
+2,DALYs (Disability-Adjusted Life Years),4872,Tripura,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,3203.16453937054,4001.67792383327,2365.37120609116
+2,DALYs (Disability-Adjusted Life Years),4872,Tripura,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,2695.34388880264,4014.5439529253,791.1328040098101
+2,DALYs (Disability-Adjusted Life Years),4872,Tripura,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,1210.72637394704,1694.4308504796402,813.6275286126199
+2,DALYs (Disability-Adjusted Life Years),4875,West Bengal,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,603.82505515662,891.5212155604399,319.85929757258003
+2,DALYs (Disability-Adjusted Life Years),44538,Other Union Territories,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,1384.81881288568,1753.49711715521,1086.0589121897299
+2,DALYs (Disability-Adjusted Life Years),4874,Uttarakhand,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,453.33013329001,703.06969288839,191.04303678884
+2,DALYs (Disability-Adjusted Life Years),4869,Sikkim,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,625.52549825728,877.89486351731,405.11100986975
+2,DALYs (Disability-Adjusted Life Years),4870,Tamil Nadu,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1979.57960841557,3096.26848202981,930.91660314315
+2,DALYs (Disability-Adjusted Life Years),4872,Tripura,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,3147.70266022234,3921.43276466697,2642.59718885342
+2,DALYs (Disability-Adjusted Life Years),4875,West Bengal,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,1354.6875663154099,1896.74449020802,828.70969913954
+2,DALYs (Disability-Adjusted Life Years),44538,Other Union Territories,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,2688.7817300194497,3500.72787659719,1951.10409969022
+2,DALYs (Disability-Adjusted Life Years),44538,Other Union Territories,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,2239.2234034215,2812.58809048747,1757.76011536475
+2,DALYs (Disability-Adjusted Life Years),44538,Other Union Territories,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,2822.18083621522,4275.989125866779,804.50153856186
+2,DALYs (Disability-Adjusted Life Years),44538,Other Union Territories,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,1556.50649992113,1954.9053854555298,1239.86931966483
+2,DALYs (Disability-Adjusted Life Years),44538,Other Union Territories,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,868.68459560114,1100.22430675095,674.02633618994
+2,DALYs (Disability-Adjusted Life Years),4873,Uttar Pradesh,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,606.80560282631,909.7846623699601,349.1059886539
+2,DALYs (Disability-Adjusted Life Years),4872,Tripura,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,852.0744366201301,1315.4869807585699,423.95685174488995
+2,DALYs (Disability-Adjusted Life Years),4872,Tripura,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,3464.44059812507,4086.42712665219,2856.13398803796
+2,DALYs (Disability-Adjusted Life Years),4872,Tripura,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,662.01332533065,884.56053710273,518.35158297456
+2,DALYs (Disability-Adjusted Life Years),4872,Tripura,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,314.58080385036,732.4015746573899,38.389342506999995
+2,DALYs (Disability-Adjusted Life Years),44538,Other Union Territories,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,235.76432928467,514.22365835141,55.81067470776
+2,DALYs (Disability-Adjusted Life Years),4875,West Bengal,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,4122.1023050165795,4781.0834250794405,3437.73605162401
+2,DALYs (Disability-Adjusted Life Years),44538,Other Union Territories,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1946.0289721819402,2761.30004219767,961.81261726122
+2,DALYs (Disability-Adjusted Life Years),44538,Other Union Territories,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,146.82576557216,246.84358645061002,62.15733133433
+2,DALYs (Disability-Adjusted Life Years),4872,Tripura,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,138.84780206933,228.33730446624998,58.40391530697
+2,DALYs (Disability-Adjusted Life Years),4874,Uttarakhand,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,1961.3140478570601,2784.75564847917,1238.7771357182198
+2,DALYs (Disability-Adjusted Life Years),4874,Uttarakhand,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,579.2703815338799,892.13547549835,307.85865625427
+2,DALYs (Disability-Adjusted Life Years),4875,West Bengal,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,3491.4692048640604,4396.69357001689,2575.57873905171
+2,DALYs (Disability-Adjusted Life Years),4875,West Bengal,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,2964.5427759641098,4433.88345631176,694.43285423484
+2,DALYs (Disability-Adjusted Life Years),4875,West Bengal,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,1332.62118516789,1741.68007726704,999.22533765368
+2,DALYs (Disability-Adjusted Life Years),4875,West Bengal,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,2631.2030056745,3288.09307685564,2102.53149057679
+2,DALYs (Disability-Adjusted Life Years),4875,West Bengal,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,2713.25726155723,3247.19411964741,2234.46379247918
+2,DALYs (Disability-Adjusted Life Years),4875,West Bengal,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,788.18941351783,1213.82587739963,347.48320176054
+2,DALYs (Disability-Adjusted Life Years),4873,Uttar Pradesh,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,5161.8669096944905,5923.184107397849,4329.52861596702
+2,DALYs (Disability-Adjusted Life Years),44538,Other Union Territories,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,600.83912461315,894.1849757948501,317.11902792837
+2,DALYs (Disability-Adjusted Life Years),4875,West Bengal,3,Both,22,All ages,294,All causes,102,High alcohol use,3,Rate,2023,481.28180829677,645.69070989615,377.73853097169
+2,DALYs (Disability-Adjusted Life Years),44538,Other Union Territories,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,1483.07444604755,1994.102812102,971.46477006409
+2,DALYs (Disability-Adjusted Life Years),4875,West Bengal,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,150.26961878395,250.49671275710998,56.45076792328

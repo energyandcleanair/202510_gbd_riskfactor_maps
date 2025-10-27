@@ -1,0 +1,141 @@
+measure_id,measure_name,location_id,location_name,sex_id,sex_name,age_id,age_name,cause_id,cause_name,rei_id,rei_name,metric_id,metric_name,year,val,upper,lower
+2,DALYs (Disability-Adjusted Life Years),53618,Islamabad Capital Territory,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,413.47201338208,753.72750177516,197.37374101813998
+2,DALYs (Disability-Adjusted Life Years),53615,Azad Jammu & Kashmir,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1160.9210202803401,1822.3702694790602,563.84059507764
+2,DALYs (Disability-Adjusted Life Years),53619,Khyber Pakhtunkhwa,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,98.31281522962999,160.71106344301998,41.05423358436
+2,DALYs (Disability-Adjusted Life Years),53617,Gilgit-Baltistan,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,4725.58508800151,5532.51722675445,3857.4580828083203
+2,DALYs (Disability-Adjusted Life Years),53617,Gilgit-Baltistan,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,738.17920545512,1085.00751526444,455.31100755176
+2,DALYs (Disability-Adjusted Life Years),53617,Gilgit-Baltistan,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,858.98671342579,1343.74812802879,440.0822134983
+2,DALYs (Disability-Adjusted Life Years),53615,Azad Jammu & Kashmir,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,1727.54762943178,2097.91820908398,1420.0258216755599
+2,DALYs (Disability-Adjusted Life Years),53619,Khyber Pakhtunkhwa,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,626.33225272978,781.39974390351,475.2587068643
+2,DALYs (Disability-Adjusted Life Years),53617,Gilgit-Baltistan,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,8292.79848716155,9681.47796033363,6916.08203709676
+2,DALYs (Disability-Adjusted Life Years),53617,Gilgit-Baltistan,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,2149.8558202458403,2647.24317742044,1745.78089411041
+2,DALYs (Disability-Adjusted Life Years),53615,Azad Jammu & Kashmir,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,4414.46558059444,5269.82728384182,3628.85473785283
+2,DALYs (Disability-Adjusted Life Years),53617,Gilgit-Baltistan,3,Both,22,All ages,294,All causes,102,Alcohol use,3,Rate,2023,186.22593671431,242.74652378654,142.7883642166
+2,DALYs (Disability-Adjusted Life Years),53615,Azad Jammu & Kashmir,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,960.83394329458,1336.19090085215,643.5589272366
+2,DALYs (Disability-Adjusted Life Years),53616,Balochistan,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,349.8186504716,536.13619429018,215.65088542761
+2,DALYs (Disability-Adjusted Life Years),53618,Islamabad Capital Territory,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,438.81775977855,656.73474728198,260.88501072887
+2,DALYs (Disability-Adjusted Life Years),53617,Gilgit-Baltistan,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,267.69012081023,368.70097601487,181.88450979481001
+2,DALYs (Disability-Adjusted Life Years),53617,Gilgit-Baltistan,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,1516.99159138371,2327.01678884928,861.13763034994
+2,DALYs (Disability-Adjusted Life Years),53619,Khyber Pakhtunkhwa,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,219.81975740123002,342.46613413724,124.65262152125
+2,DALYs (Disability-Adjusted Life Years),53620,Punjab,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,4503.15200157049,5474.09068850564,3646.8126312605905
+2,DALYs (Disability-Adjusted Life Years),53620,Punjab,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1474.27955721028,2206.80480740642,746.74032809022
+2,DALYs (Disability-Adjusted Life Years),53618,Islamabad Capital Territory,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,2913.67342855054,3510.38799698066,2307.36103505145
+2,DALYs (Disability-Adjusted Life Years),53615,Azad Jammu & Kashmir,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,111.90417305129,147.42257832545,80.52383500143999
+2,DALYs (Disability-Adjusted Life Years),53617,Gilgit-Baltistan,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,1562.93106121485,2433.17289018284,383.78920089908
+2,DALYs (Disability-Adjusted Life Years),53619,Khyber Pakhtunkhwa,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,606.18103631223,895.18191325387,391.52873641581004
+2,DALYs (Disability-Adjusted Life Years),53620,Punjab,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,1114.98646840386,1520.10744044935,777.7119844648801
+2,DALYs (Disability-Adjusted Life Years),53617,Gilgit-Baltistan,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,117.68602651513001,191.56487897132,48.06831605268
+2,DALYs (Disability-Adjusted Life Years),53616,Balochistan,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,276.18575047276,504.8083020025,134.12189702367
+2,DALYs (Disability-Adjusted Life Years),53615,Azad Jammu & Kashmir,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,1977.2382311716199,2577.3245641501503,1403.68853928257
+2,DALYs (Disability-Adjusted Life Years),53615,Azad Jammu & Kashmir,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,5779.49830196313,6974.191953742261,4817.92289941881
+2,DALYs (Disability-Adjusted Life Years),53618,Islamabad Capital Territory,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1850.85141254464,2812.16715079729,967.0812796284
+2,DALYs (Disability-Adjusted Life Years),53615,Azad Jammu & Kashmir,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,2835.07900561881,3437.92464451417,2353.30844726139
+2,DALYs (Disability-Adjusted Life Years),53615,Azad Jammu & Kashmir,3,Both,22,All ages,294,All causes,102,Alcohol use,3,Rate,2023,208.42372719219,265.23650968667,159.18382651773
+2,DALYs (Disability-Adjusted Life Years),53617,Gilgit-Baltistan,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,109.76162992662,215.05776052629,46.61357955676
+2,DALYs (Disability-Adjusted Life Years),53620,Punjab,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,241.20979848554998,361.20435936249004,158.02258207058
+2,DALYs (Disability-Adjusted Life Years),53618,Islamabad Capital Territory,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,888.30426040997,1195.67700358796,607.7685534473501
+2,DALYs (Disability-Adjusted Life Years),53617,Gilgit-Baltistan,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,607.51157400389,889.9404319495799,397.15906518108005
+2,DALYs (Disability-Adjusted Life Years),53615,Azad Jammu & Kashmir,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,981.27968454844,1408.76529201934,607.3564025583199
+2,DALYs (Disability-Adjusted Life Years),53620,Punjab,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,9275.0333536494,10491.31062832088,8059.187201051771
+2,DALYs (Disability-Adjusted Life Years),53618,Islamabad Capital Territory,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,1529.5613057733399,2096.86222577,1083.94438192917
+2,DALYs (Disability-Adjusted Life Years),53620,Punjab,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,1848.4303907464798,2270.56274627204,1497.27811114054
+2,DALYs (Disability-Adjusted Life Years),53616,Balochistan,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,1428.36388774184,2079.4874158800403,873.43650274313
+2,DALYs (Disability-Adjusted Life Years),53618,Islamabad Capital Territory,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,285.31209942997003,393.77941283846,180.59795629211
+2,DALYs (Disability-Adjusted Life Years),53617,Gilgit-Baltistan,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,715.21587616313,878.67025260466,578.0892239096
+2,DALYs (Disability-Adjusted Life Years),53620,Punjab,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,98.17793140841,122.8360337486,74.33272139403
+2,DALYs (Disability-Adjusted Life Years),53618,Islamabad Capital Territory,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,1844.66483599907,2290.3240683844197,1497.34637355596
+2,DALYs (Disability-Adjusted Life Years),53618,Islamabad Capital Territory,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,101.71694046258,137.87694988865,72.61530806167
+2,DALYs (Disability-Adjusted Life Years),53615,Azad Jammu & Kashmir,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,2236.21029713551,3327.74171019422,502.5729982415
+2,DALYs (Disability-Adjusted Life Years),53620,Punjab,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,1659.1247477044099,2195.9562542971103,1294.13146077972
+2,DALYs (Disability-Adjusted Life Years),53615,Azad Jammu & Kashmir,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,159.77460771417,274.73160773524,60.94406873767
+2,DALYs (Disability-Adjusted Life Years),53621,Sindh,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,1221.67756243042,1863.7257585595298,687.95894849951
+2,DALYs (Disability-Adjusted Life Years),53619,Khyber Pakhtunkhwa,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,1032.65603123003,1517.71036992747,645.80221727808
+2,DALYs (Disability-Adjusted Life Years),53616,Balochistan,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,663.13736645595,1038.42975789817,330.10954479585996
+2,DALYs (Disability-Adjusted Life Years),53615,Azad Jammu & Kashmir,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,660.98296733058,1004.7971950382799,368.2027167567
+2,DALYs (Disability-Adjusted Life Years),53620,Punjab,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,2048.2429936016197,2761.1698720853396,1406.42501600833
+2,DALYs (Disability-Adjusted Life Years),53620,Punjab,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1163.32946610345,1609.5033365455602,778.0328835878901
+2,DALYs (Disability-Adjusted Life Years),53615,Azad Jammu & Kashmir,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,349.58392732409,522.3798487743,211.97818144493
+2,DALYs (Disability-Adjusted Life Years),53616,Balochistan,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,3833.59381153819,4755.84105906248,3043.4000544183
+2,DALYs (Disability-Adjusted Life Years),53616,Balochistan,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,175.04888075263,268.0467779333,110.44099098931001
+2,DALYs (Disability-Adjusted Life Years),53619,Khyber Pakhtunkhwa,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1044.61064066658,1562.12421999523,515.75081608305
+2,DALYs (Disability-Adjusted Life Years),53618,Islamabad Capital Territory,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,1872.5624778169001,2740.4144041474997,437.08808487330003
+2,DALYs (Disability-Adjusted Life Years),53618,Islamabad Capital Territory,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,935.01822264074,1387.49663875034,551.17690423941
+2,DALYs (Disability-Adjusted Life Years),53619,Khyber Pakhtunkhwa,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,344.6502996109,624.20406056871,166.26431753356002
+2,DALYs (Disability-Adjusted Life Years),53620,Punjab,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,2287.89070548758,3309.815509967,480.08811748797996
+2,DALYs (Disability-Adjusted Life Years),53620,Punjab,3,Both,22,All ages,294,All causes,102,Alcohol use,3,Rate,2023,207.88425020121,259.27303020769,161.2627153601
+2,DALYs (Disability-Adjusted Life Years),53615,Azad Jammu & Kashmir,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,497.38865886415005,645.31918740245,383.51416023891
+2,DALYs (Disability-Adjusted Life Years),53615,Azad Jammu & Kashmir,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,979.4138464779501,1233.12860439372,786.01013893037
+2,DALYs (Disability-Adjusted Life Years),53620,Punjab,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,308.14923207857,456.96912310890997,206.50839012187998
+2,DALYs (Disability-Adjusted Life Years),53618,Islamabad Capital Territory,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,341.16565555422,566.91778183383,221.0794509021
+2,DALYs (Disability-Adjusted Life Years),53618,Islamabad Capital Territory,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,431.82755375987995,615.4701360892101,298.41659396352
+2,DALYs (Disability-Adjusted Life Years),53617,Gilgit-Baltistan,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,576.99973533736,872.8474203226101,354.04378559274
+2,DALYs (Disability-Adjusted Life Years),53620,Punjab,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,897.83987624982,1246.16322893543,600.70316217645
+2,DALYs (Disability-Adjusted Life Years),53618,Islamabad Capital Territory,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,836.6188199900599,1083.82776834905,591.66140908781
+2,DALYs (Disability-Adjusted Life Years),53620,Punjab,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,962.2583534702901,1189.56398830747,726.80217315574
+2,DALYs (Disability-Adjusted Life Years),53620,Punjab,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,161.56319047496,262.03603225819,85.35753606379001
+2,DALYs (Disability-Adjusted Life Years),53617,Gilgit-Baltistan,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,353.90370208215,654.69984795981,176.87279688411
+2,DALYs (Disability-Adjusted Life Years),53616,Balochistan,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,493.6235381874,700.0249524993101,305.34062875356
+2,DALYs (Disability-Adjusted Life Years),53615,Azad Jammu & Kashmir,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,190.50324351922,373.72725967914,79.06612407259
+2,DALYs (Disability-Adjusted Life Years),53620,Punjab,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,143.91139837511,228.75044011760997,58.24371728493
+2,DALYs (Disability-Adjusted Life Years),53617,Gilgit-Baltistan,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,1007.52434934778,1733.80595914612,202.57060363600002
+2,DALYs (Disability-Adjusted Life Years),53615,Azad Jammu & Kashmir,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,959.6681285346,1408.06715372746,626.48725729418
+2,DALYs (Disability-Adjusted Life Years),53618,Islamabad Capital Territory,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,4412.93301858458,5478.46010131325,3606.79388963889
+2,DALYs (Disability-Adjusted Life Years),53621,Sindh,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,977.49922058896,1518.99426224006,503.59832164688004
+2,DALYs (Disability-Adjusted Life Years),53618,Islamabad Capital Territory,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,140.6062981306,248.77528162442,63.76750701785
+2,DALYs (Disability-Adjusted Life Years),53620,Punjab,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,375.79261232953,689.87183162012,186.00011755898
+2,DALYs (Disability-Adjusted Life Years),53616,Balochistan,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,886.8823716188299,1095.2829441184701,693.8289883886599
+2,DALYs (Disability-Adjusted Life Years),53621,Sindh,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,264.5614553514,409.69364220386996,147.94859575573
+2,DALYs (Disability-Adjusted Life Years),53616,Balochistan,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,63.43131634934,81.47678188775,46.35678735106
+2,DALYs (Disability-Adjusted Life Years),53616,Balochistan,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,774.68435971882,1059.00050080869,569.0815866532901
+2,DALYs (Disability-Adjusted Life Years),53615,Azad Jammu & Kashmir,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,402.59342007607995,738.34279891377,198.1571244433
+2,DALYs (Disability-Adjusted Life Years),53619,Khyber Pakhtunkhwa,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,179.87438618597,255.54072385215,118.38810269873001
+2,DALYs (Disability-Adjusted Life Years),53616,Balochistan,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,191.39642429857,251.17552136073,137.73846819161
+2,DALYs (Disability-Adjusted Life Years),53616,Balochistan,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,491.88300568736,684.09783593064,333.93008722491004
+2,DALYs (Disability-Adjusted Life Years),53616,Balochistan,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,486.27694857128,611.58975185041,391.680801708
+2,DALYs (Disability-Adjusted Life Years),53615,Azad Jammu & Kashmir,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,262.43235196346,372.20454499618,172.5348420056
+2,DALYs (Disability-Adjusted Life Years),53619,Khyber Pakhtunkhwa,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,352.36664497693,484.31291406150007,246.65983895236
+2,DALYs (Disability-Adjusted Life Years),53620,Punjab,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,1029.60047400963,1469.65173358442,697.64737236334
+2,DALYs (Disability-Adjusted Life Years),53619,Khyber Pakhtunkhwa,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,3908.17585283406,4902.50474507789,3004.90663766776
+2,DALYs (Disability-Adjusted Life Years),53618,Islamabad Capital Territory,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,2276.1862423858,2829.74185831797,1813.96098916276
+2,DALYs (Disability-Adjusted Life Years),53618,Islamabad Capital Territory,3,Both,22,All ages,294,All causes,102,Alcohol use,3,Rate,2023,219.5743159461,278.14831517774,170.39825801549
+2,DALYs (Disability-Adjusted Life Years),53620,Punjab,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,1151.67144534626,1723.1879757480701,702.01358282876
+2,DALYs (Disability-Adjusted Life Years),53616,Balochistan,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,920.40695439367,1249.54941902208,628.2380047526
+2,DALYs (Disability-Adjusted Life Years),53616,Balochistan,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,8624.83955637743,10549.23906988877,7197.90030046005
+2,DALYs (Disability-Adjusted Life Years),53618,Islamabad Capital Territory,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,150.44752182709,245.13252488316002,58.609222652940005
+2,DALYs (Disability-Adjusted Life Years),53621,Sindh,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,909.28981195078,1285.7591125451102,610.95020738993
+2,DALYs (Disability-Adjusted Life Years),53621,Sindh,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,1467.927251356,1785.7676388417901,1197.63532017864
+2,DALYs (Disability-Adjusted Life Years),53621,Sindh,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,87.11557536182,111.27846040010999,63.07475613408
+2,DALYs (Disability-Adjusted Life Years),53621,Sindh,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1035.27891802371,1426.96395610805,702.71937230064
+2,DALYs (Disability-Adjusted Life Years),53618,Islamabad Capital Territory,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,872.79859560694,1229.96817429773,577.06483980743
+2,DALYs (Disability-Adjusted Life Years),53621,Sindh,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,346.99306722288,648.08863317315,171.34120397581
+2,DALYs (Disability-Adjusted Life Years),53621,Sindh,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,276.45658272277996,400.27633067171996,197.69451189132
+2,DALYs (Disability-Adjusted Life Years),53619,Khyber Pakhtunkhwa,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,1156.47092166511,1427.36164298007,934.27471468582
+2,DALYs (Disability-Adjusted Life Years),53621,Sindh,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,914.63152155952,1282.8496295434102,649.59929729335
+2,DALYs (Disability-Adjusted Life Years),53621,Sindh,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,842.85468083035,1024.39279882087,691.9359583597
+2,DALYs (Disability-Adjusted Life Years),53621,Sindh,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,3965.2632160857,4761.8535107300295,2997.464464604
+2,DALYs (Disability-Adjusted Life Years),53617,Gilgit-Baltistan,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,209.3819896402,305.56324530824,128.69095849961002
+2,DALYs (Disability-Adjusted Life Years),53621,Sindh,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,1003.97804847284,1318.30036604619,706.41291811418
+2,DALYs (Disability-Adjusted Life Years),53616,Balochistan,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,1672.0328856811,2037.4696783683798,1375.84003101937
+2,DALYs (Disability-Adjusted Life Years),53619,Khyber Pakhtunkhwa,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,1401.61290855842,1816.6338469354198,999.7225748841
+2,DALYs (Disability-Adjusted Life Years),53619,Khyber Pakhtunkhwa,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,9321.55982532304,10960.938980772971,7925.96941549415
+2,DALYs (Disability-Adjusted Life Years),53619,Khyber Pakhtunkhwa,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,68.42583115237001,88.0595601958,48.09518090642
+2,DALYs (Disability-Adjusted Life Years),53619,Khyber Pakhtunkhwa,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,804.06856992681,1145.80707794188,548.99388555348
+2,DALYs (Disability-Adjusted Life Years),53619,Khyber Pakhtunkhwa,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,229.61362711388,321.1060404432,163.18608824086
+2,DALYs (Disability-Adjusted Life Years),53619,Khyber Pakhtunkhwa,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,459.77965287277,621.31136551824,319.17843445541996
+2,DALYs (Disability-Adjusted Life Years),53616,Balochistan,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,954.3444313856301,1420.08622157187,239.98037313096
+2,DALYs (Disability-Adjusted Life Years),53616,Balochistan,3,Both,22,All ages,294,All causes,102,Alcohol use,3,Rate,2023,134.05945477943,177.07463434808,100.78336128528001
+2,DALYs (Disability-Adjusted Life Years),53621,Sindh,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,1824.70841671761,2701.66917285915,1059.34141737308
+2,DALYs (Disability-Adjusted Life Years),53617,Gilgit-Baltistan,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,1320.53558150033,1624.48554224461,1070.5316954475
+2,DALYs (Disability-Adjusted Life Years),53621,Sindh,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,7912.684661852901,9234.60858112445,6739.8292388728005
+2,DALYs (Disability-Adjusted Life Years),53616,Balochistan,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,176.03137169342,274.95337592367,96.17494184082
+2,DALYs (Disability-Adjusted Life Years),53617,Gilgit-Baltistan,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,85.29001243871,110.98210714634001,63.45428104937
+2,DALYs (Disability-Adjusted Life Years),53619,Khyber Pakhtunkhwa,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,1530.92252586727,1893.12671448371,1244.0358177067399
+2,DALYs (Disability-Adjusted Life Years),53619,Khyber Pakhtunkhwa,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,1549.97625166686,2336.30798350494,385.89000096897
+2,DALYs (Disability-Adjusted Life Years),53616,Balochistan,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,79.62222561911,135.77053586722002,30.45062977936
+2,DALYs (Disability-Adjusted Life Years),53621,Sindh,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,1915.0407337035301,2793.21781066679,403.15072961434
+2,DALYs (Disability-Adjusted Life Years),53619,Khyber Pakhtunkhwa,3,Both,22,All ages,294,All causes,102,Alcohol use,3,Rate,2023,153.7169082353,202.52676288894997,116.88913340328
+2,DALYs (Disability-Adjusted Life Years),53617,Gilgit-Baltistan,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1247.49410805029,1664.66330721179,926.7887674098699
+2,DALYs (Disability-Adjusted Life Years),53621,Sindh,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,2623.49713618146,3273.2947490845004,2124.46698615343
+2,DALYs (Disability-Adjusted Life Years),53621,Sindh,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,117.32408016067,196.37118941742,62.47824419457
+2,DALYs (Disability-Adjusted Life Years),53621,Sindh,3,Both,22,All ages,294,All causes,102,Alcohol use,3,Rate,2023,194.67425450966,248.40448029618,151.98709287443
+2,DALYs (Disability-Adjusted Life Years),53621,Sindh,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,131.11723581394,210.39022822919,50.734976543970006

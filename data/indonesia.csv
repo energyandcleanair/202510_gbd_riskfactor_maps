@@ -1,0 +1,681 @@
+measure_id,measure_name,location_id,location_name,sex_id,sex_name,age_id,age_name,cause_id,cause_name,rei_id,rei_name,metric_id,metric_name,year,val,upper,lower
+2,DALYs (Disability-Adjusted Life Years),4710,North Sumatra,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,350.98603533284,575.48034260444,155.55901022602
+2,DALYs (Disability-Adjusted Life Years),4715,Bengkulu,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,360.66220524179,584.91796471817,150.46571338543998
+2,DALYs (Disability-Adjusted Life Years),4713,Jambi,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,561.00882946029,840.7834118575901,315.58673442322004
+2,DALYs (Disability-Adjusted Life Years),4713,Jambi,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,839.72229061105,1237.1382544083801,525.24388811102
+2,DALYs (Disability-Adjusted Life Years),4713,Jambi,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,1556.58665411825,1915.5547020548,1298.75461640598
+2,DALYs (Disability-Adjusted Life Years),4713,Jambi,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,3039.0023106013,3644.12699708887,2515.22536166282
+2,DALYs (Disability-Adjusted Life Years),4712,Riau,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,249.22324078619002,355.51651169582,169.4739149392
+2,DALYs (Disability-Adjusted Life Years),4709,Aceh,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,204.82385078366,386.80719877275,87.2149204836
+2,DALYs (Disability-Adjusted Life Years),4713,Jambi,3,Both,22,All ages,294,All causes,102,Alcohol use,3,Rate,2023,222.91376329199,280.81698618361,173.1703986066
+2,DALYs (Disability-Adjusted Life Years),4713,Jambi,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1533.04424866311,2365.66009825576,711.2740993946001
+2,DALYs (Disability-Adjusted Life Years),4712,Riau,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,1267.0741467866,1785.2653220354503,847.88862027375
+2,DALYs (Disability-Adjusted Life Years),4710,North Sumatra,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,930.50444936085,1349.2935431988199,546.75687349759
+2,DALYs (Disability-Adjusted Life Years),4712,Riau,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,116.14308926848,135.73936392246,94.30938824792
+2,DALYs (Disability-Adjusted Life Years),4710,North Sumatra,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,82.03306763214,157.11259789934002,30.42216966457
+2,DALYs (Disability-Adjusted Life Years),4709,Aceh,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,521.7833470033701,772.8892489478,300.62200906661
+2,DALYs (Disability-Adjusted Life Years),4713,Jambi,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,176.93745623547,307.61271508409004,80.22419165741
+2,DALYs (Disability-Adjusted Life Years),4710,North Sumatra,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,227.83935341448,315.35586294538,163.99360354455
+2,DALYs (Disability-Adjusted Life Years),4711,West Sumatra,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1642.77079071945,2483.41781162806,828.6364648980599
+2,DALYs (Disability-Adjusted Life Years),4715,Bengkulu,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,84.09800231999,157.53900192825,32.601250793809996
+2,DALYs (Disability-Adjusted Life Years),4715,Bengkulu,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,1494.16651829821,2113.15006088485,939.4846038044001
+2,DALYs (Disability-Adjusted Life Years),4710,North Sumatra,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,1339.44512070005,1908.9386433436598,849.8562943565199
+2,DALYs (Disability-Adjusted Life Years),4709,Aceh,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,928.9802379834001,1333.90264198286,605.35416300595
+2,DALYs (Disability-Adjusted Life Years),4711,West Sumatra,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,1040.22190262496,1485.79581504162,691.54264110614
+2,DALYs (Disability-Adjusted Life Years),4711,West Sumatra,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,582.7508986009,846.59709194717,340.08257601727
+2,DALYs (Disability-Adjusted Life Years),4713,Jambi,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,341.71185543245997,571.30298002921,150.23310610316
+2,DALYs (Disability-Adjusted Life Years),4709,Aceh,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1763.23773795668,2623.67207407863,844.47139457533
+2,DALYs (Disability-Adjusted Life Years),4713,Jambi,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,1887.74565180165,2336.55023327896,1494.55111842204
+2,DALYs (Disability-Adjusted Life Years),4714,South Sumatra,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,487.4196079481,718.3720537499701,280.28982643473
+2,DALYs (Disability-Adjusted Life Years),4714,South Sumatra,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1349.94599319581,2068.2277438894803,697.9477521858901
+2,DALYs (Disability-Adjusted Life Years),4712,Riau,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1311.41707253191,1605.7365176478202,1001.5774176198399
+2,DALYs (Disability-Adjusted Life Years),4711,West Sumatra,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,2249.84010740879,2937.68573594161,1638.65035960675
+2,DALYs (Disability-Adjusted Life Years),4710,North Sumatra,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,205.36634839998,395.01462879053,87.72511209699
+2,DALYs (Disability-Adjusted Life Years),4714,South Sumatra,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,1091.7507812262302,1538.97555087197,726.38003995157
+2,DALYs (Disability-Adjusted Life Years),4712,Riau,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,204.8249079508,396.70877253548997,85.05888576388
+2,DALYs (Disability-Adjusted Life Years),4713,Jambi,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,3799.39518416305,4895.70735555553,2687.34452566562
+2,DALYs (Disability-Adjusted Life Years),4713,Jambi,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,156.81927956852,191.66037515272,126.52298596775
+2,DALYs (Disability-Adjusted Life Years),4711,West Sumatra,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,2022.40915980013,2489.92450418731,1636.76083628134
+2,DALYs (Disability-Adjusted Life Years),4713,Jambi,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,2560.89985709638,3975.39470239127,591.2428664028901
+2,DALYs (Disability-Adjusted Life Years),4709,Aceh,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,1748.07870617139,2327.63881776829,1279.49627097585
+2,DALYs (Disability-Adjusted Life Years),4712,Riau,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,638.5175127437201,899.94016941991,430.79464657997
+2,DALYs (Disability-Adjusted Life Years),4710,North Sumatra,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,110.78096792180999,130.10699087493,94.36590284097
+2,DALYs (Disability-Adjusted Life Years),4711,West Sumatra,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,3742.51391670022,4461.60558786173,3092.77157096391
+2,DALYs (Disability-Adjusted Life Years),4709,Aceh,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,1851.4292540833799,2342.72992775589,1486.6406682216
+2,DALYs (Disability-Adjusted Life Years),4714,South Sumatra,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,1934.69940468255,2444.07363547195,1512.82491477501
+2,DALYs (Disability-Adjusted Life Years),4713,Jambi,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,82.66233754534,153.70313934892,33.61111733254
+2,DALYs (Disability-Adjusted Life Years),4710,North Sumatra,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1468.12030924907,1774.62898889797,1129.01726967309
+2,DALYs (Disability-Adjusted Life Years),4711,West Sumatra,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,4650.340063585861,5731.50535057906,3550.0278388528995
+2,DALYs (Disability-Adjusted Life Years),4712,Riau,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,1087.81740319297,1463.8314656771101,787.86511624449
+2,DALYs (Disability-Adjusted Life Years),4711,West Sumatra,3,Both,22,All ages,294,All causes,102,Alcohol use,3,Rate,2023,299.54356386345,391.87175319418,234.02371390130997
+2,DALYs (Disability-Adjusted Life Years),4711,West Sumatra,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,3087.3280487037,4692.51808906298,675.65319457426
+2,DALYs (Disability-Adjusted Life Years),4710,North Sumatra,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,624.3435358911499,912.4237563952701,336.3821746395
+2,DALYs (Disability-Adjusted Life Years),4715,Bengkulu,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,204.79437282075,398.03636949918996,86.74169754948001
+2,DALYs (Disability-Adjusted Life Years),4715,Bengkulu,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,1754.10175756219,2172.91796816401,1349.49150067692
+2,DALYs (Disability-Adjusted Life Years),4710,North Sumatra,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,942.47674733633,1288.47595405941,627.7978597562
+2,DALYs (Disability-Adjusted Life Years),4712,Riau,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,526.2381194483099,773.17845766861,310.42655390401
+2,DALYs (Disability-Adjusted Life Years),4713,Jambi,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1200.5522072121,1699.4484482903301,723.55336335444
+2,DALYs (Disability-Adjusted Life Years),4714,South Sumatra,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,2256.31417707543,2726.41217610454,1832.8056672849002
+2,DALYs (Disability-Adjusted Life Years),4709,Aceh,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,292.85100887309,536.15978231677,105.61927293083001
+2,DALYs (Disability-Adjusted Life Years),4712,Riau,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1636.12809546428,2499.51950531137,773.7319231018499
+2,DALYs (Disability-Adjusted Life Years),4710,North Sumatra,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,2341.6829231652,2980.9617372615003,1819.33538268402
+2,DALYs (Disability-Adjusted Life Years),4715,Bengkulu,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,1095.77612584323,1555.69024287055,680.60963526122
+2,DALYs (Disability-Adjusted Life Years),4709,Aceh,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,3914.3634455294,5003.05757052722,2790.11136866355
+2,DALYs (Disability-Adjusted Life Years),4711,West Sumatra,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,261.17877540803,442.60119836826004,115.04554318243999
+2,DALYs (Disability-Adjusted Life Years),4711,West Sumatra,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,93.61946430126,165.69541422174999,46.52109521289
+2,DALYs (Disability-Adjusted Life Years),4714,South Sumatra,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,4604.85911325312,5723.67213303282,3532.90081709755
+2,DALYs (Disability-Adjusted Life Years),4712,Riau,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,1814.89168762686,2270.64717433437,1447.42852028585
+2,DALYs (Disability-Adjusted Life Years),4709,Aceh,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,3427.04647360806,4064.8908147951197,2843.9916615657
+2,DALYs (Disability-Adjusted Life Years),4710,North Sumatra,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,2614.82474776732,3307.63309604969,2071.57115172548
+2,DALYs (Disability-Adjusted Life Years),4711,West Sumatra,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,2022.0845424210002,2508.48791570258,1607.7159742824501
+2,DALYs (Disability-Adjusted Life Years),4715,Bengkulu,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,2154.1622188566903,2823.89232582141,1637.0593853619
+2,DALYs (Disability-Adjusted Life Years),4711,West Sumatra,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,196.33931759942,240.20880592674,158.153490487
+2,DALYs (Disability-Adjusted Life Years),4709,Aceh,3,Both,22,All ages,294,All causes,102,Alcohol use,3,Rate,2023,258.97428020504,325.1581685556,203.31077329537
+2,DALYs (Disability-Adjusted Life Years),4713,Jambi,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,237.28528533792002,329.06580467583996,165.36297057876
+2,DALYs (Disability-Adjusted Life Years),4715,Bengkulu,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1619.4200024555498,2483.3642016989897,750.80533727691
+2,DALYs (Disability-Adjusted Life Years),4709,Aceh,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,2119.88079307332,2575.93578273315,1705.7454210030298
+2,DALYs (Disability-Adjusted Life Years),4715,Bengkulu,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,164.39815206884,202.26081203492,131.1207466059
+2,DALYs (Disability-Adjusted Life Years),4714,South Sumatra,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,3559.41230219611,4194.18502900732,2962.85155362451
+2,DALYs (Disability-Adjusted Life Years),4710,North Sumatra,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1518.46116004774,2286.71829464988,746.64525054784
+2,DALYs (Disability-Adjusted Life Years),4713,Jambi,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,1144.1861780690401,1636.4411879421,739.85095096219
+2,DALYs (Disability-Adjusted Life Years),4714,South Sumatra,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,147.24855160597,252.7449513101,81.52292784017
+2,DALYs (Disability-Adjusted Life Years),4714,South Sumatra,3,Both,22,All ages,294,All causes,102,Alcohol use,3,Rate,2023,227.99497702952,289.4076992217,178.34924586494
+2,DALYs (Disability-Adjusted Life Years),4711,West Sumatra,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,429.16606220273,697.73015154089,192.5344148335
+2,DALYs (Disability-Adjusted Life Years),4711,West Sumatra,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1093.98217568985,1549.2657232987701,699.2861386027399
+2,DALYs (Disability-Adjusted Life Years),4709,Aceh,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,174.23108527434,212.60268391789,138.53490447039
+2,DALYs (Disability-Adjusted Life Years),4709,Aceh,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,2865.47484046687,4356.34744993211,537.34838228853
+2,DALYs (Disability-Adjusted Life Years),4713,Jambi,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,139.25348635545998,160.32187122143,120.7770928053
+2,DALYs (Disability-Adjusted Life Years),4719,North Kalimantan,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1279.03941033802,1650.38148150243,995.5629722522
+2,DALYs (Disability-Adjusted Life Years),4709,Aceh,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,358.1336697117,582.7473650969,159.44756048387
+2,DALYs (Disability-Adjusted Life Years),4712,Riau,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,3230.33196970283,4224.73589725576,2184.74586650232
+2,DALYs (Disability-Adjusted Life Years),4716,Lampung,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1145.35025889991,1726.65468778097,565.9007049263801
+2,DALYs (Disability-Adjusted Life Years),4713,Jambi,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1463.3659947204799,1786.75614870014,1114.7397313229499
+2,DALYs (Disability-Adjusted Life Years),4709,Aceh,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1185.63825103454,1684.8830414421,709.4449803557101
+2,DALYs (Disability-Adjusted Life Years),4718,Riau Islands,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,412.46953149571,620.07001859462,218.20933917484
+2,DALYs (Disability-Adjusted Life Years),4710,North Sumatra,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,186.12269947675,306.70292285482003,89.25318952812
+2,DALYs (Disability-Adjusted Life Years),4711,West Sumatra,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,290.94577919006,404.04466020872,207.57478958730002
+2,DALYs (Disability-Adjusted Life Years),4714,South Sumatra,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,398.23584507150997,642.64477189846,176.71883667541
+2,DALYs (Disability-Adjusted Life Years),4718,Riau Islands,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1541.7659383613,2394.24955871383,739.15836269004
+2,DALYs (Disability-Adjusted Life Years),4715,Bengkulu,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,1949.4716078112301,2410.23221831602,1611.04162786797
+2,DALYs (Disability-Adjusted Life Years),4712,Riau,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,3145.3109450734496,3736.18461258508,2599.2724713191
+2,DALYs (Disability-Adjusted Life Years),4718,Riau Islands,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,1521.07006200655,1938.19827601783,1240.43680585567
+2,DALYs (Disability-Adjusted Life Years),4713,Jambi,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,1672.80677226249,2181.41642888383,1206.95069993691
+2,DALYs (Disability-Adjusted Life Years),4710,North Sumatra,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,3301.64406506219,3923.85225843752,2746.94175430975
+2,DALYs (Disability-Adjusted Life Years),4713,Jambi,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,198.94640731655,385.63139516487,84.30432626507
+2,DALYs (Disability-Adjusted Life Years),4716,Lampung,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,844.49330082521,1269.6579776521198,506.51247949153003
+2,DALYs (Disability-Adjusted Life Years),4711,West Sumatra,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,92.91303240520999,121.45129519118001,70.6689936913
+2,DALYs (Disability-Adjusted Life Years),4712,Riau,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,126.46515268680001,200.03089869115,78.21478598516
+2,DALYs (Disability-Adjusted Life Years),4716,Lampung,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,486.24892397006,753.08513484388,284.21977909273
+2,DALYs (Disability-Adjusted Life Years),4714,South Sumatra,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,1820.10358506712,2270.07355808529,1453.29529531147
+2,DALYs (Disability-Adjusted Life Years),4714,South Sumatra,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,3133.5154621865404,4907.315314293271,666.02122854814
+2,DALYs (Disability-Adjusted Life Years),4711,West Sumatra,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1815.5586015338301,2210.7254212213797,1497.63036554073
+2,DALYs (Disability-Adjusted Life Years),4721,West Java,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1455.11733930343,2221.95962222304,716.51852725611
+2,DALYs (Disability-Adjusted Life Years),4712,Riau,3,Both,22,All ages,294,All causes,102,Alcohol use,3,Rate,2023,219.41863092565,275.65226998613,173.10577622559998
+2,DALYs (Disability-Adjusted Life Years),4720,Jakarta,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,261.32803838517,427.69461455000004,97.03456560817
+2,DALYs (Disability-Adjusted Life Years),4716,Lampung,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,2141.52664722592,2783.4025635982503,1600.12490272784
+2,DALYs (Disability-Adjusted Life Years),4711,West Sumatra,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,1419.9407976581801,2084.31770717573,893.5738066754699
+2,DALYs (Disability-Adjusted Life Years),4709,Aceh,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,247.6906191758,346.39494956024,180.6735964496
+2,DALYs (Disability-Adjusted Life Years),4710,North Sumatra,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,1908.2935503182598,2330.3174414948403,1518.36987479195
+2,DALYs (Disability-Adjusted Life Years),4717,Bangka-Belitung Islands,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,237.0145818791,342.87051055466,170.73339050202
+2,DALYs (Disability-Adjusted Life Years),4717,Bangka-Belitung Islands,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,1427.01015679814,2147.88805277556,928.30660964678
+2,DALYs (Disability-Adjusted Life Years),4717,Bangka-Belitung Islands,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1653.7264837390999,2553.5949419161702,788.5337816502099
+2,DALYs (Disability-Adjusted Life Years),4709,Aceh,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,1411.98274379296,2004.63732851405,923.30312551433
+2,DALYs (Disability-Adjusted Life Years),4712,Riau,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,2289.98039732012,3727.71356712407,385.27936932392004
+2,DALYs (Disability-Adjusted Life Years),4719,North Kalimantan,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1435.42338708906,2171.1930445255102,710.78882342195
+2,DALYs (Disability-Adjusted Life Years),4712,Riau,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,314.7972496906,520.60155634023,143.32014286449999
+2,DALYs (Disability-Adjusted Life Years),4714,South Sumatra,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,72.22201220018,142.67702983791,28.30353511852
+2,DALYs (Disability-Adjusted Life Years),4710,North Sumatra,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,3771.96607219933,4654.07613440767,2877.82846410214
+2,DALYs (Disability-Adjusted Life Years),4714,South Sumatra,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,1505.56399697177,2092.39600233716,957.7066273689801
+2,DALYs (Disability-Adjusted Life Years),4711,West Sumatra,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,207.65058040928,405.08031544215004,88.58828251684
+2,DALYs (Disability-Adjusted Life Years),4715,Bengkulu,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1327.4017980244798,1924.8561523200099,837.49730232057
+2,DALYs (Disability-Adjusted Life Years),4721,West Java,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,1189.02388741668,1663.57763755355,823.47651082226
+2,DALYs (Disability-Adjusted Life Years),4720,Jakarta,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,75.99312004341999,148.65770853997,30.702619900029998
+2,DALYs (Disability-Adjusted Life Years),4715,Bengkulu,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,3897.97194917441,4570.805926851261,3219.7931782549804
+2,DALYs (Disability-Adjusted Life Years),4710,North Sumatra,3,Both,22,All ages,294,All causes,102,Alcohol use,3,Rate,2023,252.43712467846,316.47561276773,199.13355916858998
+2,DALYs (Disability-Adjusted Life Years),4709,Aceh,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,120.24181252152,141.54490475961,103.39782562723
+2,DALYs (Disability-Adjusted Life Years),4717,Bangka-Belitung Islands,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,480.83550577645997,713.63776125583,286.92934532925
+2,DALYs (Disability-Adjusted Life Years),4709,Aceh,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,80.60065609297999,152.5344452382,32.02650728515
+2,DALYs (Disability-Adjusted Life Years),4710,North Sumatra,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,2681.35054914306,4130.48942632353,484.93001085816
+2,DALYs (Disability-Adjusted Life Years),4718,Riau Islands,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,2196.38691595823,2620.7835402354,1794.61532651506
+2,DALYs (Disability-Adjusted Life Years),4718,Riau Islands,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,2755.6217958963603,3647.27956512465,1910.8441154737698
+2,DALYs (Disability-Adjusted Life Years),4717,Bangka-Belitung Islands,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,204.07568453799,391.32853400565,87.42227281692
+2,DALYs (Disability-Adjusted Life Years),4719,North Kalimantan,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,191.40336093271998,296.98934477498,102.82225230264001
+2,DALYs (Disability-Adjusted Life Years),4716,Lampung,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,1899.7157411715,2391.95445377095,1512.85683976988
+2,DALYs (Disability-Adjusted Life Years),4715,Bengkulu,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,4412.47856123276,5702.5884161575,2988.1367852627
+2,DALYs (Disability-Adjusted Life Years),4714,South Sumatra,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,196.47945058113,380.59536601644,82.35597583695
+2,DALYs (Disability-Adjusted Life Years),4712,Riau,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,83.65948790477,155.44416503486,33.67322270367
+2,DALYs (Disability-Adjusted Life Years),4722,Central Java,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,1333.80173319803,1973.68050151858,823.21087507979
+2,DALYs (Disability-Adjusted Life Years),4715,Bengkulu,3,Both,22,All ages,294,All causes,102,Alcohol use,3,Rate,2023,284.99355354371,361.14357271900997,220.86152181135
+2,DALYs (Disability-Adjusted Life Years),4714,South Sumatra,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,153.42900766994,197.63554530905,118.28203957981
+2,DALYs (Disability-Adjusted Life Years),4721,West Java,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,2586.39671658977,3176.3944891051,2013.41583559181
+2,DALYs (Disability-Adjusted Life Years),4716,Lampung,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,3843.5068380976504,4659.4806232848005,2912.60925576601
+2,DALYs (Disability-Adjusted Life Years),4718,Riau Islands,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,130.74307019501,210.96988484647002,66.07386508179
+2,DALYs (Disability-Adjusted Life Years),4712,Riau,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,2022.39561572814,2458.12453651465,1611.86816458018
+2,DALYs (Disability-Adjusted Life Years),4710,North Sumatra,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,157.58392526667,192.84505227905,128.81801736994998
+2,DALYs (Disability-Adjusted Life Years),4722,Central Java,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1382.81237415984,2129.84919352823,695.96699461092
+2,DALYs (Disability-Adjusted Life Years),4719,North Kalimantan,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,394.12720565508,684.02322146715,193.69144470601
+2,DALYs (Disability-Adjusted Life Years),4717,Bangka-Belitung Islands,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,1516.63617087884,1997.5601415220701,1102.72784634289
+2,DALYs (Disability-Adjusted Life Years),4717,Bangka-Belitung Islands,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,948.67686829034,1314.75386729305,600.27736407177
+2,DALYs (Disability-Adjusted Life Years),4709,Aceh,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1615.8706112682898,1950.17858484526,1268.27697872024
+2,DALYs (Disability-Adjusted Life Years),4719,North Kalimantan,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,856.1430463732399,1179.60106070317,561.88034992325
+2,DALYs (Disability-Adjusted Life Years),4720,Jakarta,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,1963.7512933692199,2668.11126282206,1324.30368108436
+2,DALYs (Disability-Adjusted Life Years),4715,Bengkulu,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,593.84528729262,882.5796840650299,348.74318616203
+2,DALYs (Disability-Adjusted Life Years),4720,Jakarta,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,1939.33521918742,2389.2052327698298,1559.57847614371
+2,DALYs (Disability-Adjusted Life Years),4715,Bengkulu,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,3268.2259370104503,4936.54223427111,712.21822438228
+2,DALYs (Disability-Adjusted Life Years),4722,Central Java,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,187.20757299230002,371.03732616699,72.8271901631
+2,DALYs (Disability-Adjusted Life Years),4721,West Java,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,2563.5058982934997,3175.3719175552897,2120.58543237011
+2,DALYs (Disability-Adjusted Life Years),4718,Riau Islands,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,1864.72371230154,2986.73113414227,441.90745443614
+2,DALYs (Disability-Adjusted Life Years),4720,Jakarta,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,345.49481447133,531.4545913583501,170.76947806289
+2,DALYs (Disability-Adjusted Life Years),4722,Central Java,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,2243.8287880258904,2788.72728753373,1718.0284775198702
+2,DALYs (Disability-Adjusted Life Years),4718,Riau Islands,3,Both,22,All ages,294,All causes,102,Alcohol use,3,Rate,2023,182.79855247341,228.5282498909,145.44629456063
+2,DALYs (Disability-Adjusted Life Years),4718,Riau Islands,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,1444.04917684439,1761.2951849464198,1178.5738498487399
+2,DALYs (Disability-Adjusted Life Years),4717,Bangka-Belitung Islands,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,135.89680190765,165.6861180926,104.66878884635999
+2,DALYs (Disability-Adjusted Life Years),4716,Lampung,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,2608.07152830993,4097.573628499989,719.07240450053
+2,DALYs (Disability-Adjusted Life Years),4720,Jakarta,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,2318.2513417195,3151.24103647196,1417.35264036448
+2,DALYs (Disability-Adjusted Life Years),4720,Jakarta,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,200.06286493944003,393.69306420582,84.72003715836
+2,DALYs (Disability-Adjusted Life Years),4714,South Sumatra,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1285.35073188506,1737.5013643406999,765.78065757531
+2,DALYs (Disability-Adjusted Life Years),4723,Yogyakarta,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1501.95067184264,2341.3938230047297,729.49211628258
+2,DALYs (Disability-Adjusted Life Years),4720,Jakarta,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,902.95205542842,1232.79864929135,645.96870815217
+2,DALYs (Disability-Adjusted Life Years),4716,Lampung,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,106.65098961653,160.87841169607,69.89442675171999
+2,DALYs (Disability-Adjusted Life Years),4712,Riau,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,130.92040018112002,171.46796123918,103.86733117869001
+2,DALYs (Disability-Adjusted Life Years),4716,Lampung,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,3155.7764164346495,3658.7504977000003,2583.0560177869997
+2,DALYs (Disability-Adjusted Life Years),4720,Jakarta,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,152.53575603819,186.81796869847,122.17195268802001
+2,DALYs (Disability-Adjusted Life Years),4715,Bengkulu,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,228.05082922561002,320.70931207288,166.80802711943
+2,DALYs (Disability-Adjusted Life Years),4714,South Sumatra,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,275.67402550596,399.73207239511,192.43399159866
+2,DALYs (Disability-Adjusted Life Years),4722,Central Java,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,1129.14790451774,1696.3661641751298,705.15961191661
+2,DALYs (Disability-Adjusted Life Years),4714,South Sumatra,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,213.93436883106997,248.90805039529002,182.86335793665998
+2,DALYs (Disability-Adjusted Life Years),4723,Yogyakarta,3,Both,22,All ages,294,All causes,102,Alcohol use,3,Rate,2023,218.28621303339003,268.09377235213003,172.7693783222
+2,DALYs (Disability-Adjusted Life Years),4720,Jakarta,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1980.3631482755097,2958.42156037073,932.36874009689
+2,DALYs (Disability-Adjusted Life Years),4714,South Sumatra,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1677.94776461627,2068.7151470138497,1337.33748335359
+2,DALYs (Disability-Adjusted Life Years),4717,Bangka-Belitung Islands,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,1745.1529447355701,2150.0956866490396,1429.17849860768
+2,DALYs (Disability-Adjusted Life Years),4718,Riau Islands,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,118.96703746464999,147.35941114802,93.01377207
+2,DALYs (Disability-Adjusted Life Years),4721,West Java,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,3637.39894258062,4329.08624936224,3002.58889454511
+2,DALYs (Disability-Adjusted Life Years),4719,North Kalimantan,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,1631.8124293668302,2056.83361873161,1255.52152222263
+2,DALYs (Disability-Adjusted Life Years),4717,Bangka-Belitung Islands,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,4401.46778716688,5707.51877868254,3165.48313601614
+2,DALYs (Disability-Adjusted Life Years),4718,Riau Islands,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,273.25888578000996,428.80331170565995,124.35071565421
+2,DALYs (Disability-Adjusted Life Years),4717,Bangka-Belitung Islands,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,241.95900950594998,449.58549373459005,94.91824885861999
+2,DALYs (Disability-Adjusted Life Years),4722,Central Java,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,258.60642135141,381.40431528475,173.40062368114002
+2,DALYs (Disability-Adjusted Life Years),4716,Lampung,3,Both,22,All ages,294,All causes,102,Alcohol use,3,Rate,2023,238.30813644577,295.06054587952,188.70698988482
+2,DALYs (Disability-Adjusted Life Years),4724,East Java,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1532.50894366281,2422.33371443052,734.4793328035801
+2,DALYs (Disability-Adjusted Life Years),4720,Jakarta,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,1410.69186560595,1733.92763002938,1146.3186992752098
+2,DALYs (Disability-Adjusted Life Years),4718,Riau Islands,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,856.36655707134,1186.95163524589,573.74823248023
+2,DALYs (Disability-Adjusted Life Years),4717,Bangka-Belitung Islands,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1658.1111651651,2010.65307261222,1302.89973522518
+2,DALYs (Disability-Adjusted Life Years),4724,East Java,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,160.72761593126998,183.62533396473,139.22950228380998
+2,DALYs (Disability-Adjusted Life Years),4721,West Java,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,534.5842541106599,786.09299967993,306.93770165960996
+2,DALYs (Disability-Adjusted Life Years),4718,Riau Islands,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,522.78099830822,740.37588289257,329.68875905573003
+2,DALYs (Disability-Adjusted Life Years),4721,West Java,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,4689.33967469334,5684.75848835915,3779.7798973222602
+2,DALYs (Disability-Adjusted Life Years),4726,Bali,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1412.2262447287,2172.03095139327,682.28536233018
+2,DALYs (Disability-Adjusted Life Years),4719,North Kalimantan,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,3078.94386177216,4054.77353971046,2060.16781696551
+2,DALYs (Disability-Adjusted Life Years),4712,Riau,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1119.58179885084,1602.05127355059,687.19065720896
+2,DALYs (Disability-Adjusted Life Years),4715,Bengkulu,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,63.18764787918,79.55895611617,47.240965676550005
+2,DALYs (Disability-Adjusted Life Years),4719,North Kalimantan,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,180.54361818245,312.41729678774,95.72520332095
+2,DALYs (Disability-Adjusted Life Years),4715,Bengkulu,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,275.5851743244,524.17475988527,92.91107056293
+2,DALYs (Disability-Adjusted Life Years),4716,Lampung,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,1918.87322782496,2352.23925719335,1538.45522691055
+2,DALYs (Disability-Adjusted Life Years),4720,Jakarta,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,903.1324387116899,1342.54326918221,559.67482272919
+2,DALYs (Disability-Adjusted Life Years),4723,Yogyakarta,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,376.53674913311,602.1969876767599,183.94334322808
+2,DALYs (Disability-Adjusted Life Years),4723,Yogyakarta,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,4413.92153527723,5590.005803594339,3297.7275076016
+2,DALYs (Disability-Adjusted Life Years),4718,Riau Islands,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,916.75194530573,1294.15569663211,560.44742724147
+2,DALYs (Disability-Adjusted Life Years),4725,Banten,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1769.2392972071002,2680.92634763486,827.47835326721
+2,DALYs (Disability-Adjusted Life Years),4721,West Java,3,Both,22,All ages,294,All causes,102,Alcohol use,3,Rate,2023,248.79104091021003,308.97057845602,192.8680301215
+2,DALYs (Disability-Adjusted Life Years),4717,Bangka-Belitung Islands,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,3119.9245135853203,3766.6056631105303,2558.17888576029
+2,DALYs (Disability-Adjusted Life Years),4722,Central Java,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,5034.35253451676,6255.35976502883,3810.13708467919
+2,DALYs (Disability-Adjusted Life Years),4717,Bangka-Belitung Islands,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,2867.63652892347,4646.464437036369,477.05636787873
+2,DALYs (Disability-Adjusted Life Years),4727,West Nusa Tenggara,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1229.98606595016,1872.2596287528902,634.39496880484
+2,DALYs (Disability-Adjusted Life Years),4716,Lampung,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,358.88979345882,561.43607066967,161.54542893582
+2,DALYs (Disability-Adjusted Life Years),4722,Central Java,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,1462.78885545515,1814.6479033591002,1199.65324700688
+2,DALYs (Disability-Adjusted Life Years),4719,North Kalimantan,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,2883.53080368106,3447.72546655497,2343.1245848324197
+2,DALYs (Disability-Adjusted Life Years),4718,Riau Islands,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,73.35167155323,139.79093572484,29.11106270731
+2,DALYs (Disability-Adjusted Life Years),4716,Lampung,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,75.74677905175001,146.8278949548,30.625637509449998
+2,DALYs (Disability-Adjusted Life Years),4725,Banten,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,121.49965671575,179.5499383358,82.10845677425
+2,DALYs (Disability-Adjusted Life Years),4720,Jakarta,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,4277.2634178627995,5292.18166142894,3294.69176969454
+2,DALYs (Disability-Adjusted Life Years),4718,Riau Islands,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,950.1666906405601,1361.22693221581,584.01530810608
+2,DALYs (Disability-Adjusted Life Years),4719,North Kalimantan,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,1781.04880338716,2749.1102493188,670.51947101287
+2,DALYs (Disability-Adjusted Life Years),4721,West Java,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,3188.28839233394,4976.94296353032,503.61248306365
+2,DALYs (Disability-Adjusted Life Years),4715,Bengkulu,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1746.71979249699,2120.7089327624403,1375.63647411698
+2,DALYs (Disability-Adjusted Life Years),4720,Jakarta,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,219.58651797228,318.67702081442,147.19566860216
+2,DALYs (Disability-Adjusted Life Years),4717,Bangka-Belitung Islands,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,2270.29392212122,2774.8219772708,1799.55422838897
+2,DALYs (Disability-Adjusted Life Years),4725,Banten,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,202.07037836871,382.23851785943003,85.80669533247999
+2,DALYs (Disability-Adjusted Life Years),4720,Jakarta,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,2993.59355405761,3601.79160928493,2444.09230955321
+2,DALYs (Disability-Adjusted Life Years),4723,Yogyakarta,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,489.62111116733996,782.68989008142,203.90745182456
+2,DALYs (Disability-Adjusted Life Years),4718,Riau Islands,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,193.22423210967,278.51605787214,134.94251407675
+2,DALYs (Disability-Adjusted Life Years),4723,Yogyakarta,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,2854.03974069093,4452.296442331371,720.30219594017
+2,DALYs (Disability-Adjusted Life Years),4721,West Java,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,418.92340741486,696.94823886021,179.7997875803
+2,DALYs (Disability-Adjusted Life Years),4722,Central Java,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,3158.70078747958,4940.9319254753,878.31523094233
+2,DALYs (Disability-Adjusted Life Years),4716,Lampung,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,192.79828553432,373.91361021817,78.91753091283
+2,DALYs (Disability-Adjusted Life Years),4721,West Java,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,180.97919567688,297.92581723732997,87.21770166619
+2,DALYs (Disability-Adjusted Life Years),4719,North Kalimantan,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,1674.11434923222,2164.7357483474902,1320.68344007271
+2,DALYs (Disability-Adjusted Life Years),4716,Lampung,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,1070.60336655053,1553.8234270112998,680.51980998955
+2,DALYs (Disability-Adjusted Life Years),4727,West Nusa Tenggara,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,1344.06931260976,1924.09155382735,856.59502514098
+2,DALYs (Disability-Adjusted Life Years),4723,Yogyakarta,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,1122.25602283844,1721.44443876221,686.48823096477
+2,DALYs (Disability-Adjusted Life Years),4716,Lampung,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,158.06432157367001,198.64600240789002,126.39345913070001
+2,DALYs (Disability-Adjusted Life Years),4726,Bali,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,887.6449178737801,1284.0629141691,539.94776362504
+2,DALYs (Disability-Adjusted Life Years),4717,Bangka-Belitung Islands,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,82.15439557999001,151.76754799357,34.14751068684
+2,DALYs (Disability-Adjusted Life Years),4722,Central Java,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,99.88575265445,117.09867464066001,85.44455719207001
+2,DALYs (Disability-Adjusted Life Years),4725,Banten,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,1509.91498810558,2073.73654725454,993.6925427137601
+2,DALYs (Disability-Adjusted Life Years),4723,Yogyakarta,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,1605.35749743387,2231.92379258953,1042.89241547917
+2,DALYs (Disability-Adjusted Life Years),4724,East Java,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,1311.24782612957,1893.43749427506,849.71444903311
+2,DALYs (Disability-Adjusted Life Years),4726,Bali,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,1233.87295810924,1796.0838488668098,809.8605275871
+2,DALYs (Disability-Adjusted Life Years),4720,Jakarta,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,146.25911450856,176.15885881414002,118.88579989435999
+2,DALYs (Disability-Adjusted Life Years),4718,Riau Islands,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,182.53956733939998,350.16886555008,74.50978144254
+2,DALYs (Disability-Adjusted Life Years),4720,Jakarta,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,2649.23291808308,4190.70531796468,468.70336857871
+2,DALYs (Disability-Adjusted Life Years),4719,North Kalimantan,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,71.49191507229,142.01919750047,27.602987161930002
+2,DALYs (Disability-Adjusted Life Years),4717,Bangka-Belitung Islands,3,Both,22,All ages,294,All causes,102,Alcohol use,3,Rate,2023,262.25111346174,331.50700076964,204.91952503087998
+2,DALYs (Disability-Adjusted Life Years),4721,West Java,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,78.83824649791,159.36325270394,32.31657888595
+2,DALYs (Disability-Adjusted Life Years),4722,Central Java,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,413.84526319023,634.37504424546,226.11634164977002
+2,DALYs (Disability-Adjusted Life Years),4722,Central Java,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,3173.25099702516,3732.4764304241103,2632.31470696507
+2,DALYs (Disability-Adjusted Life Years),4724,East Java,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,2396.72441905448,3120.62458061393,1783.99400217618
+2,DALYs (Disability-Adjusted Life Years),4726,Bali,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,419.24472531876006,609.43303525335,224.37343999671998
+2,DALYs (Disability-Adjusted Life Years),4719,North Kalimantan,3,Both,22,All ages,294,All causes,102,Alcohol use,3,Rate,2023,228.76091746982,303.05678854631003,168.17448924349
+2,DALYs (Disability-Adjusted Life Years),4721,West Java,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,1817.80579285447,2523.62449602138,1148.97533449784
+2,DALYs (Disability-Adjusted Life Years),4724,East Java,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,625.7887428345899,928.5529493431101,354.44731971286
+2,DALYs (Disability-Adjusted Life Years),4725,Banten,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,1917.8242093497702,2360.9453808284698,1530.43937536301
+2,DALYs (Disability-Adjusted Life Years),4728,East Nusa Tenggara,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,770.7737356379,1173.42868528439,449.00496297628
+2,DALYs (Disability-Adjusted Life Years),4722,Central Java,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,68.93348343183,139.22167560704,27.958813223079996
+2,DALYs (Disability-Adjusted Life Years),4727,West Nusa Tenggara,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,1063.94215831089,1592.6198817882103,655.99608187334
+2,DALYs (Disability-Adjusted Life Years),4725,Banten,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,545.64496534281,777.30045704597,314.13661880558
+2,DALYs (Disability-Adjusted Life Years),4725,Banten,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,2453.49560051765,3093.64953052109,1844.41044762477
+2,DALYs (Disability-Adjusted Life Years),4726,Bali,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,3339.6648314288605,4275.2179552385405,2387.7241858528
+2,DALYs (Disability-Adjusted Life Years),4723,Yogyakarta,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,71.28984926435,142.84158393398002,28.901300079360002
+2,DALYs (Disability-Adjusted Life Years),4720,Jakarta,3,Both,22,All ages,294,All causes,102,Alcohol use,3,Rate,2023,222.11751903265,281.93249786903,172.97151706799
+2,DALYs (Disability-Adjusted Life Years),4723,Yogyakarta,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,1208.0603922959199,1802.7570430852902,742.5686000768301
+2,DALYs (Disability-Adjusted Life Years),4724,East Java,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1857.97990685799,2265.86348875775,1435.39156270878
+2,DALYs (Disability-Adjusted Life Years),4723,Yogyakarta,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,138.4171480523,215.61929489031002,82.20098830312999
+2,DALYs (Disability-Adjusted Life Years),4725,Banten,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,1082.93196161592,1517.0782044515402,713.5864186720199
+2,DALYs (Disability-Adjusted Life Years),4719,North Kalimantan,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,203.34077918436,384.7628013261,83.50785612819
+2,DALYs (Disability-Adjusted Life Years),4723,Yogyakarta,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,995.28421737805,1286.62774036876,796.2182766490799
+2,DALYs (Disability-Adjusted Life Years),4716,Lampung,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1279.44098312511,1772.48019755912,804.3889637091901
+2,DALYs (Disability-Adjusted Life Years),4717,Bangka-Belitung Islands,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,180.9478746632,223.28320708433998,140.00264044837
+2,DALYs (Disability-Adjusted Life Years),4718,Riau Islands,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,126.89487904223,151.57877813319,94.51460301435
+2,DALYs (Disability-Adjusted Life Years),4726,Bali,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,1279.86232240926,1553.7217418761002,1052.28688923655
+2,DALYs (Disability-Adjusted Life Years),4721,West Java,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,203.64478119369,387.72054679074,84.84294666957
+2,DALYs (Disability-Adjusted Life Years),4724,East Java,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,5443.3947025059,6619.81987543767,4200.09804300657
+2,DALYs (Disability-Adjusted Life Years),4727,West Nusa Tenggara,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,536.65330584861,814.6612143920601,321.036874414
+2,DALYs (Disability-Adjusted Life Years),4722,Central Java,3,Both,22,All ages,294,All causes,102,Alcohol use,3,Rate,2023,253.241908463,317.57973737981,195.82869370026998
+2,DALYs (Disability-Adjusted Life Years),4719,North Kalimantan,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,156.05705783719,205.28815607575999,119.09697735515
+2,DALYs (Disability-Adjusted Life Years),4721,West Java,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,1864.59900068662,2308.37420026872,1465.7147356375401
+2,DALYs (Disability-Adjusted Life Years),4727,West Nusa Tenggara,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,245.06437433509998,340.37295519595,168.44343340538
+2,DALYs (Disability-Adjusted Life Years),4724,East Java,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,1845.7514359305999,2258.1762713933604,1537.4402326663599
+2,DALYs (Disability-Adjusted Life Years),4720,Jakarta,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1500.14693958015,1844.92302362276,1105.67598230041
+2,DALYs (Disability-Adjusted Life Years),4726,Bali,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,2455.5445486807303,3796.55494803344,661.03283392537
+2,DALYs (Disability-Adjusted Life Years),4717,Bangka-Belitung Islands,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,385.64167604473,633.4541420300101,163.44699051889
+2,DALYs (Disability-Adjusted Life Years),4727,West Nusa Tenggara,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,2395.26862459291,2907.5565860275597,1963.0289554096
+2,DALYs (Disability-Adjusted Life Years),4722,Central Java,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1756.2303253918801,2164.71800511464,1425.9708526844
+2,DALYs (Disability-Adjusted Life Years),4719,North Kalimantan,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,314.07698706492,487.06051244950004,143.46222744416
+2,DALYs (Disability-Adjusted Life Years),4728,East Nusa Tenggara,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,353.60372762517,568.27869412912,153.99045555738
+2,DALYs (Disability-Adjusted Life Years),4720,Jakarta,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,445.24990615231,714.86663533044,194.59906667744002
+2,DALYs (Disability-Adjusted Life Years),4724,East Java,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,3567.77391855473,5611.65036326946,924.08994971432
+2,DALYs (Disability-Adjusted Life Years),4723,Yogyakarta,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,2754.45009687085,3208.6481185798502,2265.10992454185
+2,DALYs (Disability-Adjusted Life Years),4725,Banten,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,4111.20567455489,5100.89234473702,3187.3502043021704
+2,DALYs (Disability-Adjusted Life Years),4726,Bali,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,2215.05691553409,2656.08498922612,1780.7734262640402
+2,DALYs (Disability-Adjusted Life Years),4718,Riau Islands,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1113.59304022884,1368.42875694189,874.24391591792
+2,DALYs (Disability-Adjusted Life Years),4722,Central Java,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,451.94801266499996,735.42828833049,198.33616493176
+2,DALYs (Disability-Adjusted Life Years),4728,East Nusa Tenggara,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,3001.25777696267,4440.5437318861605,813.583224543
+2,DALYs (Disability-Adjusted Life Years),4727,West Nusa Tenggara,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,203.1647489363,388.85365049666,85.11383963507
+2,DALYs (Disability-Adjusted Life Years),4727,West Nusa Tenggara,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,2045.72853428988,2762.70738092277,1466.65047159203
+2,DALYs (Disability-Adjusted Life Years),4724,East Java,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,211.74010907664,370.5197219027,83.0652781283
+2,DALYs (Disability-Adjusted Life Years),4724,East Java,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,4044.9044491504,4898.46270100068,3268.8429063422705
+2,DALYs (Disability-Adjusted Life Years),4725,Banten,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,140.74503487937,177.4586915337,114.23919973704
+2,DALYs (Disability-Adjusted Life Years),4729,West Kalimantan,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1511.4779051576,2315.62228758316,721.09630067505
+2,DALYs (Disability-Adjusted Life Years),4725,Banten,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,2594.57547199603,3204.29049178379,2136.37586873054
+2,DALYs (Disability-Adjusted Life Years),4727,West Nusa Tenggara,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,3826.8819803391098,4451.60728891506,3179.07701816653
+2,DALYs (Disability-Adjusted Life Years),4728,East Nusa Tenggara,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,230.30061614183,439.62054570049,95.09320111433
+2,DALYs (Disability-Adjusted Life Years),4723,Yogyakarta,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,2344.26740670135,2892.5204176863904,1865.40794043928
+2,DALYs (Disability-Adjusted Life Years),4723,Yogyakarta,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,187.97764866513,376.83218579903,78.31511937363
+2,DALYs (Disability-Adjusted Life Years),4726,Bali,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,85.23061067179,151.64444383759002,37.89621822191
+2,DALYs (Disability-Adjusted Life Years),4719,North Kalimantan,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,617.05494510184,958.42271011024,362.76333947686
+2,DALYs (Disability-Adjusted Life Years),4725,Banten,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,3092.32503532987,4676.310784101291,536.49338898163
+2,DALYs (Disability-Adjusted Life Years),4728,East Nusa Tenggara,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,1026.70276600259,1494.7603857547801,631.9147088485701
+2,DALYs (Disability-Adjusted Life Years),4731,South Kalimantan,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1752.8541864337801,2564.47566178743,851.1719578112301
+2,DALYs (Disability-Adjusted Life Years),4721,West Java,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,162.91362287519001,200.80228171603,126.66581299563
+2,DALYs (Disability-Adjusted Life Years),4724,East Java,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,73.47554432458,144.79064787283,29.22837134781
+2,DALYs (Disability-Adjusted Life Years),4730,Central Kalimantan,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,206.66952708916,394.2373000657,86.71069974817
+2,DALYs (Disability-Adjusted Life Years),4717,Bangka-Belitung Islands,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1009.0917127393001,1463.10655385565,621.79437363334
+2,DALYs (Disability-Adjusted Life Years),4730,Central Kalimantan,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,1903.1524629134499,2487.09933784833,1433.22835268914
+2,DALYs (Disability-Adjusted Life Years),4730,Central Kalimantan,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1591.75912894482,2512.01575754272,764.88688004413
+2,DALYs (Disability-Adjusted Life Years),4728,East Nusa Tenggara,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1056.5256947406401,1562.82793150258,528.88359574799
+2,DALYs (Disability-Adjusted Life Years),4731,South Kalimantan,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,2633.43721260131,3503.3846520922702,1931.0386531966099
+2,DALYs (Disability-Adjusted Life Years),4726,Bali,3,Both,22,All ages,294,All causes,102,Alcohol use,3,Rate,2023,245.52702964511997,307.46870059476,193.62121286341
+2,DALYs (Disability-Adjusted Life Years),4732,East Kalimantan,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,2035.0168470219,3152.3186340655698,972.49979233235
+2,DALYs (Disability-Adjusted Life Years),4731,South Kalimantan,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,1315.38290088807,1895.6877263912702,788.88730800817
+2,DALYs (Disability-Adjusted Life Years),4729,West Kalimantan,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,82.45775083373,96.88434483,66.13233703278
+2,DALYs (Disability-Adjusted Life Years),4730,Central Kalimantan,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,1392.36726480229,1956.87931559097,899.0588955750001
+2,DALYs (Disability-Adjusted Life Years),4730,Central Kalimantan,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,972.2535995627301,1259.0759847137501,656.45218229231
+2,DALYs (Disability-Adjusted Life Years),4716,Lampung,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,239.78577321944,333.37884234472,166.51360208619002
+2,DALYs (Disability-Adjusted Life Years),4727,West Nusa Tenggara,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,4454.14599245471,5583.78536049565,3380.03472777873
+2,DALYs (Disability-Adjusted Life Years),4731,South Kalimantan,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,595.00724079571,874.9031954326899,344.7077722097
+2,DALYs (Disability-Adjusted Life Years),4730,Central Kalimantan,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,555.2552787227,804.34058017769,341.23061477499
+2,DALYs (Disability-Adjusted Life Years),4724,East Java,3,Both,22,All ages,294,All causes,102,Alcohol use,3,Rate,2023,350.47768428669997,454.04725967059,261.70703664693
+2,DALYs (Disability-Adjusted Life Years),4729,West Kalimantan,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,1042.98817167986,1451.57206890118,661.91938799227
+2,DALYs (Disability-Adjusted Life Years),4725,Banten,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,3331.86688640355,3937.9859272510303,2734.85438373642
+2,DALYs (Disability-Adjusted Life Years),4727,West Nusa Tenggara,3,Both,22,All ages,294,All causes,102,Alcohol use,3,Rate,2023,305.83884327645,395.10920365686,239.23115119837001
+2,DALYs (Disability-Adjusted Life Years),4725,Banten,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,83.27489585101,156.54632266487,34.33861121156
+2,DALYs (Disability-Adjusted Life Years),4728,East Nusa Tenggara,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,141.91688082078,241.67878755860002,70.30956358254
+2,DALYs (Disability-Adjusted Life Years),4729,West Kalimantan,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,578.88338153523,880.4005590520801,339.06987618233
+2,DALYs (Disability-Adjusted Life Years),4732,East Kalimantan,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,815.2556235174699,1226.14895907242,470.04893597042997
+2,DALYs (Disability-Adjusted Life Years),4721,West Java,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1418.69423113417,1902.06231687195,956.4895639667601
+2,DALYs (Disability-Adjusted Life Years),4724,East Java,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,2488.8216069788,3027.28020207149,2004.3268012926899
+2,DALYs (Disability-Adjusted Life Years),4732,East Kalimantan,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,643.7881546253101,977.26304257531,397.32938953464
+2,DALYs (Disability-Adjusted Life Years),4719,North Kalimantan,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1501.95036745285,2093.55912056319,946.9474517628199
+2,DALYs (Disability-Adjusted Life Years),4726,Bali,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,197.36149944818,392.11199925418003,80.91885093597999
+2,DALYs (Disability-Adjusted Life Years),4729,West Kalimantan,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,2064.2666487755,2698.1637157559803,1546.06980160936
+2,DALYs (Disability-Adjusted Life Years),4722,Central Java,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,111.97406991772999,168.46060318729002,69.94710843212
+2,DALYs (Disability-Adjusted Life Years),4725,Banten,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1202.93430984508,1704.5428104509201,735.52578998536
+2,DALYs (Disability-Adjusted Life Years),4726,Bali,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,157.74371957504,268.97402220582,75.19872179079
+2,DALYs (Disability-Adjusted Life Years),4726,Bali,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,416.26250710635003,665.16607099999,176.84161333467
+2,DALYs (Disability-Adjusted Life Years),4723,Yogyakarta,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,216.92637523485,267.54701124973,174.060902983
+2,DALYs (Disability-Adjusted Life Years),4730,Central Kalimantan,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,1767.5514731670698,2161.91871763327,1453.2300109999599
+2,DALYs (Disability-Adjusted Life Years),4727,West Nusa Tenggara,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,62.98879359997,76.44467670536,53.847602797760004
+2,DALYs (Disability-Adjusted Life Years),4728,East Nusa Tenggara,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,1725.7235123861,2175.39574091524,1335.66542202317
+2,DALYs (Disability-Adjusted Life Years),4730,Central Kalimantan,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,3549.76049270199,4658.55093562721,2493.79096039612
+2,DALYs (Disability-Adjusted Life Years),4727,West Nusa Tenggara,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,3196.3889282640303,4770.79759621231,834.89451537847
+2,DALYs (Disability-Adjusted Life Years),4728,East Nusa Tenggara,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,1008.20524461235,1469.5437307411,597.0540664455999
+2,DALYs (Disability-Adjusted Life Years),4731,South Kalimantan,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,6431.8810476214,7805.986906182829,4798.1777427362
+2,DALYs (Disability-Adjusted Life Years),4728,East Nusa Tenggara,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,3545.856537597,4232.361357859741,2776.25764826295
+2,DALYs (Disability-Adjusted Life Years),4727,West Nusa Tenggara,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,177.60672947835,314.00157000172,84.91464953721
+2,DALYs (Disability-Adjusted Life Years),4725,Banten,3,Both,22,All ages,294,All causes,102,Alcohol use,3,Rate,2023,245.07278631113002,313.12933055356,193.03883006554
+2,DALYs (Disability-Adjusted Life Years),4733,North Sulawesi,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,348.83941468197,547.78599434639,191.66899458778
+2,DALYs (Disability-Adjusted Life Years),4731,South Kalimantan,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,2553.11609926799,3011.52605233506,2108.84562895408
+2,DALYs (Disability-Adjusted Life Years),4733,North Sulawesi,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,455.94199958092,751.95160062968,211.51982302592998
+2,DALYs (Disability-Adjusted Life Years),4734,Central Sulawesi,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1814.60724894635,2749.09583773167,867.27263720213
+2,DALYs (Disability-Adjusted Life Years),4730,Central Kalimantan,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,2770.83469608293,4251.61107494028,488.15732316243
+2,DALYs (Disability-Adjusted Life Years),4733,North Sulawesi,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,289.66689975766997,513.2855508909701,110.29078064239
+2,DALYs (Disability-Adjusted Life Years),4733,North Sulawesi,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,2515.48829840566,3067.43817007789,1992.63186505592
+2,DALYs (Disability-Adjusted Life Years),4732,East Kalimantan,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,1452.1450073998099,1804.75086219705,1186.3100078635
+2,DALYs (Disability-Adjusted Life Years),4733,North Sulawesi,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,290.19075049167003,359.8968184981,221.34329207113
+2,DALYs (Disability-Adjusted Life Years),4724,East Java,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,198.22915324861998,390.52136725863,81.09020068838001
+2,DALYs (Disability-Adjusted Life Years),4729,West Kalimantan,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,2205.1024823144803,2671.80676655436,1832.04718513157
+2,DALYs (Disability-Adjusted Life Years),4724,East Java,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,493.69445896019994,777.61900742455,209.89117872094
+2,DALYs (Disability-Adjusted Life Years),4733,North Sulawesi,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1086.4276951469199,1579.7273771926903,624.26371206895
+2,DALYs (Disability-Adjusted Life Years),4733,North Sulawesi,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,208.14752079901,280.19797303273,143.64612386390002
+2,DALYs (Disability-Adjusted Life Years),4733,North Sulawesi,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,43.74474985438,52.23517461096,36.996095872190004
+2,DALYs (Disability-Adjusted Life Years),4733,North Sulawesi,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1794.12681147411,2166.33330762727,1378.80609135604
+2,DALYs (Disability-Adjusted Life Years),4729,West Kalimantan,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,4202.76992899154,5406.36179053837,2812.61305347963
+2,DALYs (Disability-Adjusted Life Years),4727,West Nusa Tenggara,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,367.12282292791,606.14412705247,163.02731691736
+2,DALYs (Disability-Adjusted Life Years),4735,South Sulawesi,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,722.31438138082,1041.6469564849601,413.08359529563
+2,DALYs (Disability-Adjusted Life Years),4734,Central Sulawesi,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,693.04519925535,1000.4006138661399,407.76450221698
+2,DALYs (Disability-Adjusted Life Years),4730,Central Kalimantan,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,3240.18838067397,3846.65418944036,2647.87385396826
+2,DALYs (Disability-Adjusted Life Years),4731,South Kalimantan,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,4120.76487886344,6472.7899384224,799.7067460329
+2,DALYs (Disability-Adjusted Life Years),4734,Central Sulawesi,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,1104.74023698177,1549.48602986454,728.18796295703
+2,DALYs (Disability-Adjusted Life Years),4733,North Sulawesi,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1955.3339121071701,3007.3854271964797,914.59353987055
+2,DALYs (Disability-Adjusted Life Years),4730,Central Kalimantan,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,251.10618686892002,515.3614577258601,91.6262054299
+2,DALYs (Disability-Adjusted Life Years),4726,Bali,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,1995.839071799,2563.33624525296,1592.6501619160201
+2,DALYs (Disability-Adjusted Life Years),4729,West Kalimantan,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1578.8330673658102,1926.99899346859,1259.87056577921
+2,DALYs (Disability-Adjusted Life Years),4724,East Java,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,186.93384540014,237.61135551762,145.78378685318
+2,DALYs (Disability-Adjusted Life Years),4730,Central Kalimantan,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,77.76900103803,148.67711181263,32.47221477745
+2,DALYs (Disability-Adjusted Life Years),4735,South Sulawesi,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,1303.31716048433,1894.59250578543,830.23239172629
+2,DALYs (Disability-Adjusted Life Years),4728,East Nusa Tenggara,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,199.49964183183,401.82359971926,82.89172060395
+2,DALYs (Disability-Adjusted Life Years),4736,Southeast Sulawesi,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1376.48451290042,2110.94572725551,682.48226899738
+2,DALYs (Disability-Adjusted Life Years),4727,West Nusa Tenggara,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,82.64914846245,163.44761713134,27.87544104265
+2,DALYs (Disability-Adjusted Life Years),4716,Lampung,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,98.36062558795,113.99120280273,84.95794367367
+2,DALYs (Disability-Adjusted Life Years),4734,Central Sulawesi,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,2623.68794974091,3199.13824434132,2169.80415319486
+2,DALYs (Disability-Adjusted Life Years),4731,South Kalimantan,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,3960.5840541536404,4716.947303691621,3183.2615279730803
+2,DALYs (Disability-Adjusted Life Years),4722,Central Java,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,2234.4462025940998,2724.59813153633,1788.14279398535
+2,DALYs (Disability-Adjusted Life Years),4721,West Java,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,266.33785446994,381.33458720698,185.61244298626
+2,DALYs (Disability-Adjusted Life Years),4719,North Kalimantan,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,329.42481415378,482.96218001807006,228.85502360927
+2,DALYs (Disability-Adjusted Life Years),4728,East Nusa Tenggara,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,186.04128401357,229.64873060636,147.11668111003002
+2,DALYs (Disability-Adjusted Life Years),4732,East Kalimantan,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,238.97063233451,343.79139947411,165.90086402948
+2,DALYs (Disability-Adjusted Life Years),4727,West Nusa Tenggara,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1670.95857682651,2044.09957282485,1331.06297027042
+2,DALYs (Disability-Adjusted Life Years),4729,West Kalimantan,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,3035.55242214713,4709.2068340689,660.14881105477
+2,DALYs (Disability-Adjusted Life Years),4729,West Kalimantan,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,3256.4490598342895,3855.71809746876,2718.08932359754
+2,DALYs (Disability-Adjusted Life Years),4736,Southeast Sulawesi,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,1024.83602117283,1482.98789564702,655.81527615538
+2,DALYs (Disability-Adjusted Life Years),4732,East Kalimantan,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,3057.03384727284,3661.54043450979,2463.5572431785004
+2,DALYs (Disability-Adjusted Life Years),4730,Central Kalimantan,3,Both,22,All ages,294,All causes,102,Alcohol use,3,Rate,2023,260.5710414578,332.92568415944004,200.56327634984999
+2,DALYs (Disability-Adjusted Life Years),4726,Bali,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,1005.75851929542,1470.27088361448,627.5181757847901
+2,DALYs (Disability-Adjusted Life Years),4735,South Sulawesi,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1353.34773444717,2070.1387256183802,690.79661127292
+2,DALYs (Disability-Adjusted Life Years),4734,Central Sulawesi,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,71.39657767706,85.4374399915,56.772070552950005
+2,DALYs (Disability-Adjusted Life Years),4728,East Nusa Tenggara,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,3880.68043680314,4826.93713675838,2941.4899013108097
+2,DALYs (Disability-Adjusted Life Years),4734,Central Sulawesi,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,2541.29189284228,3318.9294603732897,1854.63798377234
+2,DALYs (Disability-Adjusted Life Years),4728,East Nusa Tenggara,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,3327.8760867854003,4105.00863967773,2788.02445823563
+2,DALYs (Disability-Adjusted Life Years),4723,Yogyakarta,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,949.17745069532,1392.6754098560998,552.42086273014
+2,DALYs (Disability-Adjusted Life Years),4733,North Sulawesi,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,81.41083100431,149.71570583855,37.213155217579995
+2,DALYs (Disability-Adjusted Life Years),4732,East Kalimantan,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,439.27011454737,657.8908834766,236.91562487155
+2,DALYs (Disability-Adjusted Life Years),4725,Banten,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,280.23801405997,399.4347549918,197.61209138895998
+2,DALYs (Disability-Adjusted Life Years),4735,South Sulawesi,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,207.3513115001,411.47055135465,86.15272746121
+2,DALYs (Disability-Adjusted Life Years),4727,West Nusa Tenggara,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,1907.19588590419,2352.63180666342,1514.5433260853601
+2,DALYs (Disability-Adjusted Life Years),4732,East Kalimantan,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,1166.5747014599701,1600.61984815074,822.76752358318
+2,DALYs (Disability-Adjusted Life Years),4725,Banten,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,360.57442192167997,609.76281284663,150.29194333627
+2,DALYs (Disability-Adjusted Life Years),4731,South Kalimantan,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,86.21690426378,161.15223913810001,33.470950420209995
+2,DALYs (Disability-Adjusted Life Years),4734,Central Sulawesi,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,3805.2850049561403,4517.9376615398805,3086.59165705018
+2,DALYs (Disability-Adjusted Life Years),4724,East Java,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,1609.4472719007501,2306.4462418548997,1004.5082243250399
+2,DALYs (Disability-Adjusted Life Years),4738,West Sulawesi,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,85.57394222233,158.69995526908,34.84506559285
+2,DALYs (Disability-Adjusted Life Years),4733,North Sulawesi,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,1045.2385603636399,1551.85649001603,637.90666197693
+2,DALYs (Disability-Adjusted Life Years),4735,South Sulawesi,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,1047.28844005522,1465.07033550878,704.97502849362
+2,DALYs (Disability-Adjusted Life Years),4732,East Kalimantan,3,Both,22,All ages,294,All causes,102,Alcohol use,3,Rate,2023,242.76647583597997,306.51543135212,188.90585077296
+2,DALYs (Disability-Adjusted Life Years),4731,South Kalimantan,3,Both,22,All ages,294,All causes,102,Alcohol use,3,Rate,2023,355.46615588649,447.3218055589,273.04440164153
+2,DALYs (Disability-Adjusted Life Years),4741,West Papua,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1572.9908634701799,2323.4436964863903,737.81156820766
+2,DALYs (Disability-Adjusted Life Years),4733,North Sulawesi,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,1546.44761594019,2156.9772552785403,1060.9281378319
+2,DALYs (Disability-Adjusted Life Years),4730,Central Kalimantan,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,1752.95366410541,2180.64265664203,1366.75575633426
+2,DALYs (Disability-Adjusted Life Years),4737,Gorontalo,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1569.28015260898,2401.25827165864,747.75253125452
+2,DALYs (Disability-Adjusted Life Years),4729,West Kalimantan,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,81.23088996518,152.68628176335,31.65309084013
+2,DALYs (Disability-Adjusted Life Years),4721,West Java,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,115.19559085773001,131.15476900067,96.70250573043
+2,DALYs (Disability-Adjusted Life Years),4739,Maluku,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,578.90956483632,827.29369239522,386.03847583388
+2,DALYs (Disability-Adjusted Life Years),4716,Lampung,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1377.5448341734,1716.22458658876,1081.3184066144402
+2,DALYs (Disability-Adjusted Life Years),4732,East Kalimantan,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,123.23630767511,149.83645288123,99.39475346207
+2,DALYs (Disability-Adjusted Life Years),4726,Bali,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,198.56458523915998,241.24299942403002,157.25585626187
+2,DALYs (Disability-Adjusted Life Years),4731,South Kalimantan,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,300.06127889205,575.43787067774,101.97339268873
+2,DALYs (Disability-Adjusted Life Years),4736,Southeast Sulawesi,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,4022.34029739472,5136.496428596351,2901.06540977059
+2,DALYs (Disability-Adjusted Life Years),4729,West Kalimantan,3,Both,22,All ages,294,All causes,102,Alcohol use,3,Rate,2023,258.20193357951996,316.75813570187,203.6437890952
+2,DALYs (Disability-Adjusted Life Years),4739,Maluku,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1591.94055960785,2366.3116795934197,772.74650848132
+2,DALYs (Disability-Adjusted Life Years),4734,Central Sulawesi,3,Both,22,All ages,294,All causes,102,Alcohol use,3,Rate,2023,281.03939689041005,355.24910319036,222.58292082464
+2,DALYs (Disability-Adjusted Life Years),4719,North Kalimantan,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,93.63039371183001,122.96528979725001,75.43299984193
+2,DALYs (Disability-Adjusted Life Years),4722,Central Java,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,164.99787909751,213.4099095266,127.39613508192
+2,DALYs (Disability-Adjusted Life Years),4740,North Maluku,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1981.62781942328,2817.4495190995503,1039.4271545629601
+2,DALYs (Disability-Adjusted Life Years),4733,North Sulawesi,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,1318.56435175485,1909.1584582386,810.1059210392799
+2,DALYs (Disability-Adjusted Life Years),4735,South Sulawesi,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,1840.95885463441,2462.16032985033,1332.7170624393
+2,DALYs (Disability-Adjusted Life Years),4742,Papua,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1757.19971631326,2626.69488651169,851.45098469834
+2,DALYs (Disability-Adjusted Life Years),4738,West Sulawesi,3,Both,22,All ages,294,All causes,108,High body-mass index,3,Rate,2023,1507.65586913738,2279.49096511199,694.90767269895
+2,DALYs (Disability-Adjusted Life Years),4730,Central Kalimantan,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,349.28519902917003,581.05050784049,150.24664202901002
+2,DALYs (Disability-Adjusted Life Years),4728,East Nusa Tenggara,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,3221.36242850787,3782.0281966884,2606.77941341313
+2,DALYs (Disability-Adjusted Life Years),4735,South Sulawesi,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,266.90110834741,500.87716374719,89.13278893854
+2,DALYs (Disability-Adjusted Life Years),4728,East Nusa Tenggara,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1817.21914369909,2399.76580118726,1285.69993395804
+2,DALYs (Disability-Adjusted Life Years),4732,East Kalimantan,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,4364.5321183681,5596.17537552869,3203.91219379448
+2,DALYs (Disability-Adjusted Life Years),4737,Gorontalo,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,2070.69935219107,2697.4103604348,1553.43889892981
+2,DALYs (Disability-Adjusted Life Years),4727,West Nusa Tenggara,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,200.59594515116,246.54339964733998,161.62228865827
+2,DALYs (Disability-Adjusted Life Years),4725,Banten,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,128.47256989830998,148.11605951161002,107.80237030880998
+2,DALYs (Disability-Adjusted Life Years),4733,North Sulawesi,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,1336.7022506168598,1681.30220879157,1113.1678069489399
+2,DALYs (Disability-Adjusted Life Years),4735,South Sulawesi,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,2549.05516380051,3068.43762786241,2171.99431979461
+2,DALYs (Disability-Adjusted Life Years),4734,Central Sulawesi,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,382.6846427966,619.87939546035,168.02662078917
+2,DALYs (Disability-Adjusted Life Years),4736,Southeast Sulawesi,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,2368.51675779158,3184.9634241100002,1737.31120578214
+2,DALYs (Disability-Adjusted Life Years),4736,Southeast Sulawesi,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,2978.86204747755,4503.783369670649,538.30626792662
+2,DALYs (Disability-Adjusted Life Years),4736,Southeast Sulawesi,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,813.31919879124,1180.30013498735,471.469460457
+2,DALYs (Disability-Adjusted Life Years),4732,East Kalimantan,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,398.84604964361,618.22446010518,168.33090925946
+2,DALYs (Disability-Adjusted Life Years),4733,North Sulawesi,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,4752.94898938627,6115.60074875019,3445.1844551218696
+2,DALYs (Disability-Adjusted Life Years),4732,East Kalimantan,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1630.07445350947,1960.49013496667,1284.14492676488
+2,DALYs (Disability-Adjusted Life Years),4721,West Java,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1594.91349795178,1941.7617767980298,1247.05343783826
+2,DALYs (Disability-Adjusted Life Years),4738,West Sulawesi,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,203.38837346089,388.31490216528,86.00270368133
+2,DALYs (Disability-Adjusted Life Years),4734,Central Sulawesi,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,4424.6127401448,5638.253465704321,3065.3170052361
+2,DALYs (Disability-Adjusted Life Years),4737,Gorontalo,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,924.57684164043,1629.25790152433,497.30926300296
+2,DALYs (Disability-Adjusted Life Years),4738,West Sulawesi,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,899.8181040302601,1336.73464531589,493.24915318885996
+2,DALYs (Disability-Adjusted Life Years),4724,East Java,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1273.33509730914,1784.17089818426,859.43220953606
+2,DALYs (Disability-Adjusted Life Years),4723,Yogyakarta,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,197.43253859016,287.1292568051,138.69361881479
+2,DALYs (Disability-Adjusted Life Years),4739,Maluku,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,798.7679160491499,1238.1434080057202,441.68373582681
+2,DALYs (Disability-Adjusted Life Years),4742,Papua,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1234.62227578296,1743.06345784212,794.46110113466
+2,DALYs (Disability-Adjusted Life Years),4735,South Sulawesi,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,3519.98431957634,4250.36652819568,2945.74307846126
+2,DALYs (Disability-Adjusted Life Years),4737,Gorontalo,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,787.49985843373,1145.4276431619398,470.46807628726003
+2,DALYs (Disability-Adjusted Life Years),4729,West Kalimantan,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,188.00083435239,337.81725022285,90.09650759988
+2,DALYs (Disability-Adjusted Life Years),4731,South Kalimantan,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,463.84357715803003,730.71289452336,202.62130275336003
+2,DALYs (Disability-Adjusted Life Years),4729,West Kalimantan,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,361.53782499036,583.57529014302,152.90966002636
+2,DALYs (Disability-Adjusted Life Years),4736,Southeast Sulawesi,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,3268.57691680863,4073.3394801362697,2722.71470826625
+2,DALYs (Disability-Adjusted Life Years),4733,North Sulawesi,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,198.75951924764,391.67441753592,83.22598220709
+2,DALYs (Disability-Adjusted Life Years),4739,Maluku,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,2590.24639646569,3342.8748247376398,1976.46123524894
+2,DALYs (Disability-Adjusted Life Years),4734,Central Sulawesi,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1761.41287528714,2160.28559639784,1343.50396749593
+2,DALYs (Disability-Adjusted Life Years),4737,Gorontalo,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1592.2736381173902,2088.00627886965,1097.40977845465
+2,DALYs (Disability-Adjusted Life Years),4730,Central Kalimantan,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,143.84634979614,182.50227406831002,114.09093345483998
+2,DALYs (Disability-Adjusted Life Years),4728,East Nusa Tenggara,3,Both,22,All ages,294,All causes,102,Alcohol use,3,Rate,2023,292.55621184836997,369.95181244114997,232.12403371032
+2,DALYs (Disability-Adjusted Life Years),4732,East Kalimantan,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,2462.72520634527,3993.94630890776,581.0049316437099
+2,DALYs (Disability-Adjusted Life Years),4734,Central Sulawesi,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,1504.9622327714699,2098.85629410787,949.8959236402101
+2,DALYs (Disability-Adjusted Life Years),4733,North Sulawesi,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,3058.06066314198,4727.90916646004,839.4976471723401
+2,DALYs (Disability-Adjusted Life Years),4731,South Kalimantan,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,205.37072724653,394.39364077887996,86.36145571893
+2,DALYs (Disability-Adjusted Life Years),4729,West Kalimantan,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,199.66779999179,385.70940479266,82.36715547806
+2,DALYs (Disability-Adjusted Life Years),4740,North Maluku,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,2767.55712835914,3514.73707146185,2148.27786265843
+2,DALYs (Disability-Adjusted Life Years),4731,South Kalimantan,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,2276.99139200706,2786.58643747219,1798.1611577876
+2,DALYs (Disability-Adjusted Life Years),4741,West Papua,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,2674.06926659046,3114.9640842486897,2174.30951253863
+2,DALYs (Disability-Adjusted Life Years),4733,North Sulawesi,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,3475.3956254291597,4167.41647810814,2860.58600123247
+2,DALYs (Disability-Adjusted Life Years),4740,North Maluku,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,1169.07362025353,1626.4184860504902,820.0226697019799
+2,DALYs (Disability-Adjusted Life Years),4734,Central Sulawesi,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,3251.42259281295,5035.94220943646,625.92289910307
+2,DALYs (Disability-Adjusted Life Years),4735,South Sulawesi,3,Both,22,All ages,294,All causes,102,Alcohol use,3,Rate,2023,302.53143357356004,376.12706550576,232.35129865213003
+2,DALYs (Disability-Adjusted Life Years),4742,Papua,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,2262.97580103479,3317.2268017414603,1555.87570753336
+2,DALYs (Disability-Adjusted Life Years),4738,West Sulawesi,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,2225.84847272126,2811.16192138862,1770.27992719052
+2,DALYs (Disability-Adjusted Life Years),4728,East Nusa Tenggara,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,330.34350259375,463.10189843892,233.10655434404998
+2,DALYs (Disability-Adjusted Life Years),4738,West Sulawesi,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,977.53687629248,1399.23874823048,625.34705496378
+2,DALYs (Disability-Adjusted Life Years),4738,West Sulawesi,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,1230.21043925504,1749.24270261369,783.1861291894201
+2,DALYs (Disability-Adjusted Life Years),4740,North Maluku,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,1426.3545322648501,1977.12574029175,936.81595558216
+2,DALYs (Disability-Adjusted Life Years),4740,North Maluku,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,610.3277848536201,985.94651535455,321.19749150283
+2,DALYs (Disability-Adjusted Life Years),4722,Central Java,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1238.59459258836,1712.01736109518,803.79441012227
+2,DALYs (Disability-Adjusted Life Years),4726,Bali,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1144.5436288482902,1611.5035388819101,735.43046774685
+2,DALYs (Disability-Adjusted Life Years),4732,East Kalimantan,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,1327.566844893,1969.85928432727,833.0988961188701
+2,DALYs (Disability-Adjusted Life Years),4736,Southeast Sulawesi,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,90.58018139639,168.91002414444,35.48003039788
+2,DALYs (Disability-Adjusted Life Years),4737,Gorontalo,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,4252.02160389236,5393.12601702125,3036.64301400788
+2,DALYs (Disability-Adjusted Life Years),4725,Banten,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1543.74025348034,1875.02459403752,1202.6792355556202
+2,DALYs (Disability-Adjusted Life Years),4727,West Nusa Tenggara,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1427.70689624581,2039.21815807228,864.8021169384099
+2,DALYs (Disability-Adjusted Life Years),4740,North Maluku,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,215.19922667215002,421.78012256145,90.20526500327
+2,DALYs (Disability-Adjusted Life Years),4739,Maluku,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,905.91779997272,1503.94215582004,474.13652013391
+2,DALYs (Disability-Adjusted Life Years),4735,South Sulawesi,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,1995.70591241084,2506.6408767717,1593.3889887692499
+2,DALYs (Disability-Adjusted Life Years),4735,South Sulawesi,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,392.95689355965,624.1746626732901,168.37617506678
+2,DALYs (Disability-Adjusted Life Years),4735,South Sulawesi,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,4230.38990560616,5221.51255290453,3238.0291999182796
+2,DALYs (Disability-Adjusted Life Years),4741,West Papua,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,429.95196794854,669.07716984104,233.06509049203999
+2,DALYs (Disability-Adjusted Life Years),4741,West Papua,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,3140.58713578222,3979.50682906517,2244.09367477808
+2,DALYs (Disability-Adjusted Life Years),4723,Yogyakarta,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,49.10416969973001,62.89638141484,37.76005229296
+2,DALYs (Disability-Adjusted Life Years),4736,Southeast Sulawesi,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,3447.16936378346,4089.26195457228,2864.71501917799
+2,DALYs (Disability-Adjusted Life Years),4729,West Kalimantan,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,1401.96367078257,1992.2476646311302,893.91313094799
+2,DALYs (Disability-Adjusted Life Years),4733,North Sulawesi,3,Both,22,All ages,294,All causes,102,Alcohol use,3,Rate,2023,269.1920042503,347.33089452036,208.82374923985998
+2,DALYs (Disability-Adjusted Life Years),4732,East Kalimantan,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,86.51581337613999,159.70743981885,36.1274970615
+2,DALYs (Disability-Adjusted Life Years),4731,South Kalimantan,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,1947.7681253433702,2814.7259534220902,1255.35346849396
+2,DALYs (Disability-Adjusted Life Years),4742,Papua,3,Both,22,All ages,294,All causes,82,"Unsafe water, sanitation, and handwashing",3,Rate,2023,875.05982741227,1360.42449064786,484.67711275190004
+2,DALYs (Disability-Adjusted Life Years),4732,East Kalimantan,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,214.61577552964002,413.39795830021,92.57999576147
+2,DALYs (Disability-Adjusted Life Years),4740,North Maluku,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,3692.28447186543,4595.93705290319,3015.58415002793
+2,DALYs (Disability-Adjusted Life Years),4724,East Java,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,260.87879147529003,373.9311164907,181.04389702301998
+2,DALYs (Disability-Adjusted Life Years),4740,North Maluku,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,3941.1141140466602,4884.78048763107,2918.80590627521
+2,DALYs (Disability-Adjusted Life Years),4742,Papua,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,3988.9483837767402,5228.25412623017,2715.92156193842
+2,DALYs (Disability-Adjusted Life Years),4729,West Kalimantan,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,2169.71418042096,2638.00289439274,1717.24951004492
+2,DALYs (Disability-Adjusted Life Years),4734,Central Sulawesi,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,88.46309544969,166.65845836094,33.5851953789
+2,DALYs (Disability-Adjusted Life Years),4728,East Nusa Tenggara,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,66.22803745203,78.29636536239,54.631788410949994
+2,DALYs (Disability-Adjusted Life Years),4742,Papua,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,273.8517502904,378.15603389745996,186.33752571843
+2,DALYs (Disability-Adjusted Life Years),4736,Southeast Sulawesi,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,204.15980881836,393.25239914358997,87.00118845160999
+2,DALYs (Disability-Adjusted Life Years),4737,Gorontalo,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,3155.2446064656797,3875.1135903851405,2577.06628804385
+2,DALYs (Disability-Adjusted Life Years),4742,Papua,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,878.8077763043001,1277.8537598825299,554.78925599497
+2,DALYs (Disability-Adjusted Life Years),4738,West Sulawesi,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,3740.60631323853,4618.96738545525,2700.66462484121
+2,DALYs (Disability-Adjusted Life Years),4734,Central Sulawesi,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,240.30966843482,436.83668600309,89.43756232500999
+2,DALYs (Disability-Adjusted Life Years),4730,Central Kalimantan,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1188.75448692262,1700.86651135371,701.79418757209
+2,DALYs (Disability-Adjusted Life Years),4739,Maluku,3,Both,22,All ages,294,All causes,107,High systolic blood pressure,3,Rate,2023,4397.8829533016005,5534.55023548516,3240.79793604082
+2,DALYs (Disability-Adjusted Life Years),4736,Southeast Sulawesi,3,Both,22,All ages,294,All causes,102,Alcohol use,3,Rate,2023,266.22884777472,331.24327096701,208.94216851903002
+2,DALYs (Disability-Adjusted Life Years),4737,Gorontalo,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,2861.3571765353,4378.09920947708,1020.22489823355
+2,DALYs (Disability-Adjusted Life Years),4741,West Papua,3,Both,22,All ages,294,All causes,89,Other environmental risks,3,Rate,2023,672.05731347641,990.5411607017901,435.63203798175
+2,DALYs (Disability-Adjusted Life Years),4723,Yogyakarta,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1594.73854524008,1955.90369994708,1218.23163031824
+2,DALYs (Disability-Adjusted Life Years),4735,South Sulawesi,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,2999.2640417644,4596.70743396707,750.25681392274
+2,DALYs (Disability-Adjusted Life Years),4740,North Maluku,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,3384.52963875368,3926.94281198932,2872.87612064879
+2,DALYs (Disability-Adjusted Life Years),4741,West Papua,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,2206.0841592347,3442.09582295866,456.01086360968
+2,DALYs (Disability-Adjusted Life Years),4741,West Papua,3,Both,22,All ages,294,All causes,102,Alcohol use,3,Rate,2023,241.81339817909,297.21960252691997,192.3934618202
+2,DALYs (Disability-Adjusted Life Years),4726,Bali,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,223.95197004416,308.8210967274,155.26678062983999
+2,DALYs (Disability-Adjusted Life Years),4742,Papua,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,2935.22262900773,4527.22367778868,565.2934762685101
+2,DALYs (Disability-Adjusted Life Years),4731,South Kalimantan,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,193.62232945351,239.16736997991,155.50633320044
+2,DALYs (Disability-Adjusted Life Years),4728,East Nusa Tenggara,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1624.3797032937798,1980.6745587491703,1276.64622728142
+2,DALYs (Disability-Adjusted Life Years),4735,South Sulawesi,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,207.51934697629,254.69598757390997,166.27869857286998
+2,DALYs (Disability-Adjusted Life Years),4737,Gorontalo,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,3164.9784610795296,3760.85412863883,2595.89613136221
+2,DALYs (Disability-Adjusted Life Years),4738,West Sulawesi,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,3765.65299977763,4641.6268227030805,2984.04714148747
+2,DALYs (Disability-Adjusted Life Years),4740,North Maluku,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,3283.32964267065,4814.17849354902,626.9633002440801
+2,DALYs (Disability-Adjusted Life Years),4732,East Kalimantan,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,210.79186672119002,414.80622192507997,88.73604033284
+2,DALYs (Disability-Adjusted Life Years),4739,Maluku,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,3615.91772427943,4554.827401461021,2890.31820617216
+2,DALYs (Disability-Adjusted Life Years),4732,East Kalimantan,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,2128.65547597459,2604.0478831125,1689.04667251108
+2,DALYs (Disability-Adjusted Life Years),4740,North Maluku,3,Both,22,All ages,294,All causes,102,Alcohol use,3,Rate,2023,237.78288412112,299.56512451072,187.51745831312002
+2,DALYs (Disability-Adjusted Life Years),4736,Southeast Sulawesi,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,354.31955007684996,602.85599556796,148.29906057591
+2,DALYs (Disability-Adjusted Life Years),4739,Maluku,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,2964.93599771066,4532.26983347999,946.43719921356
+2,DALYs (Disability-Adjusted Life Years),4742,Papua,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,307.55870046562,386.13948146875,239.19198455135
+2,DALYs (Disability-Adjusted Life Years),4737,Gorontalo,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,107.50409180256,221.70369738738998,28.09266591745
+2,DALYs (Disability-Adjusted Life Years),4736,Southeast Sulawesi,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,290.86904038485,527.41555208639,97.83333268561
+2,DALYs (Disability-Adjusted Life Years),4738,West Sulawesi,3,Both,22,All ages,294,All causes,110,Dietary risks,3,Rate,2023,2795.89089528526,4356.76624812291,582.71898369984
+2,DALYs (Disability-Adjusted Life Years),4734,Central Sulawesi,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,213.92095307672002,412.87201584466004,92.03097755913
+2,DALYs (Disability-Adjusted Life Years),4742,Papua,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,3563.3547036800896,4442.74928277012,2851.80572053964
+2,DALYs (Disability-Adjusted Life Years),4729,West Kalimantan,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,157.35931334823,192.34485612835002,126.84522778974
+2,DALYs (Disability-Adjusted Life Years),4741,West Papua,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,110.58666419845,195.67714292156,42.5694480847
+2,DALYs (Disability-Adjusted Life Years),4730,Central Kalimantan,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,241.83605041705002,334.07607914348,174.67834632624
+2,DALYs (Disability-Adjusted Life Years),4741,West Papua,3,Both,22,All ages,294,All causes,85,Air pollution,3,Rate,2023,1444.88282149335,1986.9274120195598,1025.06307893388
+2,DALYs (Disability-Adjusted Life Years),4735,South Sulawesi,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,86.72900988901,164.39961782134,35.76621196348
+2,DALYs (Disability-Adjusted Life Years),4737,Gorontalo,3,Both,22,All ages,294,All causes,102,Alcohol use,3,Rate,2023,260.99972961027,318.91543263388,202.4557235927
+2,DALYs (Disability-Adjusted Life Years),4738,West Sulawesi,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,3054.279661518,3632.40741201852,2530.44230071331
+2,DALYs (Disability-Adjusted Life Years),4742,Papua,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,115.67900030716001,214.24062378449,45.18347838709
+2,DALYs (Disability-Adjusted Life Years),4734,Central Sulawesi,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,2031.38145174543,2537.5955011812603,1609.7792036902401
+2,DALYs (Disability-Adjusted Life Years),4740,North Maluku,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,341.80106242139004,532.23245859234,153.04481956006
+2,DALYs (Disability-Adjusted Life Years),4741,West Papua,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,285.75852832681,477.66027560517,122.29766858983999
+2,DALYs (Disability-Adjusted Life Years),4740,North Maluku,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,105.94966800147999,187.52856957506,39.08734466955
+2,DALYs (Disability-Adjusted Life Years),4739,Maluku,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,3255.33686614856,3906.92150306286,2699.49016990469
+2,DALYs (Disability-Adjusted Life Years),4726,Bali,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,30.89752965098,41.79284124912,20.733875049959998
+2,DALYs (Disability-Adjusted Life Years),4737,Gorontalo,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,218.83166430338,427.86165010824004,94.73869850982
+2,DALYs (Disability-Adjusted Life Years),4739,Maluku,3,Both,22,All ages,294,All causes,135,Intimate partner violence,3,Rate,2023,102.24580802354001,182.40837411429,40.10985436494
+2,DALYs (Disability-Adjusted Life Years),4737,Gorontalo,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,239.00194321606,336.09567186506,165.19441477262
+2,DALYs (Disability-Adjusted Life Years),4741,West Papua,3,Both,22,All ages,294,All causes,92,Child and maternal malnutrition,3,Rate,2023,2126.4302350481103,2616.38974086363,1731.9285537938802
+2,DALYs (Disability-Adjusted Life Years),4739,Maluku,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,341.44987215060996,549.39739917013,154.07258808755
+2,DALYs (Disability-Adjusted Life Years),4741,West Papua,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,234.84797154997,387.50399693143,111.51856152715001
+2,DALYs (Disability-Adjusted Life Years),4736,Southeast Sulawesi,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,1363.51659806665,1968.03805049695,879.22656627193
+2,DALYs (Disability-Adjusted Life Years),4742,Papua,3,Both,22,All ages,294,All causes,98,Tobacco,3,Rate,2023,3876.93528307459,4709.61564169199,3201.1953483039097
+2,DALYs (Disability-Adjusted Life Years),4742,Papua,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,204.51062914001,338.72422634007,90.84088397027
+2,DALYs (Disability-Adjusted Life Years),4741,West Papua,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,266.4927682788,408.40707738275995,166.16148982352001
+2,DALYs (Disability-Adjusted Life Years),4738,West Sulawesi,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,170.89472185961998,283.81766388882,85.49113972353
+2,DALYs (Disability-Adjusted Life Years),4737,Gorontalo,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,198.42246394146,329.36608812633,112.98938699846
+2,DALYs (Disability-Adjusted Life Years),4738,West Sulawesi,3,Both,22,All ages,294,All causes,102,Alcohol use,3,Rate,2023,240.29881152641,293.01390175693,186.51787764054998
+2,DALYs (Disability-Adjusted Life Years),4739,Maluku,3,Both,22,All ages,294,All causes,381,Childhood sexual abuse and bullying,3,Rate,2023,214.84324566082998,421.73417858660997,91.12259410806
+2,DALYs (Disability-Adjusted Life Years),4737,Gorontalo,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,353.64830385474,558.6243591500499,156.7408240375
+2,DALYs (Disability-Adjusted Life Years),4735,South Sulawesi,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1281.00843656451,1769.37588768113,788.3717838401
+2,DALYs (Disability-Adjusted Life Years),4739,Maluku,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,46.66805244349,57.08620200541,36.5842568865
+2,DALYs (Disability-Adjusted Life Years),4741,West Papua,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,962.3155864084999,1385.26414598586,604.05716806229
+2,DALYs (Disability-Adjusted Life Years),4731,South Kalimantan,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1269.29997414181,1852.98324489169,811.89112535232
+2,DALYs (Disability-Adjusted Life Years),4739,Maluku,3,Both,22,All ages,294,All causes,102,Alcohol use,3,Rate,2023,252.20910894731,318.3266549337,198.96699852452
+2,DALYs (Disability-Adjusted Life Years),4742,Papua,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,2118.86058782053,2571.4388583196,1668.63625454324
+2,DALYs (Disability-Adjusted Life Years),4742,Papua,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,232.58544713165003,445.67322291421,92.47219237743
+2,DALYs (Disability-Adjusted Life Years),4742,Papua,3,Both,22,All ages,294,All causes,102,Alcohol use,3,Rate,2023,349.34023001544,448.66306907737,265.86241530644
+2,DALYs (Disability-Adjusted Life Years),4732,East Kalimantan,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,174.34224967644,214.95621561147,138.33460358224002
+2,DALYs (Disability-Adjusted Life Years),4736,Southeast Sulawesi,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,1805.88586594095,2225.51159203033,1426.51548905147
+2,DALYs (Disability-Adjusted Life Years),4738,West Sulawesi,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,334.81116581043,543.12762406167,142.46007411534
+2,DALYs (Disability-Adjusted Life Years),4737,Gorontalo,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,1004.49708595439,1518.27937982634,625.9158331099401
+2,DALYs (Disability-Adjusted Life Years),4739,Maluku,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,355.16287960446,562.25525397863,156.2260810531
+2,DALYs (Disability-Adjusted Life Years),4729,West Kalimantan,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1287.1063752827301,1847.2841202639302,804.2238779029501
+2,DALYs (Disability-Adjusted Life Years),4742,Papua,3,Both,22,All ages,294,All causes,125,Low physical activity,3,Rate,2023,337.76609361738997,577.8712059545901,151.7178168309
+2,DALYs (Disability-Adjusted Life Years),4730,Central Kalimantan,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,136.50080632642002,167.16385399137,110.69293057491001
+2,DALYs (Disability-Adjusted Life Years),4726,Bali,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1371.6161263014098,1680.52802669005,1091.15418047365
+2,DALYs (Disability-Adjusted Life Years),4739,Maluku,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,1858.5258666769003,2307.16756265516,1479.77285154535
+2,DALYs (Disability-Adjusted Life Years),4734,Central Sulawesi,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,174.95644628796,219.42572764285,136.83819825087
+2,DALYs (Disability-Adjusted Life Years),4739,Maluku,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,1040.051363481,1552.00171452068,629.50020437016
+2,DALYs (Disability-Adjusted Life Years),4741,West Papua,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,1788.2409662376301,2198.53615349123,1401.07608807396
+2,DALYs (Disability-Adjusted Life Years),4738,West Sulawesi,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,1708.8317113612202,2149.93195503986,1366.5796772915699
+2,DALYs (Disability-Adjusted Life Years),4742,Papua,3,Both,22,All ages,294,All causes,367,High LDL cholesterol,3,Rate,2023,1286.88528978756,1901.4593342338198,804.0633615019201
+2,DALYs (Disability-Adjusted Life Years),4740,North Maluku,3,Both,22,All ages,294,All causes,103,Drug use,3,Rate,2023,293.55403115778,484.24198540071,140.77747847877998
+2,DALYs (Disability-Adjusted Life Years),4737,Gorontalo,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,51.84171619612,78.01990692205,41.04793853042
+2,DALYs (Disability-Adjusted Life Years),4737,Gorontalo,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,2044.70232311204,2550.65164503033,1594.2394445747202
+2,DALYs (Disability-Adjusted Life Years),4735,South Sulawesi,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,243.59274478919,342.42415656057,171.28152636707
+2,DALYs (Disability-Adjusted Life Years),4742,Papua,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,1784.35300772413,2206.99423561337,1385.38051998454
+2,DALYs (Disability-Adjusted Life Years),4731,South Kalimantan,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,328.15172191166,459.46708398112,228.74839776398002
+2,DALYs (Disability-Adjusted Life Years),4736,Southeast Sulawesi,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,171.98253103266,214.60003513667,137.82023182595998
+2,DALYs (Disability-Adjusted Life Years),4739,Maluku,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,155.24607789109,185.33312590141,126.97327623001
+2,DALYs (Disability-Adjusted Life Years),4741,West Papua,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,122.34008342154,154.31424891282,95.6602695412
+2,DALYs (Disability-Adjusted Life Years),4730,Central Kalimantan,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1467.5831901684999,1793.43353226148,1162.96793626054
+2,DALYs (Disability-Adjusted Life Years),4738,West Sulawesi,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,149.93213858832002,181.07759989008,119.60594772727
+2,DALYs (Disability-Adjusted Life Years),4729,West Kalimantan,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,252.55982337490002,364.36371170732,176.88355293761
+2,DALYs (Disability-Adjusted Life Years),4739,Maluku,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1634.87814600898,1941.9204899507201,1285.31895066585
+2,DALYs (Disability-Adjusted Life Years),4740,North Maluku,3,Both,22,All ages,294,All causes,105,High fasting plasma glucose,3,Rate,2023,2518.26376091001,3033.00908634363,1978.8775400024401
+2,DALYs (Disability-Adjusted Life Years),4734,Central Sulawesi,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1312.80570804695,1847.2391709332298,870.03846558707
+2,DALYs (Disability-Adjusted Life Years),4736,Southeast Sulawesi,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1475.5839911231901,2002.92058939609,983.2547826218099
+2,DALYs (Disability-Adjusted Life Years),4737,Gorontalo,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,141.28316509435,177.52498319869,113.50503037719001
+2,DALYs (Disability-Adjusted Life Years),4742,Papua,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,179.61468663963,225.94179513877998,139.36796102562002
+2,DALYs (Disability-Adjusted Life Years),4735,South Sulawesi,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,135.38403113291,154.34617140302,117.08902097776
+2,DALYs (Disability-Adjusted Life Years),4737,Gorontalo,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1617.4454883657902,1960.4580348033198,1260.9882087523001
+2,DALYs (Disability-Adjusted Life Years),4741,West Papua,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1094.0521530362898,1572.9598504839,680.4184566989401
+2,DALYs (Disability-Adjusted Life Years),4739,Maluku,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1378.24305686698,1939.8628397806601,888.9254209455501
+2,DALYs (Disability-Adjusted Life Years),4731,South Kalimantan,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,184.08066060875998,216.50540368173,155.74725431244
+2,DALYs (Disability-Adjusted Life Years),4740,North Maluku,3,Both,22,All ages,294,All causes,109,Low bone mineral density,3,Rate,2023,122.27296616151,159.58303326049,97.49692725524001
+2,DALYs (Disability-Adjusted Life Years),4738,West Sulawesi,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1404.76212527807,1976.5847932629001,904.3046222404699
+2,DALYs (Disability-Adjusted Life Years),4734,Central Sulawesi,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,236.00205021221,333.15741484596,170.01160335814
+2,DALYs (Disability-Adjusted Life Years),4731,South Kalimantan,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,2298.0745448205503,2768.99558039671,1835.91031407166
+2,DALYs (Disability-Adjusted Life Years),4735,South Sulawesi,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1607.17137798312,1987.53491593049,1245.7112739687
+2,DALYs (Disability-Adjusted Life Years),4736,Southeast Sulawesi,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,259.35026234121,356.37042750439,183.87985795897
+2,DALYs (Disability-Adjusted Life Years),4741,West Papua,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,683.9700912166401,940.52380414221,484.75648710457006
+2,DALYs (Disability-Adjusted Life Years),4740,North Maluku,3,Both,22,All ages,294,All causes,126,Occupational risks,3,Rate,2023,1785.2744041113199,2399.57998122488,1276.0440388211
+2,DALYs (Disability-Adjusted Life Years),4738,West Sulawesi,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,227.32354687436,332.71354851215,155.67177848817
+2,DALYs (Disability-Adjusted Life Years),4736,Southeast Sulawesi,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,113.81921876461,133.92195044858,97.09275282419999
+2,DALYs (Disability-Adjusted Life Years),4741,West Papua,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,67.24665000105,79.00351256137999,56.66142422050999
+2,DALYs (Disability-Adjusted Life Years),4740,North Maluku,3,Both,22,All ages,294,All causes,170,Unsafe sex,3,Rate,2023,530.21557622714,766.2374246138199,362.45941132341
+2,DALYs (Disability-Adjusted Life Years),4738,West Sulawesi,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,98.46989430785001,117.00858335307998,81.9515038378
+2,DALYs (Disability-Adjusted Life Years),4736,Southeast Sulawesi,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1524.26095318511,1875.58964557209,1150.07054986554
+2,DALYs (Disability-Adjusted Life Years),4741,West Papua,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1386.25603583248,1680.4265956749698,1140.09488915554
+2,DALYs (Disability-Adjusted Life Years),4740,North Maluku,3,Both,22,All ages,294,All causes,331,Non-optimal temperature,3,Rate,2023,40.67286840398,49.239612708710006,32.0542429746
+2,DALYs (Disability-Adjusted Life Years),4738,West Sulawesi,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1487.42117707366,1813.6968658591102,1151.46767791962
+2,DALYs (Disability-Adjusted Life Years),4740,North Maluku,3,Both,22,All ages,294,All causes,341,Kidney dysfunction,3,Rate,2023,1480.89260373769,1820.0733426003799,1117.08971889862
