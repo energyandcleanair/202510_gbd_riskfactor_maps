@@ -20,6 +20,7 @@ plot_gbd_rank_map <- function(
   country_name,
   gbd_location_name,
   geounit_name,
+  country_map_sf = NULL,
   title_text,
   subtitle_text = NULL,
   rei_name = "Air pollution",
@@ -126,9 +127,19 @@ plot_gbd_rank_map <- function(
   names(labels_rank) <- paste0("Rank #", 1:max_rank)
 
   # Load geographic boundaries
-  cat("Loading", geounit_name, "state boundaries...\n")
-  country_map <- ne_states(geounit = geounit_name, returnclass = "sf")
-  cat("Loaded", nrow(country_map), "region boundaries\n")
+  if (!is.null(country_map_sf)) {
+    country_map <- country_map_sf
+    cat("Using provided sf map with", nrow(country_map), "region boundaries\n")
+  } else {
+    cat("Loading", geounit_name, "state boundaries...\n")
+    country_map <- ne_states(geounit = geounit_name, returnclass = "sf")
+    cat("Loaded", nrow(country_map), "region boundaries\n")
+  }
+
+  # Ensure valid geometries
+  suppressWarnings({
+    country_map <- sf::st_make_valid(country_map)
+  })
 
   # Apply crop if specified
   if (!is.null(crop_bbox)) {
@@ -277,7 +288,8 @@ plot_gbd_rank_map <- function(
 
   # Create caption
   map_regions <- length(unique(state_rankings$state))
-  risk_factors_text <- paste("Risk factors include:", paste(unique(data$rei_name), collapse = " • "))
+  # Use explicit Unicode bullet to avoid encoding issues in some devices/locales
+  risk_factors_text <- paste("Risk factors include:", paste(unique(data$rei_name), collapse = " \u2022 "))
 
   # Filter out "splits" that are actually just renamings (length == 1)
   actual_splits <- if (!is.null(split_operations) && length(split_operations) > 0) {
@@ -440,6 +452,36 @@ plot_gbd_rank_map <- function(
     width = width
   )
 
+  # ==== Export CSV with per-state rankings (risk_1 ... risk_20) ====
+  # Build a table of top risk factor names per state (up to 20)
+  max_risks_to_export <- min(20, length(unique(data$rei_name)))
+
+  state_risk_table <- dplyr::bind_rows(lapply(states, function(st) {
+    state_data <- data %>%
+      filter(location_name == st) %>%
+      group_by(rei_name) %>%
+      summarise(val = mean(val), .groups = 'drop') %>%
+      arrange(desc(val))
+
+    risk_names <- state_data$rei_name
+
+    # Initialize columns risk_1..risk_N with NA_character_
+    risk_cols <- setNames(as.list(rep(NA_character_, max_risks_to_export)),
+                          paste0("risk_", seq_len(max_risks_to_export)))
+    limit <- min(length(risk_names), max_risks_to_export)
+    if (limit > 0) {
+      for (i in seq_len(limit)) {
+        risk_cols[[i]] <- risk_names[i]
+      }
+    }
+
+    data.frame(state = st, as.data.frame(risk_cols), check.names = FALSE)
+  }))
+
+  # Write CSV next to the PNG using the same basename
+  csv_file <- sub("\\.png$", ".csv", output_file)
+  readr::write_csv(state_risk_table, csv_file)
+
   cat("\n=== Air Pollution Rank Summary ===\n")
   for (rank in 1:max_rank) {
     count <- sum(state_rankings$rank == rank, na.rm = TRUE)
@@ -447,4 +489,3 @@ plot_gbd_rank_map <- function(
   }
   return(p)
 }
-
